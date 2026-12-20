@@ -1,0 +1,38 @@
+{
+ "_note": "One-off download measured on 2026-12-20 in the benchmark sandbox (HF Hub, HF_HUB_DISABLE_XET=1, no HF token). 'bytes' = size of the downloaded snapshot. timesfm-2.0-500m was downloaded but is not executed (see model_failures.csv).",
+ "amazon/chronos-bolt-tiny": {
+  "sha": "b2a474ce261ca45f27a2113e01fc731cf34f9095",
+  "download_s": 0.6,
+  "bytes": 34633596
+ },
+ "amazon/chronos-bolt-small": {
+  "sha": "a910a04544e1ca518777f0ebc30f0ca2a0ea08bb",
+  "download_s": 1.4,
+  "bytes": 190900073
+ },
+ "amazon/chronos-bolt-base": {
+  "sha": "64e60f42d25e2774fb7b95e1f6ea8d9999d6dcd3",
+  "download_s": 5.2,
+  "bytes": 821214823
+ },
+ "amazon/chronos-t5-small": {
+  "sha": "9f3b5a35068afff053d560264a07c79f8f777a53",
+  "download_s": 1.7,
+  "bytes": 184873671
+ },
+ "amazon/chronos-2": {
+  "sha": "915ec4364a8c2ad819c5cbfaf17fb092943969b0",
+  "download_s": 3.0,
+  "bytes": 477939616
+ },
+ "google/timesfm-2.5-200m-pytorch": {
+  "sha": "1d952420fba87f3c6dee4f240de0f1a0fbc790e3",
+  "download_s": 6.0,
+  "bytes": 925185594
+ },
+ "google/timesfm-2.0-500m-pytorch": {
+  "sha": "dc2443792ce5516872b89b37cf1bc058c3bf0c10",
+  "download_s": 12.7,
+  "bytes": 1995407668
+ }
+}

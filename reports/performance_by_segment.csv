@@ -1,0 +1,1670 @@
+group,experiment,segment_type,segment,model,family,n,mae,wape,bias_pct
+long56,LH8,category,FOODS,arima,statistical,45,5.029132689119191,0.31662955020687455,0.07034200477651124
+long56,LH8,category,HOBBIES,arima,statistical,21,2.697366397690635,0.572168629813165,-0.21372466637768103
+long56,LH8,category,HOUSEHOLD,arima,statistical,34,2.0768790853105923,0.4469233474718996,-0.11353727155154492
+long56,LH8,category,FOODS,category_lifecycle,baseline,45,4.5433385236783765,0.28604439813295135,-5.398336968883729e-05
+long56,LH8,category,HOBBIES,category_lifecycle,baseline,21,2.067743448178231,0.43861224658326115,-0.07217943087508319
+long56,LH8,category,HOUSEHOLD,category_lifecycle,baseline,34,2.047105464767134,0.44051636583596554,-0.09751750346549072
+long56,LH8,category,FOODS,chronos_2,foundation,45,4.474527278141707,0.28171210565425225,-0.018585801629313167
+long56,LH8,category,HOBBIES,chronos_2,foundation,21,2.6846396646329334,0.5694690197706223,-0.2942938863328009
+long56,LH8,category,HOUSEHOLD,chronos_2,foundation,34,2.0512430189414856,0.4414067255950032,-0.1883462845402823
+long56,LH8,category,FOODS,chronos_3_base,foundation,45,4.9944444444444445,0.3144456103532704,0.00664568030779993
+long56,LH8,category,HOBBIES,chronos_3_base,foundation,21,2.5952380952380953,0.5505050505050505,-0.25757575757575757
+long56,LH8,category,HOUSEHOLD,chronos_3_base,foundation,34,2.25,0.48417721518987344,-0.18037974683544303
+long56,LH8,category,FOODS,chronos_3_small,foundation,45,5.011111111111111,0.3154949282966072,0.003497726477789437
+long56,LH8,category,HOBBIES,chronos_3_small,foundation,21,2.607142857142857,0.553030303030303,-0.24494949494949494
+long56,LH8,category,HOUSEHOLD,chronos_3_small,foundation,34,2.176470588235294,0.46835443037974683,-0.17088607594936708
+long56,LH8,category,FOODS,chronos_bolt_base,foundation,45,4.332445894507921,0.27276679293858896,-0.009273424218503416
+long56,LH8,category,HOBBIES,chronos_bolt_base,foundation,21,2.6601105123048736,0.5642658662464883,-0.29092776632369166
+long56,LH8,category,HOUSEHOLD,chronos_bolt_base,foundation,34,2.1271843689856014,0.4577485350981674,-0.18304930165503044
+long56,LH8,category,FOODS,chronos_bolt_small,foundation,45,4.470637962428285,0.2814672379283285,-0.015854581213308912
+long56,LH8,category,HOBBIES,chronos_bolt_small,foundation,21,2.6725963350562822,0.5669143741028477,-0.26318045961435393
+long56,LH8,category,HOUSEHOLD,chronos_bolt_small,foundation,34,2.0810420869226487,0.44781918326183584,-0.17098323913641753
+long56,LH8,category,FOODS,chronos_bolt_tiny,foundation,45,4.466441973962163,0.2812030623690764,-0.017118078448270284
+long56,LH8,category,HOBBIES,chronos_bolt_tiny,foundation,21,2.6926304336105074,0.5711640313719258,-0.2510555886258983
+long56,LH8,category,HOUSEHOLD,chronos_bolt_tiny,foundation,34,2.12131507207438,0.4564855218387906,-0.15862857931101135
+long56,LH8,category,FOODS,chronos_t5_small,foundation,45,4.577129669153752,0.2881718574493443,-0.08083309673311025
+long56,LH8,category,HOBBIES,chronos_t5_small,foundation,21,2.699888052388338,0.572703526264193,-0.3498782159353729
+long56,LH8,category,HOUSEHOLD,chronos_t5_small,foundation,34,2.0804126939226135,0.44768374426182816,-0.2864717055838614
+long56,LH8,category,FOODS,croston_sba,statistical,45,5.5637360673900025,0.3502876852501576,0.056009082573801806
+long56,LH8,category,HOBBIES,croston_sba,statistical,21,2.2027355894341625,0.4672469432133072,0.027907952807515773
+long56,LH8,category,HOUSEHOLD,croston_sba,statistical,34,2.405730326900215,0.5176888045228311,-0.02063757104450646
+long56,LH8,category,FOODS,ets,statistical,45,4.828515016129845,0.30399884676578254,-0.009037222586660865
+long56,LH8,category,HOBBIES,ets,statistical,21,2.626233450198993,0.5570798227694833,-0.1997869574523161
+long56,LH8,category,HOUSEHOLD,ets,statistical,34,2.0882355131610724,0.44936713574352194,-0.10090335030458553
+long56,LH8,category,FOODS,historical_mean,baseline,45,4.8597222222222225,0.305963623644631,0.05613850996852046
+long56,LH8,category,HOBBIES,historical_mean,baseline,21,2.0297619047619047,0.4305555555555556,-0.06944444444444445
+long56,LH8,category,HOUSEHOLD,historical_mean,baseline,34,2.0845588235294117,0.4485759493670886,-0.07278481012658228
+long56,LH8,category,FOODS,last_value,baseline,45,4.872222222222222,0.3067506121021336,-0.026232948583420776
+long56,LH8,category,HOBBIES,last_value,baseline,21,2.738095238095238,0.5808080808080808,-0.24242424242424243
+long56,LH8,category,HOUSEHOLD,last_value,baseline,34,2.1470588235294117,0.4620253164556962,-0.189873417721519
+long56,LH8,category,FOODS,lightgbm_lags,ml,45,4.510410367182637,0.28397127180583237,-0.056403342015902684
+long56,LH8,category,HOBBIES,lightgbm_lags,ml,21,2.60407960227406,0.5523805216944976,-0.32464704865743144
+long56,LH8,category,HOUSEHOLD,lightgbm_lags,ml,34,1.9468099565234964,0.4189337881126511,-0.1964125114992021
+long56,LH8,category,FOODS,lstm_pooled,deep,45,4.335828327326607,0.27297974778551565,-0.06996898613336212
+long56,LH8,category,HOBBIES,lstm_pooled,deep,21,2.5613685517567886,0.5433206018878036,-0.31725769457404734
+long56,LH8,category,HOUSEHOLD,lstm_pooled,deep,34,1.9795203098172807,0.4259727248973895,-0.18664602103248035
+long56,LH8,category,FOODS,moving_average_4,baseline,45,4.783333333333333,0.3011542497376705,0.010842952081147255
+long56,LH8,category,HOBBIES,moving_average_4,baseline,21,2.3214285714285716,0.49242424242424243,-0.08080808080808081
+long56,LH8,category,HOUSEHOLD,moving_average_4,baseline,34,2.1323529411764706,0.4588607594936709,-0.11075949367088607
+long56,LH8,category,FOODS,nbeats,deep,45,4.446540119246038,0.2799500599735176,-0.039182052346933206
+long56,LH8,category,HOBBIES,nbeats,deep,21,2.5764976840554956,0.5465298117693476,-0.30056503790458944
+long56,LH8,category,HOUSEHOLD,nbeats,deep,34,2.0312305802153854,0.4371002514387538,-0.19703238782232044
+long56,LH8,category,FOODS,timesfm_2p5_200m,foundation,45,4.577430729216172,0.28819081191287543,-0.0032997897188640135
+long56,LH8,category,HOBBIES,timesfm_2p5_200m,foundation,21,2.3652741736954166,0.5017248247232702,-0.17857605493580453
+long56,LH8,category,HOUSEHOLD,timesfm_2p5_200m,foundation,34,2.01722182751195,0.4340857097177613,-0.1558499542106226
+long56,LH8,variability,all-zero context,arima,statistical,3,0.0,,
+long56,LH8,variability,high CV,arima,statistical,33,2.2370025227898025,1.0009638407059456,-0.399628893237521
+long56,LH8,variability,low CV,arima,statistical,33,5.71430551923675,0.25067741061457327,0.0955972868573753
+long56,LH8,variability,mid CV,arima,statistical,31,2.941173834695188,0.625566990569817,-0.21448446740800345
+long56,LH8,variability,all-zero context,category_lifecycle,baseline,3,0.0,,
+long56,LH8,variability,high CV,category_lifecycle,baseline,33,2.011791322706772,0.9001913715162505,-0.39517639291781353
+long56,LH8,variability,low CV,category_lifecycle,baseline,33,5.283232766066294,0.23176694088426417,0.03311591135991031
+long56,LH8,variability,mid CV,category_lifecycle,baseline,31,2.4754398983819748,0.5265086576318436,-0.12596431670991176
+long56,LH8,variability,all-zero context,chronos_2,foundation,3,2.6666979735523455e-08,,
+long56,LH8,variability,high CV,chronos_2,foundation,33,1.9910488238163067,0.8909099821822118,-0.38716723014742643
+long56,LH8,variability,low CV,chronos_2,foundation,33,5.327003448298483,0.23368709045377195,-0.013814824805698667
+long56,LH8,variability,mid CV,chronos_2,foundation,31,2.7734741308996753,0.58989844293578,-0.22800840010569395
+long56,LH8,variability,all-zero context,chronos_3_base,foundation,3,0.0,,
+long56,LH8,variability,high CV,chronos_3_base,foundation,33,1.9393939393939394,0.8677966101694915,-0.5084745762711864
+long56,LH8,variability,low CV,chronos_3_base,foundation,33,6.075757575757576,0.26653373213692255,0.017281488866733134
+long56,LH8,variability,mid CV,chronos_3_base,foundation,31,2.943548387096774,0.6260720411663808,-0.16981132075471697
+long56,LH8,variability,all-zero context,chronos_3_small,foundation,3,0.0,,
+long56,LH8,variability,high CV,chronos_3_small,foundation,33,1.9242424242424243,0.8610169491525423,-0.488135593220339
+long56,LH8,variability,low CV,chronos_3_small,foundation,33,6.136363636363637,0.2691924227318046,0.015287470920571618
+long56,LH8,variability,mid CV,chronos_3_small,foundation,31,2.846774193548387,0.6054888507718696,-0.16638078902229847
+long56,LH8,variability,all-zero context,chronos_bolt_base,foundation,3,2.212925931388554e-08,,
+long56,LH8,variability,high CV,chronos_bolt_base,foundation,33,2.0277784151787106,0.9073449179782705,-0.29061537465806736
+long56,LH8,variability,low CV,chronos_bolt_base,foundation,33,5.156908089464361,0.22622528009614346,-0.009004005604544603
+long56,LH8,variability,mid CV,chronos_bolt_base,foundation,31,2.775870962489036,0.590408232158903,-0.24799774584598444
+long56,LH8,variability,all-zero context,chronos_bolt_small,foundation,3,2.4024635081332235e-07,,
+long56,LH8,variability,high CV,chronos_bolt_small,foundation,33,2.024767487338095,0.9059976553512832,-0.40976767479363135
+long56,LH8,variability,low CV,chronos_bolt_small,foundation,33,5.3140056657068655,0.23311689859531615,-0.004688453975409993
+long56,LH8,variability,mid CV,chronos_bolt_small,foundation,31,2.770295081600066,0.5892222815067036,-0.2103260679882959
+long56,LH8,variability,all-zero context,chronos_bolt_tiny,foundation,3,1.8676011404039627e-08,,
+long56,LH8,variability,high CV,chronos_bolt_tiny,foundation,33,2.053604572051854,0.918901028850321,-0.3763104502174814
+long56,LH8,variability,low CV,chronos_bolt_tiny,foundation,33,5.307588495991447,0.23283538766064174,-0.008458424581170835
+long56,LH8,variability,mid CV,chronos_bolt_tiny,foundation,31,2.7980796478448378,0.5951318633495023,-0.192365144681358
+long56,LH8,variability,all-zero context,chronos_t5_small,foundation,3,1.3969838619232178e-08,,
+long56,LH8,variability,high CV,chronos_t5_small,foundation,33,2.0237082643990023,0.9055236979683672,-0.6734942677734672
+long56,LH8,variability,low CV,chronos_t5_small,foundation,33,5.446303194219416,0.23892057880922662,-0.06120074583708388
+long56,LH8,variability,mid CV,chronos_t5_small,foundation,31,2.8029721815846935,0.5961724708687856,-0.287941444168182
+long56,LH8,variability,all-zero context,croston_sba,statistical,3,0.0,,
+long56,LH8,variability,high CV,croston_sba,statistical,33,2.3416902657623773,1.0478071697648603,-0.28766640757097883
+long56,LH8,variability,low CV,croston_sba,statistical,33,6.3748023287878794,0.27965234543037554,0.10321386270521776
+long56,LH8,variability,mid CV,croston_sba,statistical,31,2.9282627711327844,0.622820898148311,-0.11590111690637041
+long56,LH8,variability,all-zero context,ets,statistical,3,0.0,,
+long56,LH8,variability,high CV,ets,statistical,33,2.1710928423607916,0.9714720514970322,-0.3033749631142532
+long56,LH8,variability,low CV,ets,statistical,33,5.507644992808379,0.24161154504842336,0.010574993473734428
+long56,LH8,variability,mid CV,ets,statistical,31,2.904378615061798,0.6177409061194904,-0.19047772412116784
+long56,LH8,variability,all-zero context,historical_mean,baseline,3,0.0,,
+long56,LH8,variability,high CV,historical_mean,baseline,33,2.024621212121212,0.9059322033898305,-0.37457627118644066
+long56,LH8,variability,low CV,historical_mean,baseline,33,5.7102272727272725,0.2504985044865404,0.08457959454968428
+long56,LH8,variability,mid CV,historical_mean,baseline,31,2.4818548387096775,0.5278730703259005,-0.09777015437392796
+long56,LH8,variability,all-zero context,last_value,baseline,3,0.0,,
+long56,LH8,variability,high CV,last_value,baseline,33,2.037878787878788,0.911864406779661,-0.4440677966101695
+long56,LH8,variability,low CV,last_value,baseline,33,5.856060606060606,0.25689597873047526,-0.0322366234629445
+long56,LH8,variability,mid CV,last_value,baseline,31,2.879032258064516,0.6123499142367067,-0.10806174957118353
+long56,LH8,variability,all-zero context,lightgbm_lags,ml,3,1.277109800048712e-07,,
+long56,LH8,variability,high CV,lightgbm_lags,ml,33,1.903028587204841,0.8515246559696238,-0.5697699726163181
+long56,LH8,variability,low CV,lightgbm_lags,ml,33,5.268650470999961,0.23112723900697738,-0.03193277653241047
+long56,LH8,variability,mid CV,lightgbm_lags,ml,31,2.8122666899639173,0.5981493474365793,-0.256916343711834
+long56,LH8,variability,all-zero context,lstm_pooled,deep,3,9.365228224039808e-20,,
+long56,LH8,variability,high CV,lstm_pooled,deep,33,1.7960459491789127,0.803654458615649,-0.5066677363199986
+long56,LH8,variability,low CV,lstm_pooled,deep,33,5.132208465965408,0.22514174726069588,-0.04537067566055838
+long56,LH8,variability,mid CV,lstm_pooled,deep,31,2.82491319840693,0.6008391708446986,-0.27040877945473896
+long56,LH8,variability,all-zero context,moving_average_4,baseline,3,0.0,,
+long56,LH8,variability,high CV,moving_average_4,baseline,33,1.9621212121212122,0.8779661016949153,-0.4542372881355932
+long56,LH8,variability,low CV,moving_average_4,baseline,33,5.666666666666667,0.24858757062146894,0.042539049518112326
+long56,LH8,variability,mid CV,moving_average_4,baseline,31,2.7338709677419355,0.58147512864494,-0.11149228130360206
+long56,LH8,variability,all-zero context,nbeats,deep,3,0.0,,
+long56,LH8,variability,high CV,nbeats,deep,33,1.9344119985952064,0.8655674027612449,-0.534354975324442
+long56,LH8,variability,low CV,nbeats,deep,33,5.204499428414485,0.22831303574300835,-0.01589517813607996
+long56,LH8,variability,mid CV,nbeats,deep,31,2.828339334427109,0.6015678858815806,-0.2574723894367598
+long56,LH8,variability,all-zero context,timesfm_2p5_200m,foundation,3,0.0,,
+long56,LH8,variability,high CV,timesfm_2p5_200m,foundation,33,1.999979179338411,0.8949059378734585,-0.460476143273004
+long56,LH8,variability,low CV,timesfm_2p5_200m,foundation,33,5.400010439482602,0.2368897899673325,0.0177668592548719
+long56,LH8,variability,mid CV,timesfm_2p5_200m,foundation,31,2.581968554085301,0.5491665535275768,-0.1651241935751246
+long56,LH8,intermittency,context has zero weeks,arima,statistical,48,2.506689234417989,0.8269490257873778,-0.41819677578374226
+long56,LH8,intermittency,no zero weeks in context,arima,statistical,52,4.485547519430069,0.282297695625251,0.08717331063723013
+long56,LH8,intermittency,context has zero weeks,category_lifecycle,baseline,48,2.0836168094433165,0.6873787412596507,-0.3229201832777131
+long56,LH8,intermittency,no zero weeks in context,category_lifecycle,baseline,52,4.181938940886022,0.2631901058106786,0.029522266685919986
+long56,LH8,intermittency,context has zero weeks,chronos_2,foundation,48,2.3199326158869926,0.7653385949317913,-0.38358320709368904
+long56,LH8,intermittency,no zero weeks in context,chronos_2,foundation,52,4.1560895683673715,0.26156327691994347,-0.019808354356104955
+long56,LH8,intermittency,context has zero weeks,chronos_3_base,foundation,48,2.3125,0.7628865979381443,-0.41237113402061853
+long56,LH8,intermittency,no zero weeks in context,chronos_3_base,foundation,52,4.706730769230769,0.2962178517397882,0.013010590015128594
+long56,LH8,intermittency,context has zero weeks,chronos_3_small,foundation,48,2.296875,0.7577319587628866,-0.39690721649484534
+long56,LH8,intermittency,no zero weeks in context,chronos_3_small,foundation,52,4.6923076923076925,0.29531013615733737,0.010892586989409985
+long56,LH8,intermittency,context has zero weeks,chronos_bolt_base,foundation,48,2.33294365390676,0.7696308961341889,-0.3373410497994759
+long56,LH8,intermittency,no zero weeks in context,chronos_bolt_base,foundation,52,4.060872291716246,0.2555707826556669,-0.018479510731487882
+long56,LH8,intermittency,context has zero weeks,chronos_bolt_small,foundation,48,2.3309278687983688,0.7689658948613175,-0.392141578188469
+long56,LH8,intermittency,no zero weeks in context,chronos_bolt_small,foundation,52,4.1571947038173676,0.261632828560972,-0.008890383759352876
+long56,LH8,intermittency,context has zero weeks,chronos_bolt_tiny,foundation,48,2.3511588128392202,0.7756400207304645,-0.36552882467092745
+long56,LH8,intermittency,no zero weeks in context,chronos_bolt_tiny,foundation,52,4.169311872468545,0.26239542192842885,-0.01085448881862023
+long56,LH8,intermittency,context has zero weeks,chronos_t5_small,foundation,48,2.3644807203503055,0.7800348768165956,-0.5574963564466032
+long56,LH8,intermittency,no zero weeks in context,chronos_t5_small,foundation,52,4.228989254396695,0.26615121480015513,-0.06845411060437132
+long56,LH8,intermittency,context has zero weeks,croston_sba,statistical,48,2.430127171151558,0.8016914379056687,-0.2628004584018089
+long56,LH8,intermittency,no zero weeks in context,croston_sba,statistical,52,5.034121102115384,0.3168221450045386,0.09412660764901674
+long56,LH8,intermittency,context has zero weeks,ets,statistical,48,2.4478740483565393,0.8075460778083429,-0.3485566699977674
+long56,LH8,intermittency,no zero weeks in context,ets,statistical,52,4.344925602045855,0.2734476627006166,0.010328596072563364
+long56,LH8,intermittency,context has zero weeks,historical_mean,baseline,48,2.078125,0.6855670103092784,-0.3006872852233677
+long56,LH8,intermittency,no zero weeks in context,historical_mean,baseline,52,4.469951923076923,0.2813161875945537,0.07927382753403933
+long56,LH8,intermittency,context has zero weeks,last_value,baseline,48,2.34375,0.7731958762886598,-0.36769759450171824
+long56,LH8,intermittency,no zero weeks in context,last_value,baseline,52,4.5625,0.28714069591527985,-0.02329803328290469
+long56,LH8,intermittency,context has zero weeks,lightgbm_lags,ml,48,2.272725467978622,0.7497651028383083,-0.5024577667813147
+long56,LH8,intermittency,no zero weeks in context,lightgbm_lags,ml,52,4.12990104288075,0.25991510345512736,-0.03676843361348842
+long56,LH8,intermittency,context has zero weeks,lstm_pooled,deep,48,2.194780033070631,0.7240511449305175,-0.4769511191279317
+long56,LH8,intermittency,no zero weeks in context,lstm_pooled,deep,52,4.054908908903599,0.25519547747411453,-0.050242091487647904
+long56,LH8,intermittency,context has zero weeks,moving_average_4,baseline,48,2.1692708333333335,0.7156357388316151,-0.3642611683848797
+long56,LH8,intermittency,no zero weeks in context,moving_average_4,baseline,52,4.46875,0.2812405446293495,0.04266263237518911
+long56,LH8,intermittency,context has zero weeks,nbeats,deep,48,2.2945364090922595,0.7569604648551784,-0.4918853743596468
+long56,LH8,intermittency,no zero weeks in context,nbeats,deep,52,4.098554785040995,0.25794232837776915,-0.02096593763887792
+long56,LH8,intermittency,context has zero weeks,timesfm_2p5_200m,foundation,48,2.186035312624881,0.7211662887009916,-0.3744613245558442
+long56,LH8,intermittency,no zero weeks in context,timesfm_2p5_200m,foundation,52,4.2175189921489125,0.26542933445294215,0.011887777086105
+lifecycle12,C,category,FOODS,arima,statistical,46,7.195320048389558,0.4103964317742339,-0.08830681270321655
+lifecycle12,C,category,HOBBIES,arima,statistical,20,1.6874999996552908,0.6192660549193728,-0.15825688098694263
+lifecycle12,C,category,HOUSEHOLD,arima,statistical,34,2.336560456429789,0.5125358420555666,0.15887096708140244
+lifecycle12,C,category,FOODS,category_lifecycle,baseline,46,7.1262737401580605,0.40645826664261725,-0.15083478485260954
+lifecycle12,C,category,HOBBIES,category_lifecycle,baseline,20,1.9974015995852927,0.7329914126918505,-0.07225004186818032
+lifecycle12,C,category,HOUSEHOLD,category_lifecycle,baseline,34,2.106764850568047,0.46212906399557163,0.0982037815550943
+lifecycle12,C,category,FOODS,chronos_2,foundation,46,7.664516306833861,0.43715778067496297,-0.19628591714867602
+lifecycle12,C,category,HOBBIES,chronos_2,foundation,20,1.9516948323696852,0.7162182871081414,-0.21462568230585222
+lifecycle12,C,category,HOUSEHOLD,chronos_2,foundation,34,2.3563247638590195,0.5168712385239139,0.09956365275767541
+lifecycle12,C,category,FOODS,chronos_3_base,foundation,46,8.027173913043478,0.4578425294482331,-0.15654060756354618
+lifecycle12,C,category,HOBBIES,chronos_3_base,foundation,20,2.075,0.7614678899082569,-0.23853211009174313
+lifecycle12,C,category,HOUSEHOLD,chronos_3_base,foundation,34,2.8088235294117645,0.6161290322580645,0.20967741935483872
+lifecycle12,C,category,FOODS,chronos_3_small,foundation,46,6.75,0.38499690018598887,-0.06881587104773713
+lifecycle12,C,category,HOBBIES,chronos_3_small,foundation,20,1.975,0.7247706422018348,-0.23853211009174313
+lifecycle12,C,category,HOUSEHOLD,chronos_3_small,foundation,34,2.573529411764706,0.5645161290322581,0.19032258064516128
+lifecycle12,C,category,FOODS,chronos_bolt_base,foundation,46,7.430330426315552,0.4238006194798703,-0.1859723746465242
+lifecycle12,C,category,HOBBIES,chronos_bolt_base,foundation,20,1.9387500509619713,0.7114679086098977,-0.23697091392967679
+lifecycle12,C,category,HOUSEHOLD,chronos_bolt_base,foundation,34,2.3946093513685116,0.5252691480421251,0.11759307860366759
+lifecycle12,C,category,FOODS,chronos_bolt_small,foundation,46,7.480781765371995,0.4266781912053462,-0.17532678004601066
+lifecycle12,C,category,HOBBIES,chronos_bolt_small,foundation,20,1.9403055507689715,0.7120387342271455,-0.2015750949535895
+lifecycle12,C,category,HOUSEHOLD,chronos_bolt_small,foundation,34,2.4165422184502376,0.530080228563278,0.12464393425372339
+lifecycle12,C,category,FOODS,chronos_bolt_tiny,foundation,46,7.061985584784679,0.4027914902667021,-0.14311356818030568
+lifecycle12,C,category,HOBBIES,chronos_bolt_tiny,foundation,20,1.9681721340864897,0.7222650033344916,-0.19223601241177374
+lifecycle12,C,category,HOUSEHOLD,chronos_bolt_tiny,foundation,34,2.5658792576149985,0.5628380307026448,0.16941577155263193
+lifecycle12,C,category,FOODS,chronos_t5_small,foundation,46,8.251707791542488,0.47064917347917473,-0.3207718532148709
+lifecycle12,C,category,HOBBIES,chronos_t5_small,foundation,20,1.9586933988815871,0.7187865683969127,-0.3909680165036436
+lifecycle12,C,category,HOUSEHOLD,chronos_t5_small,foundation,34,2.5577979574813714,0.5610653584152685,-0.06484277979001372
+lifecycle12,C,category,FOODS,croston_sba,statistical,46,10.003208090588853,0.5705487565617945,-0.4056895470646225
+lifecycle12,C,category,HOBBIES,croston_sba,statistical,20,2.7132338052189624,0.9956821303555825,-0.02319563350442049
+lifecycle12,C,category,HOUSEHOLD,croston_sba,statistical,34,2.5126416269057508,0.5511600988051324,0.00636715212823823
+lifecycle12,C,category,FOODS,ets,statistical,46,6.993612381558256,0.39889171674107843,-0.09600652051923513
+lifecycle12,C,category,HOBBIES,ets,statistical,20,1.82015054651119,0.6679451546830055,-0.13918683799385806
+lifecycle12,C,category,HOUSEHOLD,ets,statistical,34,2.414264716422902,0.5295806474734107,0.1928558457627918
+lifecycle12,C,category,FOODS,historical_mean,baseline,46,7.334239130434782,0.41831990080595166,-0.18908865468071917
+lifecycle12,C,category,HOBBIES,historical_mean,baseline,20,2.00625,0.7362385321100917,-0.13761467889908258
+lifecycle12,C,category,HOUSEHOLD,historical_mean,baseline,34,2.0808823529411766,0.45645161290322583,0.020161290322580645
+lifecycle12,C,category,FOODS,last_value,baseline,46,6.815217391304348,0.38871667699938006,-0.1060136391816491
+lifecycle12,C,category,HOBBIES,last_value,baseline,20,2.1,0.7706422018348624,-0.1743119266055046
+lifecycle12,C,category,HOUSEHOLD,last_value,baseline,34,2.9705882352941178,0.6516129032258065,0.27741935483870966
+lifecycle12,C,category,FOODS,lightgbm_lags,ml,46,5.312075572081093,0.30298261167480506,-0.11328071575378199
+lifecycle12,C,category,HOBBIES,lightgbm_lags,ml,20,1.9261702700934085,0.7068514752636361,-0.2929880544515449
+lifecycle12,C,category,HOUSEHOLD,lightgbm_lags,ml,34,2.170609574605324,0.47613371313923236,0.0782563179198047
+lifecycle12,C,category,FOODS,lstm_pooled,deep,46,5.2331245112608755,0.29847951335151923,-0.1222190851458252
+lifecycle12,C,category,HOBBIES,lstm_pooled,deep,20,1.9391133688487572,0.7116012362747732,-0.3051517398057972
+lifecycle12,C,category,HOUSEHOLD,lstm_pooled,deep,34,2.189514290667718,0.48028055408195097,0.11185143776024041
+lifecycle12,C,category,FOODS,moving_average_4,baseline,46,5.4375,0.310136391816491,0.010849349039057656
+lifecycle12,C,category,HOBBIES,moving_average_4,baseline,20,1.93125,0.7087155963302753,-0.1926605504587156
+lifecycle12,C,category,HOUSEHOLD,moving_average_4,baseline,34,2.150735294117647,0.4717741935483871,0.10806451612903226
+lifecycle12,C,category,FOODS,nbeats,deep,46,5.15554281594535,0.29405451895038576,-0.10481549700414952
+lifecycle12,C,category,HOBBIES,nbeats,deep,20,1.76258095229257,0.6468186980890165,-0.3022116711576055
+lifecycle12,C,category,HOUSEHOLD,nbeats,deep,34,2.293913529833149,0.5031810323504972,0.1893995193051054
+lifecycle12,C,category,FOODS,timesfm_2p5_200m,foundation,46,7.490498940460384,0.4272324256183232,-0.2199420602362827
+lifecycle12,C,category,HOBBIES,timesfm_2p5_200m,foundation,20,1.9025309610646217,0.6981764994732557,-0.30738659626847015
+lifecycle12,C,category,HOUSEHOLD,timesfm_2p5_200m,foundation,34,2.0680266065139543,0.45363164271919,0.07091532029331692
+lifecycle12,C,variability,all-zero context,arima,statistical,1,4.5,1.0,-1.0
+lifecycle12,C,variability,high CV,arima,statistical,33,1.032196969619719,1.1260330577669662,0.10743801619353503
+lifecycle12,C,variability,low CV,arima,statistical,33,4.097180134746009,0.4018036982068894,0.041984480758181834
+lifecycle12,C,variability,mid CV,arima,statistical,33,8.194191917986949,0.4194002842862649,-0.10561802609739863
+lifecycle12,C,variability,all-zero context,category_lifecycle,baseline,1,4.5,1.0,-1.0
+lifecycle12,C,variability,high CV,category_lifecycle,baseline,33,1.4892174765422053,1.6246008835005876,0.8606242421228876
+lifecycle12,C,variability,low CV,category_lifecycle,baseline,33,3.895187225540281,0.3819945867543218,0.07276768451235396
+lifecycle12,C,variability,mid CV,category_lifecycle,baseline,33,7.79397799362328,0.39891628350456493,-0.24255060765727843
+lifecycle12,C,variability,all-zero context,chronos_2,foundation,1,4.49999997333302,0.9999999940740045,-0.9999999940740045
+lifecycle12,C,variability,high CV,chronos_2,foundation,33,0.933479967668201,1.0183417829107646,-0.2847175814888694
+lifecycle12,C,variability,low CV,chronos_2,foundation,33,4.051987846692403,0.39737176505452987,0.029405610876664365
+lifecycle12,C,variability,mid CV,chronos_2,foundation,33,9.172613663203789,0.46947848140476933,-0.2347446404579491
+lifecycle12,C,variability,all-zero context,chronos_3_base,foundation,1,4.5,1.0,-1.0
+lifecycle12,C,variability,high CV,chronos_3_base,foundation,33,0.9924242424242424,1.0826446280991735,-0.33884297520661155
+lifecycle12,C,variability,low CV,chronos_3_base,foundation,33,4.166666666666667,0.4086181277860327,0.07429420505200594
+lifecycle12,C,variability,mid CV,chronos_3_base,foundation,33,10.045454545454545,0.5141527723924002,-0.1814656843737883
+lifecycle12,C,variability,all-zero context,chronos_3_small,foundation,1,4.5,1.0,-1.0
+lifecycle12,C,variability,high CV,chronos_3_small,foundation,33,1.0909090909090908,1.1900826446280992,-0.2644628099173554
+lifecycle12,C,variability,low CV,chronos_3_small,foundation,33,3.992424242424242,0.3915304606240713,0.0913818722139673
+lifecycle12,C,variability,mid CV,chronos_3_small,foundation,33,8.037878787878787,0.4113997673516867,-0.08879410624272974
+lifecycle12,C,variability,all-zero context,chronos_bolt_base,foundation,1,4.499999977870741,0.9999999950823868,-0.9999999950823868
+lifecycle12,C,variability,high CV,chronos_bolt_base,foundation,33,0.9356884586088585,1.0207510457551183,-0.256433117488199
+lifecycle12,C,variability,low CV,chronos_bolt_base,foundation,33,4.06547114072424,0.3986940494618125,0.0239697507905039
+lifecycle12,C,variability,mid CV,chronos_bolt_base,foundation,33,8.862080358194582,0.4535845704853373,-0.2178882158001341
+lifecycle12,C,variability,all-zero context,chronos_bolt_small,foundation,1,4.499999759753649,0.999999946611922,-0.999999946611922
+lifecycle12,C,variability,high CV,chronos_bolt_small,foundation,33,0.9210968760378433,1.0048329556776472,-0.23277627141022486
+lifecycle12,C,variability,low CV,chronos_bolt_small,foundation,33,4.029707608800946,0.39518677887200954,0.025207146847230365
+lifecycle12,C,variability,mid CV,chronos_bolt_small,foundation,33,9.006301814859563,0.4609662037849796,-0.20164064198050585
+lifecycle12,C,variability,all-zero context,chronos_bolt_tiny,foundation,1,4.499999981323988,0.9999999958497752,-0.9999999958497752
+lifecycle12,C,variability,high CV,chronos_bolt_tiny,foundation,33,0.9356347727730419,1.020692479388773,-0.20727164255193442
+lifecycle12,C,variability,low CV,chronos_bolt_tiny,foundation,33,4.117942276326093,0.4038398071879972,0.03445103627257326
+lifecycle12,C,variability,mid CV,chronos_bolt_tiny,foundation,33,8.490503992095139,0.4345663152216201,-0.1558143735717738
+lifecycle12,C,variability,all-zero context,chronos_t5_small,foundation,1,4.499999986030161,0.9999999968955914,-0.9999999968955914
+lifecycle12,C,variability,high CV,chronos_t5_small,foundation,33,0.788019036888286,0.8596571311508575,-0.5290573807548701
+lifecycle12,C,variability,low CV,chronos_t5_small,foundation,33,4.0903439323107404,0.40113328310922564,-0.07084310851869399
+lifecycle12,C,variability,mid CV,chronos_t5_small,foundation,33,10.310047847677417,0.5276953531963626,-0.3811061583781133
+lifecycle12,C,variability,all-zero context,croston_sba,statistical,1,4.5,1.0,-1.0
+lifecycle12,C,variability,high CV,croston_sba,statistical,33,2.335923752731042,2.5482804575247733,1.9173293992265814
+lifecycle12,C,variability,low CV,croston_sba,statistical,33,4.022236803107759,0.39445412927951273,-0.1886285981940676
+lifecycle12,C,variability,mid CV,croston_sba,statistical,33,11.682508037684288,0.5979414738171097,-0.49242584596825495
+lifecycle12,C,variability,all-zero context,ets,statistical,1,4.5,1.0,-1.0
+lifecycle12,C,variability,high CV,ets,statistical,33,1.2051555844905688,1.3147151830806205,0.34924161477431226
+lifecycle12,C,variability,low CV,ets,statistical,33,4.077794366227217,0.39990256786180733,0.04724935256254045
+lifecycle12,C,variability,mid CV,ets,statistical,33,7.9199040141392505,0.4053615082847542,-0.11955990905066065
+lifecycle12,C,variability,all-zero context,historical_mean,baseline,1,4.5,1.0,-1.0
+lifecycle12,C,variability,high CV,historical_mean,baseline,33,1.4375,1.5681818181818181,0.7520661157024794
+lifecycle12,C,variability,low CV,historical_mean,baseline,33,3.778409090909091,0.37054234769687966,0.018573551263001486
+lifecycle12,C,variability,mid CV,historical_mean,baseline,33,8.231060606060606,0.42128732066692515,-0.28131058549825516
+lifecycle12,C,variability,all-zero context,last_value,baseline,1,4.5,1.0,-1.0
+lifecycle12,C,variability,high CV,last_value,baseline,33,0.9924242424242424,1.0826446280991735,-0.2727272727272727
+lifecycle12,C,variability,low CV,last_value,baseline,33,4.5606060606060606,0.4472511144130758,0.09361069836552749
+lifecycle12,C,variability,mid CV,last_value,baseline,33,8.143939393939394,0.416828227995347,-0.10973245443970531
+lifecycle12,C,variability,all-zero context,lightgbm_lags,ml,1,4.5,1.0,-1.0
+lifecycle12,C,variability,high CV,lightgbm_lags,ml,33,0.9316870805281405,1.0163859060306988,-0.19023409692359175
+lifecycle12,C,variability,low CV,lightgbm_lags,ml,33,3.594478338602498,0.3525045621809285,0.007592193863809968
+lifecycle12,C,variability,mid CV,lightgbm_lags,ml,33,6.145943891602071,0.31456556560351817,-0.13571028886963638
+lifecycle12,C,variability,all-zero context,lstm_pooled,deep,1,4.499998807956885,0.9999997351015301,-0.9999997351015301
+lifecycle12,C,variability,high CV,lstm_pooled,deep,33,0.9338597735135578,1.0187561165602448,-0.21995121566045264
+lifecycle12,C,variability,low CV,lstm_pooled,deep,33,3.534829127686945,0.3466548624477539,0.002398283922433145
+lifecycle12,C,variability,mid CV,lstm_pooled,deep,33,6.120689340306192,0.3132729712758501,-0.13573786521116693
+lifecycle12,C,variability,all-zero context,moving_average_4,baseline,1,4.5,1.0,-1.0
+lifecycle12,C,variability,high CV,moving_average_4,baseline,33,1.0454545454545454,1.140495867768595,0.23140495867768596
+lifecycle12,C,variability,low CV,moving_average_4,baseline,33,3.856060606060606,0.37815750371471024,0.07726597325408618
+lifecycle12,C,variability,mid CV,moving_average_4,baseline,33,5.928030303030303,0.30341217526172937,-0.02093834819697557
+lifecycle12,C,variability,all-zero context,nbeats,deep,1,4.5,1.0,-1.0
+lifecycle12,C,variability,high CV,nbeats,deep,33,0.9259504876874394,1.010127804749934,-0.18144882605051282
+lifecycle12,C,variability,low CV,nbeats,deep,33,3.4523981109713064,0.33857098859451146,0.034278557534823624
+lifecycle12,C,variability,mid CV,nbeats,deep,33,6.103458934482605,0.312391073808338,-0.11352185582331893
+lifecycle12,C,variability,all-zero context,timesfm_2p5_200m,foundation,1,4.5,1.0,-1.0
+lifecycle12,C,variability,high CV,timesfm_2p5_200m,foundation,33,0.8454385229358168,0.9222965704754365,-0.3257019929587841
+lifecycle12,C,variability,low CV,timesfm_2p5_200m,foundation,33,3.7811571305448357,0.37081184341152923,0.05499932936006634
+lifecycle12,C,variability,mid CV,timesfm_2p5_200m,foundation,33,8.962085410275243,0.45870309195670106,-0.2904982636283654
+lifecycle12,C,intermittency,context has zero weeks,arima,statistical,51,1.795778866909092,0.9274402249353285,-0.08953586552603905
+lifecycle12,C,intermittency,no zero weeks in context,arima,statistical,49,7.195776643372952,0.3844023499866717,-0.050561763794623904
+lifecycle12,C,intermittency,context has zero weeks,category_lifecycle,baseline,51,2.1242402767919644,1.0970759910520527,0.18071334412289297
+lifecycle12,C,intermittency,no zero weeks in context,category_lifecycle,baseline,49,6.756130098814287,0.3609161895251023,-0.13977622006709348
+lifecycle12,C,intermittency,context has zero weeks,chronos_2,foundation,51,1.4946855887216708,0.7719388863271414,-0.3262643343603172
+lifecycle12,C,intermittency,no zero weeks in context,chronos_2,foundation,49,8.07117803486026,0.43116677427980676,-0.1333886319657183
+lifecycle12,C,intermittency,context has zero weeks,chronos_3_base,foundation,51,1.4803921568627452,0.7645569620253164,-0.3392405063291139
+lifecycle12,C,intermittency,no zero weeks in context,chronos_3_base,foundation,49,8.790816326530612,0.4696102480239847,-0.07985827200872173
+lifecycle12,C,intermittency,context has zero weeks,chronos_3_small,foundation,51,1.5,0.7746835443037975,-0.3189873417721519
+lifecycle12,C,intermittency,no zero weeks in context,chronos_3_small,foundation,49,7.36734693877551,0.39356772962660125,-0.008176614881439084
+lifecycle12,C,intermittency,context has zero weeks,chronos_bolt_base,foundation,51,1.4799068408020952,0.7643063177813353,-0.3282777273979264
+lifecycle12,C,intermittency,no zero weeks in context,chronos_bolt_base,foundation,49,7.887993259089334,0.4213809427041454,-0.12238460855543792
+lifecycle12,C,intermittency,context has zero weeks,chronos_bolt_small,foundation,51,1.497703479311437,0.7734974931127422,-0.2783444443650397
+lifecycle12,C,intermittency,no zero weeks in context,chronos_bolt_small,foundation,49,7.9326863307125715,0.42376847119641975,-0.1151055514763733
+lifecycle12,C,intermittency,context has zero weeks,chronos_bolt_tiny,foundation,51,1.4872913963936922,0.7681201135805398,-0.3070559471463363
+lifecycle12,C,intermittency,no zero weeks in context,chronos_bolt_tiny,foundation,49,7.665363533156259,0.40948794017406015,-0.0755701673943849
+lifecycle12,C,intermittency,context has zero weeks,chronos_t5_small,foundation,51,1.573186206845932,0.8124809777128357,-0.5923939130304358
+lifecycle12,C,intermittency,no zero weeks in context,chronos_t5_small,foundation,49,8.683368579465515,0.46387033021947155,-0.252452426789794
+lifecycle12,C,intermittency,context has zero weeks,croston_sba,statistical,51,2.706965402426705,1.3980277015064502,0.42262944745587844
+lifecycle12,C,intermittency,no zero weeks in context,croston_sba,statistical,49,9.424220980867348,0.5034470733851186,-0.4025080742327609
+lifecycle12,C,intermittency,context has zero weeks,ets,statistical,51,1.8791518679162345,0.9704986862149667,0.007105826361471615
+lifecycle12,C,intermittency,no zero weeks in context,ets,statistical,49,7.027702766868454,0.3754237509692605,-0.060860164327490834
+lifecycle12,C,intermittency,context has zero weeks,historical_mean,baseline,51,2.093137254901961,1.081012658227848,0.11139240506329114
+lifecycle12,C,intermittency,no zero weeks in context,historical_mean,baseline,49,6.969387755102041,0.37230853093485966,-0.18301989642954483
+lifecycle12,C,intermittency,context has zero weeks,last_value,baseline,51,1.4950980392156863,0.7721518987341772,-0.34177215189873417
+lifecycle12,C,intermittency,no zero weeks in context,last_value,baseline,49,7.760204081632653,0.4145543744889616,-0.019896429544835104
+lifecycle12,C,intermittency,context has zero weeks,lightgbm_lags,ml,51,1.5053983168562162,0.7774715357940964,-0.285791106348442
+lifecycle12,C,intermittency,no zero weeks in context,lightgbm_lags,ml,49,5.712332512132907,0.30515594777270366,-0.07301950961412484
+lifecycle12,C,intermittency,context has zero weeks,lstm_pooled,deep,51,1.4572460822336797,0.7526030399384067,-0.2731735929528951
+lifecycle12,C,intermittency,no zero weeks in context,lstm_pooled,deep,49,5.706733277219595,0.30485683356092685,-0.07728274388943943
+lifecycle12,C,intermittency,context has zero weeks,moving_average_4,baseline,51,1.7009803921568627,0.8784810126582279,-0.02278481012658228
+lifecycle12,C,intermittency,no zero weeks in context,moving_average_4,baseline,49,5.614795918367347,0.29994548923412373,0.018806214227309895
+lifecycle12,C,intermittency,context has zero weeks,nbeats,deep,51,1.4710531676830987,0.7597337878667143,-0.24237194845071713
+lifecycle12,C,intermittency,no zero weeks in context,nbeats,deep,49,5.619917082486256,0.3002190646408575,-0.052017529583141375
+lifecycle12,C,intermittency,context has zero weeks,timesfm_2p5_200m,foundation,51,1.5781257882276003,0.8150320526542543,-0.22079526528338841
+lifecycle12,C,intermittency,no zero weeks in context,timesfm_2p5_200m,foundation,49,7.6008583653946316,0.4060420385983504,-0.17589581246660657
+long56,LH13,category,FOODS,arima,statistical,45,4.591400848745384,0.28907035773842926,0.04987822716693025
+long56,LH13,category,HOBBIES,arima,statistical,21,1.9968759825986995,0.4235797538845726,-0.0453617080524327
+long56,LH13,category,HOUSEHOLD,arima,statistical,34,2.053781511781313,0.4419529835478775,-0.14157045508514937
+long56,LH13,category,FOODS,category_lifecycle,baseline,45,4.763739508805426,0.29992064063832696,-0.07201586078797113
+long56,LH13,category,HOBBIES,category_lifecycle,baseline,21,1.9901129029569873,0.4221451612333003,-0.0463325166594607
+long56,LH13,category,HOUSEHOLD,category_lifecycle,baseline,34,2.168765415575043,0.4666963552503257,-0.0908294454119499
+long56,LH13,category,FOODS,chronos_2,foundation,45,4.429220041498567,0.278859603871893,-0.031687820057906504
+long56,LH13,category,HOBBIES,chronos_2,foundation,21,2.5686818393213406,0.5448719053105875,-0.2721450183578212
+long56,LH13,category,HOUSEHOLD,chronos_2,foundation,34,1.9814207410746985,0.42638167845911235,-0.18951652407975525
+long56,LH13,category,FOODS,chronos_3_base,foundation,45,4.677777777777778,0.2945085694298706,0.007694998251136761
+long56,LH13,category,HOBBIES,chronos_3_base,foundation,21,2.4761904761904763,0.5252525252525253,-0.3181818181818182
+long56,LH13,category,HOUSEHOLD,chronos_3_base,foundation,34,2.0441176470588234,0.439873417721519,-0.2088607594936709
+long56,LH13,category,FOODS,chronos_3_small,foundation,45,4.622222222222222,0.29101084295208113,0.002098635886673662
+long56,LH13,category,HOBBIES,chronos_3_small,foundation,21,2.4047619047619047,0.51010101010101,-0.2676767676767677
+long56,LH13,category,HOUSEHOLD,chronos_3_small,foundation,34,1.9926470588235294,0.4287974683544304,-0.19145569620253164
+long56,LH13,category,FOODS,chronos_bolt_base,foundation,45,4.439136946532462,0.27948396305555895,-0.03445402178659269
+long56,LH13,category,HOBBIES,chronos_bolt_base,foundation,21,2.35380503286918,0.49929197666922,-0.21226024228816082
+long56,LH13,category,HOUSEHOLD,chronos_bolt_base,foundation,34,2.0328931730678854,0.4374580245842285,-0.16945389387068116
+long56,LH13,category,FOODS,chronos_bolt_small,foundation,45,4.347691935371515,0.2737266695931698,-0.03985869012596415
+long56,LH13,category,HOBBIES,chronos_bolt_small,foundation,21,2.4221345253643536,0.5137861114409235,-0.23489069855875438
+long56,LH13,category,HOUSEHOLD,chronos_bolt_small,foundation,34,2.000510542692274,0.43048961045276785,-0.1881257603568868
+long56,LH13,category,FOODS,chronos_bolt_tiny,foundation,45,4.452704933008692,0.2803381909554266,-0.035973931573007135
+long56,LH13,category,HOBBIES,chronos_bolt_tiny,foundation,21,2.519412318155879,0.534420794760338,-0.24906880792343256
+long56,LH13,category,HOUSEHOLD,chronos_bolt_tiny,foundation,34,2.0366540375498405,0.4382673245360416,-0.16847740156991697
+long56,LH13,category,FOODS,chronos_t5_small,foundation,45,4.67509880099748,0.2943399035255496,-0.10350911778765431
+long56,LH13,category,HOBBIES,chronos_t5_small,foundation,21,2.7213398114737166,0.5772538994035156,-0.2794862851177045
+long56,LH13,category,HOUSEHOLD,chronos_t5_small,foundation,34,2.0325520547128986,0.43738461936859846,-0.2476757310389585
+long56,LH13,category,FOODS,croston_sba,statistical,45,4.934583259544679,0.3106768054277867,-0.08607267353936915
+long56,LH13,category,HOBBIES,croston_sba,statistical,21,2.0773816451069136,0.44065671259843625,-0.05865561960819436
+long56,LH13,category,HOUSEHOLD,croston_sba,statistical,34,2.432270075303861,0.5233998896223498,-0.10213256079487497
+long56,LH13,category,FOODS,ets,statistical,45,4.661248096194772,0.293467875940909,0.03531479539135918
+long56,LH13,category,HOBBIES,ets,statistical,21,1.9558887152373985,0.41488548505035727,-0.040805051678026776
+long56,LH13,category,HOUSEHOLD,ets,statistical,34,2.039709886357676,0.43892491225418345,-0.14043675608952436
+long56,LH13,category,FOODS,historical_mean,baseline,45,4.718376068376068,0.2970646003174859,-0.0032017650065918877
+long56,LH13,category,HOBBIES,historical_mean,baseline,21,1.948717948717949,0.41336441336441343,-0.034188034188034205
+long56,LH13,category,HOUSEHOLD,historical_mean,baseline,34,2.175339366515837,0.46811100292112945,-0.07351509250243428
+long56,LH13,category,FOODS,last_value,baseline,45,4.872222222222222,0.3067506121021336,-0.026232948583420776
+long56,LH13,category,HOBBIES,last_value,baseline,21,2.738095238095238,0.5808080808080808,-0.24242424242424243
+long56,LH13,category,HOUSEHOLD,last_value,baseline,34,2.1470588235294117,0.4620253164556962,-0.189873417721519
+long56,LH13,category,FOODS,lightgbm_lags,ml,45,4.552620061596211,0.286628755189688,-0.0695664658682989
+long56,LH13,category,HOBBIES,lightgbm_lags,ml,21,2.5369088662197132,0.5381321837435755,-0.3026409428317184
+long56,LH13,category,HOUSEHOLD,lightgbm_lags,ml,34,1.9665380354640556,0.42317907092264484,-0.20540970515182913
+long56,LH13,category,FOODS,lstm_pooled,deep,45,4.923016283581132,0.309948559302065,-0.11496851012533116
+long56,LH13,category,HOBBIES,lstm_pooled,deep,21,2.490237644537352,0.5282322276291352,-0.3030954100753475
+long56,LH13,category,HOUSEHOLD,lstm_pooled,deep,34,2.0063175573096093,0.431739221193207,-0.22089563760004066
+long56,LH13,category,FOODS,moving_average_4,baseline,45,4.783333333333333,0.3011542497376705,0.010842952081147255
+long56,LH13,category,HOBBIES,moving_average_4,baseline,21,2.3214285714285716,0.49242424242424243,-0.08080808080808081
+long56,LH13,category,HOUSEHOLD,moving_average_4,baseline,34,2.1323529411764706,0.4588607594936709,-0.11075949367088607
+long56,LH13,category,FOODS,nbeats,deep,45,4.739345315022343,0.2983848047233374,-0.07753260579008972
+long56,LH13,category,HOBBIES,nbeats,deep,21,2.470157295300527,0.5239727596092028,-0.29016993492117243
+long56,LH13,category,HOUSEHOLD,nbeats,deep,34,2.044869971255102,0.44003531027008524,-0.19132560638832372
+long56,LH13,category,FOODS,timesfm_2p5_200m,foundation,45,4.669547456088993,0.293990395976222,-0.036203326530371484
+long56,LH13,category,HOBBIES,timesfm_2p5_200m,foundation,21,2.0139258789519467,0.4271963985655645,-0.12600819115536382
+long56,LH13,category,HOUSEHOLD,timesfm_2p5_200m,foundation,34,1.9518360620748032,0.420015355130021,-0.15984860566574371
+long56,LH13,variability,all-zero context,arima,statistical,2,0.0,,
+long56,LH13,variability,high CV,arima,statistical,33,2.1955768197942183,0.9348907748801186,-0.36205045287780285
+long56,LH13,variability,low CV,arima,statistical,33,5.129599624049004,0.23212449447187816,0.06526086715476431
+long56,LH13,variability,mid CV,arima,statistical,32,2.395161955682915,0.46451625807183805,-0.06509730550098901
+long56,LH13,variability,all-zero context,category_lifecycle,baseline,2,0.0,,
+long56,LH13,variability,high CV,category_lifecycle,baseline,33,2.293625801053748,0.9766406636744991,-0.3538532041756094
+long56,LH13,variability,low CV,category_lifecycle,baseline,33,5.408634939310801,0.24475139252280623,-0.015566844225658339
+long56,LH13,variability,mid CV,category_lifecycle,baseline,32,2.3663771423706956,0.45893374882340765,-0.19173068816609698
+long56,LH13,variability,all-zero context,chronos_2,foundation,2,2.3768528034651126e-08,,
+long56,LH13,variability,high CV,chronos_2,foundation,33,2.067437885950009,0.8803283901464555,-0.5122303219091507
+long56,LH13,variability,low CV,chronos_2,foundation,33,4.975517500530589,0.22515197465548092,-0.009662012061641197
+long56,LH13,variability,mid CV,chronos_2,foundation,32,2.7564999340102077,0.5345939265959191,-0.1987331200729717
+long56,LH13,variability,all-zero context,chronos_3_base,foundation,2,0.0,,
+long56,LH13,variability,high CV,chronos_3_base,foundation,33,1.9242424242424243,0.8193548387096774,-0.535483870967742
+long56,LH13,variability,low CV,chronos_3_base,foundation,33,5.295454545454546,0.2396297565992458,0.02296880356530682
+long56,LH13,variability,mid CV,chronos_3_base,foundation,32,2.9296875,0.5681818181818182,-0.20757575757575758
+long56,LH13,variability,all-zero context,chronos_3_small,foundation,2,0.0,,
+long56,LH13,variability,high CV,chronos_3_small,foundation,33,1.9015151515151516,0.8096774193548387,-0.5258064516129032
+long56,LH13,variability,low CV,chronos_3_small,foundation,33,5.28030303030303,0.23894412067192322,0.01748371614672609
+long56,LH13,variability,mid CV,chronos_3_small,foundation,32,2.7890625,0.5409090909090909,-0.16515151515151516
+long56,LH13,variability,all-zero context,chronos_bolt_base,foundation,2,0.0,,
+long56,LH13,variability,high CV,chronos_bolt_base,foundation,33,1.9674192245936755,0.8377397988592424,-0.37423196757032023
+long56,LH13,variability,low CV,chronos_bolt_base,foundation,33,5.1205512682596845,0.2317150385362627,-0.021830762294943216
+long56,LH13,variability,mid CV,chronos_bolt_base,foundation,32,2.637700309511274,0.5115539994203683,-0.16660866908954852
+long56,LH13,variability,all-zero context,chronos_bolt_small,foundation,2,7.768673393471204e-08,,
+long56,LH13,variability,high CV,chronos_bolt_small,foundation,33,2.004340588256265,0.8534611537091193,-0.4536291942000389
+long56,LH13,variability,low CV,chronos_bolt_small,foundation,33,4.98709931156852,0.2256760744350513,-0.018117955828677475
+long56,LH13,variability,mid CV,chronos_bolt_small,foundation,32,2.6190876164473593,0.5079442650079727,-0.20059555380633384
+long56,LH13,variability,all-zero context,chronos_bolt_tiny,foundation,2,1.0674337502791786e-07,,
+long56,LH13,variability,high CV,chronos_bolt_tiny,foundation,33,2.0909600916008153,0.8903442970687343,-0.3982939121703948
+long56,LH13,variability,low CV,chronos_bolt_tiny,foundation,33,5.067445559935137,0.2293119005524299,-0.018030254898882093
+long56,LH13,variability,mid CV,chronos_bolt_tiny,foundation,32,2.6968197259120643,0.5230195832071882,-0.19983798581542392
+long56,LH13,variability,all-zero context,chronos_t5_small,foundation,2,1.3969838619232178e-08,,
+long56,LH13,variability,high CV,chronos_t5_small,foundation,33,2.1352925488691654,0.909221343389451,-0.5831802122888823
+long56,LH13,variability,low CV,chronos_t5_small,foundation,33,5.339649319648743,0.24162965724841756,-0.06473022819913983
+long56,LH13,variability,mid CV,chronos_t5_small,foundation,32,2.8112896955325803,0.545219819739652,-0.29323675352038
+long56,LH13,variability,all-zero context,croston_sba,statistical,2,0.0,,
+long56,LH13,variability,high CV,croston_sba,statistical,33,2.5462407009306323,1.0842057178156241,-0.25882700990168406
+long56,LH13,variability,low CV,croston_sba,statistical,33,5.629612946804367,0.2547510829544657,-0.0370956635570351
+long56,LH13,variability,mid CV,croston_sba,statistical,32,2.4554772941197496,0.4762137782535272,-0.2203223541982863
+long56,LH13,variability,all-zero context,ets,statistical,2,0.0,,
+long56,LH13,variability,high CV,ets,statistical,33,2.1839613609918707,0.9299448375836353,-0.320086637680955
+long56,LH13,variability,low CV,ets,statistical,33,5.228271789477109,0.23658960446039712,0.05009181332641424
+long56,LH13,variability,mid CV,ets,statistical,32,2.3617584224823367,0.4580379970874835,-0.07703150315338839
+long56,LH13,variability,all-zero context,historical_mean,baseline,2,0.0,,
+long56,LH13,variability,high CV,historical_mean,baseline,33,2.2995337995337994,0.9791563275434243,-0.33200992555831266
+long56,LH13,variability,low CV,historical_mean,baseline,33,5.349067599067598,0.24205585295746418,0.046385907544632246
+long56,LH13,variability,mid CV,historical_mean,baseline,32,2.337740384615384,0.4533799533799533,-0.15384615384615388
+long56,LH13,variability,all-zero context,last_value,baseline,2,0.0,,
+long56,LH13,variability,high CV,last_value,baseline,33,2.1363636363636362,0.9096774193548387,-0.4064516129032258
+long56,LH13,variability,low CV,last_value,baseline,33,5.507575757575758,0.24922865958176207,-0.03873842989372643
+long56,LH13,variability,mid CV,last_value,baseline,32,3.046875,0.5909090909090909,-0.07878787878787878
+long56,LH13,variability,all-zero context,lightgbm_lags,ml,2,1.270476509875655e-07,,
+long56,LH13,variability,high CV,lightgbm_lags,ml,33,2.0422444840034144,0.8696008770595185,-0.5545174025826352
+long56,LH13,variability,low CV,lightgbm_lags,ml,33,5.146401966292196,0.23288483357921488,-0.03852873982252363
+long56,LH13,variability,mid CV,lightgbm_lags,ml,32,2.743123407949092,0.5319996912386118,-0.24888870467916052
+long56,LH13,variability,all-zero context,lstm_pooled,deep,2,2.4384076744163444e-18,,
+long56,LH13,variability,high CV,lstm_pooled,deep,33,1.9581103460274611,0.8337760183084674,-0.5512462182379113
+long56,LH13,variability,low CV,lstm_pooled,deep,33,5.751229704225257,0.26025448095911347,-0.08222902512261773
+long56,LH13,variability,mid CV,lstm_pooled,deep,32,2.7386655808319467,0.531135142949226,-0.2690581846438738
+long56,LH13,variability,all-zero context,moving_average_4,baseline,2,0.0,,
+long56,LH13,variability,high CV,moving_average_4,baseline,33,2.090909090909091,0.8903225806451613,-0.432258064516129
+long56,LH13,variability,low CV,moving_average_4,baseline,33,5.488636363636363,0.24837161467260885,0.044909153239629754
+long56,LH13,variability,mid CV,moving_average_4,baseline,32,2.69921875,0.5234848484848484,-0.10303030303030303
+long56,LH13,variability,all-zero context,nbeats,deep,2,0.0,,
+long56,LH13,variability,high CV,nbeats,deep,33,2.000111551880798,0.8516604027363397,-0.5845563945754738
+long56,LH13,variability,low CV,nbeats,deep,33,5.502868195201133,0.24901563310474786,-0.03977803894149452
+long56,LH13,variability,mid CV,nbeats,deep,32,2.7209715545714444,0.5277035742199164,-0.24279662955959855
+long56,LH13,variability,all-zero context,timesfm_2p5_200m,foundation,2,0.0,,
+long56,LH13,variability,high CV,timesfm_2p5_200m,foundation,33,2.052655687188786,0.8740340345449025,-0.47910073965547545
+long56,LH13,variability,low CV,timesfm_2p5_200m,foundation,33,5.16686564503294,0.23381085538030447,-0.011650399144970068
+long56,LH13,variability,mid CV,timesfm_2p5_200m,foundation,32,2.516884410288185,0.4881230371467995,-0.10897489307504711
+long56,LH13,intermittency,context has zero weeks,arima,statistical,53,2.14441109664811,0.6867298375972799,-0.20963665561540898
+long56,LH13,intermittency,no zero weeks in context,arima,statistical,47,4.355791853326166,0.25391902896909124,0.0539366057318067
+long56,LH13,intermittency,context has zero weeks,category_lifecycle,baseline,53,2.183568349858004,0.6992696226131373,-0.26739188137384684
+long56,LH13,intermittency,no zero weeks in context,category_lifecycle,baseline,47,4.556798945647196,0.26563665171524736,-0.032443971045216013
+long56,LH13,intermittency,context has zero weeks,chronos_2,foundation,53,2.2854439774887063,0.7318944459631506,-0.3721726842931248
+long56,LH13,intermittency,no zero weeks in context,chronos_2,foundation,47,4.244616912400469,0.24743813318799632,-0.022251482490421266
+long56,LH13,intermittency,context has zero weeks,chronos_3_base,foundation,53,2.25,0.7205438066465257,-0.39123867069486407
+long56,LH13,intermittency,no zero weeks in context,chronos_3_base,foundation,47,4.526595744680851,0.2638759689922481,0.007131782945736434
+long56,LH13,intermittency,context has zero weeks,chronos_3_small,foundation,53,2.150943396226415,0.6888217522658611,-0.3504531722054381
+long56,LH13,intermittency,no zero weeks in context,chronos_3_small,foundation,47,4.51595744680851,0.26325581395348835,0.0034108527131782944
+long56,LH13,intermittency,context has zero weeks,chronos_bolt_base,foundation,53,2.150992944485174,0.6888376196840739,-0.2771584109552317
+long56,LH13,intermittency,no zero weeks in context,chronos_bolt_base,foundation,47,4.346953406612924,0.2534037954862728,-0.032922510731127834
+long56,LH13,intermittency,context has zero weeks,chronos_bolt_small,foundation,53,2.1721083824580956,0.695599663264526,-0.3433484352988295
+long56,LH13,intermittency,no zero weeks in context,chronos_bolt_small,foundation,47,4.242693112885698,0.24732598611550738,-0.03056481490763583
+long56,LH13,intermittency,context has zero weeks,chronos_bolt_tiny,foundation,53,2.2713781851296306,0.7273899928209693,-0.31905838454806434
+long56,LH13,intermittency,no zero weeks in context,chronos_bolt_tiny,foundation,47,4.300905832584868,0.25071947179099385,-0.029997452876364537
+long56,LH13,intermittency,context has zero weeks,chronos_t5_small,foundation,53,2.336910076714114,0.7483760366516498,-0.4875024852891352
+long56,LH13,intermittency,no zero weeks in context,chronos_t5_small,foundation,47,4.5271939974516,0.26391084388244984,-0.07454683826875318
+long56,LH13,intermittency,context has zero weeks,croston_sba,statistical,53,2.3983705989268156,0.7680582582665935,-0.24506545142987207
+long56,LH13,intermittency,no zero weeks in context,croston_sba,statistical,47,4.707761745616294,0.27443696377546145,-0.05321669723711225
+long56,LH13,intermittency,context has zero weeks,ets,statistical,53,2.129200229709023,0.6818586838343094,-0.19639370098482
+long56,LH13,intermittency,no zero weeks in context,ets,statistical,47,4.411326623624104,0.2571564047259943,0.03908924023651746
+long56,LH13,intermittency,context has zero weeks,historical_mean,baseline,53,2.1865021770682147,0.7002091564025099,-0.2363467348361608
+long56,LH13,intermittency,no zero weeks in context,historical_mean,baseline,47,4.496317512274959,0.26211091234347045,0.027072152653547985
+long56,LH13,intermittency,context has zero weeks,last_value,baseline,53,2.4622641509433962,0.7885196374622356,-0.25075528700906347
+long56,LH13,intermittency,no zero weeks in context,last_value,baseline,47,4.664893617021277,0.27193798449612405,-0.03875968992248062
+long56,LH13,intermittency,context has zero weeks,lightgbm_lags,ml,53,2.2714079909493448,0.7273995378871013,-0.4273314116973667
+long56,LH13,intermittency,no zero weeks in context,lightgbm_lags,ml,47,4.353631035061831,0.25379306498965093,-0.051368024307326
+long56,LH13,intermittency,context has zero weeks,lstm_pooled,deep,53,2.20947341908714,0.7075655058103831,-0.43507294559905735
+long56,LH13,intermittency,no zero weeks in context,lstm_pooled,deep,47,4.786030404964757,0.2789996019018215,-0.09311891653172376
+long56,LH13,intermittency,context has zero weeks,moving_average_4,baseline,53,2.2287735849056602,0.7137462235649547,-0.27341389728096677
+long56,LH13,intermittency,no zero weeks in context,moving_average_4,baseline,47,4.6462765957446805,0.27085271317829457,0.034108527131782945
+long56,LH13,intermittency,context has zero weeks,nbeats,deep,53,2.247345050377363,0.7196935810876147,-0.44040783532820316
+long56,LH13,intermittency,no zero weeks in context,nbeats,deep,47,4.586385824042334,0.2673614061767314,-0.05145451486288402
+long56,LH13,intermittency,context has zero weeks,timesfm_2p5_200m,foundation,53,2.113271290278238,0.6767575733217318,-0.2649713006838481
+long56,LH13,intermittency,no zero weeks in context,timesfm_2p5_200m,foundation,47,4.399598440591325,0.2564727152964866,-0.02450166572896085
+long56,LH4,category,FOODS,category_lifecycle,baseline,45,4.827980140390524,0.30396517148313895,-0.020773492040099265
+long56,LH4,category,HOBBIES,category_lifecycle,baseline,21,2.351583798313333,0.4988208057028283,-0.09279593689706053
+long56,LH4,category,HOUSEHOLD,category_lifecycle,baseline,34,2.110955451731413,0.4542562364485319,-0.12856863218305595
+long56,LH4,category,FOODS,chronos_2,foundation,45,4.902728439515247,0.30867125537346785,-0.01049257439230565
+long56,LH4,category,HOBBIES,chronos_2,foundation,21,2.723566574000177,0.5777262429697345,-0.27815500789820546
+long56,LH4,category,HOUSEHOLD,chronos_2,foundation,34,2.1139739998206446,0.45490579742975895,-0.18969011758348417
+long56,LH4,category,FOODS,chronos_3_base,foundation,45,4.961111111111111,0.3123469744665967,0.04302203567681007
+long56,LH4,category,HOBBIES,chronos_3_base,foundation,21,2.8214285714285716,0.5984848484848485,-0.3055555555555556
+long56,LH4,category,HOUSEHOLD,chronos_3_base,foundation,34,2.161764705882353,0.4651898734177215,-0.1962025316455696
+long56,LH4,category,FOODS,chronos_3_small,foundation,45,4.883333333333334,0.3074501573976915,0.024134312696747113
+long56,LH4,category,HOBBIES,chronos_3_small,foundation,21,2.8214285714285716,0.5984848484848485,-0.28535353535353536
+long56,LH4,category,HOUSEHOLD,chronos_3_small,foundation,34,2.1544117647058822,0.46360759493670883,-0.15664556962025317
+long56,LH4,category,FOODS,chronos_bolt_base,foundation,45,4.89436836978329,0.30814491310283043,-0.010433321271505099
+long56,LH4,category,HOBBIES,chronos_bolt_base,foundation,21,2.6750679094166983,0.5674386474520269,-0.2868471919286131
+long56,LH4,category,HOUSEHOLD,chronos_bolt_base,foundation,34,2.148668209462797,0.4623716400109817,-0.20298466121321423
+long56,LH4,category,FOODS,chronos_bolt_small,foundation,45,4.805350908591475,0.30254045594489876,-0.0019839792148518697
+long56,LH4,category,HOBBIES,chronos_bolt_small,foundation,21,2.7160619600188163,0.5761343551555065,-0.26541087159303706
+long56,LH4,category,HOUSEHOLD,chronos_bolt_small,foundation,34,2.1842084404238764,0.47001953781273287,-0.1670093709745111
+long56,LH4,category,FOODS,chronos_bolt_tiny,foundation,45,4.772162179648876,0.30045092421713804,-0.04873198753430653
+long56,LH4,category,HOBBIES,chronos_bolt_tiny,foundation,21,2.754397918071066,0.5842662250453775,-0.31396619734740017
+long56,LH4,category,HOUSEHOLD,chronos_bolt_tiny,foundation,34,2.168863945257138,0.46671755784014357,-0.2239752307392751
+long56,LH4,category,FOODS,chronos_t5_small,foundation,45,4.853410887481489,0.3055662678372396,-0.07978443971518447
+long56,LH4,category,HOBBIES,chronos_t5_small,foundation,21,2.706565891556065,0.5741200376028016,-0.3868857053363686
+long56,LH4,category,HOUSEHOLD,chronos_t5_small,foundation,34,2.1613644161073298,0.4651037351117039,-0.2826834962230995
+long56,LH4,category,FOODS,croston_sba,statistical,45,5.491993930363569,0.34577086654964756,-0.07365926968394056
+long56,LH4,category,HOBBIES,croston_sba,statistical,21,2.2701622165296476,0.4815495610820465,0.020840134034254176
+long56,LH4,category,HOUSEHOLD,croston_sba,statistical,34,2.144607500558594,0.46149781657589994,-0.1575582624996396
+long56,LH4,category,FOODS,historical_mean,baseline,45,4.783333333333333,0.3011542497376705,0.010842952081147255
+long56,LH4,category,HOBBIES,historical_mean,baseline,21,2.3214285714285716,0.49242424242424243,-0.08080808080808081
+long56,LH4,category,HOUSEHOLD,historical_mean,baseline,34,2.1323529411764706,0.4588607594936709,-0.11075949367088607
+long56,LH4,category,FOODS,last_value,baseline,45,4.872222222222222,0.3067506121021336,-0.026232948583420776
+long56,LH4,category,HOBBIES,last_value,baseline,21,2.738095238095238,0.5808080808080808,-0.24242424242424243
+long56,LH4,category,HOUSEHOLD,last_value,baseline,34,2.1470588235294117,0.4620253164556962,-0.189873417721519
+long56,LH4,category,FOODS,lightgbm_lags,ml,45,4.858413801344895,0.30588124667439004,-0.08580537495676134
+long56,LH4,category,HOBBIES,lightgbm_lags,ml,21,2.605043916031566,0.552585073097605,-0.26873653663815655
+long56,LH4,category,HOUSEHOLD,lightgbm_lags,ml,34,2.054777155568858,0.4421672360084884,-0.20255174651121066
+long56,LH4,category,FOODS,lstm_pooled,deep,45,5.131054993537815,0.3230464843780366,-0.10451209314558375
+long56,LH4,category,HOBBIES,lstm_pooled,deep,21,2.5761621034724245,0.5464586280093021,-0.30083198221351876
+long56,LH4,category,HOUSEHOLD,lstm_pooled,deep,34,2.108353729122155,0.45369637208957764,-0.20274941996106915
+long56,LH4,category,FOODS,moving_average_4,baseline,45,4.783333333333333,0.3011542497376705,0.010842952081147255
+long56,LH4,category,HOBBIES,moving_average_4,baseline,21,2.3214285714285716,0.49242424242424243,-0.08080808080808081
+long56,LH4,category,HOUSEHOLD,moving_average_4,baseline,34,2.1323529411764706,0.4588607594936709,-0.11075949367088607
+long56,LH4,category,FOODS,nbeats,deep,45,4.800958185345657,0.30226389414558175,-0.08125478418801912
+long56,LH4,category,HOBBIES,nbeats,deep,21,2.54712276181667,0.5402987676580815,-0.27834199042260727
+long56,LH4,category,HOUSEHOLD,nbeats,deep,34,2.103556165307322,0.4526639849395503,-0.19383678857614345
+long56,LH4,category,FOODS,timesfm_2p5_200m,foundation,45,4.642275831061933,0.2922733996471311,-0.004288127720772949
+long56,LH4,category,HOBBIES,timesfm_2p5_200m,foundation,21,2.441037999820851,0.5177959393559382,-0.20242519520524174
+long56,LH4,category,HOUSEHOLD,timesfm_2p5_200m,foundation,34,2.030014297596234,0.4368385197358984,-0.16431293500988167
+long56,LH4,variability,all-zero context,category_lifecycle,baseline,7,0.14285714285714285,1.0,-1.0
+long56,LH4,variability,high CV,category_lifecycle,baseline,31,2.1352743219569117,0.7564971883504487,-0.3611083693003165
+long56,LH4,variability,low CV,category_lifecycle,baseline,31,5.628808280121445,0.2473324687225582,-0.002727925527183636
+long56,LH4,variability,mid CV,category_lifecycle,baseline,31,3.1202674444062115,0.5441816640033337,-0.05528529564099593
+long56,LH4,variability,all-zero context,chronos_2,foundation,7,0.1428572496244548,1.0000007473711836,-0.9999990157231107
+long56,LH4,variability,high CV,chronos_2,foundation,31,2.2937275846638987,0.8126349157094955,-0.41646586648055484
+long56,LH4,variability,low CV,chronos_2,foundation,31,5.40043766267838,0.23729775697098482,-0.03600391692763774
+long56,LH4,variability,mid CV,chronos_2,foundation,31,3.55398936810032,0.6198237435224188,-0.01218805165565802
+long56,LH4,variability,all-zero context,chronos_3_base,foundation,7,0.14285714285714285,1.0,-1.0
+long56,LH4,variability,high CV,chronos_3_base,foundation,31,2.370967741935484,0.84,-0.46285714285714286
+long56,LH4,variability,low CV,chronos_3_base,foundation,31,5.395161290322581,0.23706591070163005,0.013819985825655563
+long56,LH4,variability,mid CV,chronos_3_base,foundation,31,3.685483870967742,0.6427566807313643,0.007032348804500703
+long56,LH4,variability,all-zero context,chronos_3_small,foundation,7,0.14285714285714285,1.0,-1.0
+long56,LH4,variability,high CV,chronos_3_small,foundation,31,2.2983870967741935,0.8142857142857143,-0.44857142857142857
+long56,LH4,variability,low CV,chronos_3_small,foundation,31,5.338709677419355,0.23458540042523032,0.001417434443656981
+long56,LH4,variability,mid CV,chronos_3_small,foundation,31,3.693548387096774,0.6441631504922645,0.01969057665260197
+long56,LH4,variability,all-zero context,chronos_bolt_base,foundation,7,0.1428576246216977,1.000003372351884,-0.9999955965297858
+long56,LH4,variability,high CV,chronos_bolt_base,foundation,31,2.2610028679332426,0.8010410160677773,-0.42029320427349637
+long56,LH4,variability,low CV,chronos_bolt_base,foundation,31,5.323000050360156,0.23389511206401822,-0.03872167396680587
+long56,LH4,variability,mid CV,chronos_bolt_base,foundation,31,3.657213807106018,0.6378263179762957,-0.015937400266591004
+long56,LH4,variability,all-zero context,chronos_bolt_small,foundation,7,0.1428573181551483,1.0000012270860381,-0.9999983975791409
+long56,LH4,variability,high CV,chronos_bolt_small,foundation,31,2.2664105339396383,0.8029568748814719,-0.4454426899978093
+long56,LH4,variability,low CV,chronos_bolt_small,foundation,31,5.3928763751060735,0.23696551045823994,-0.019773721525974935
+long56,LH4,variability,mid CV,chronos_bolt_small,foundation,31,3.519460761739362,0.6138018768715624,-0.0008698269284727201
+long56,LH4,variability,all-zero context,chronos_bolt_tiny,foundation,7,0.14285714285714285,1.0,-1.0
+long56,LH4,variability,high CV,chronos_bolt_tiny,foundation,31,2.2627827403766494,0.8016715994477273,-0.498865080007485
+long56,LH4,variability,low CV,chronos_bolt_tiny,foundation,31,5.37100108785014,0.23600430010397497,-0.06305389071423309
+long56,LH4,variability,mid CV,chronos_bolt_tiny,foundation,31,3.5059267686259363,0.6114415180163377,-0.06844845954878924
+long56,LH4,variability,all-zero context,chronos_t5_small,foundation,7,0.14285715383344463,1.0000000768341124,-0.9999999022111297
+long56,LH4,variability,high CV,chronos_t5_small,foundation,31,2.3963954887097523,0.8490086874285979,-0.7411054566795272
+long56,LH4,variability,low CV,chronos_t5_small,foundation,31,5.299755436758841,0.23287373286963017,-0.054632786991408666
+long56,LH4,variability,mid CV,chronos_t5_small,foundation,31,3.5208737109881647,0.6140482984001863,-0.20028943422711526
+long56,LH4,variability,all-zero context,croston_sba,statistical,7,0.14285714285714285,1.0,-1.0
+long56,LH4,variability,high CV,croston_sba,statistical,31,2.173073504278781,0.7698888986587682,-0.15875352469311055
+long56,LH4,variability,low CV,croston_sba,statistical,31,6.2995951612903225,0.27680715804394046,-0.0541703047484054
+long56,LH4,variability,mid CV,croston_sba,statistical,31,3.3573245096720385,0.5855249496474442,-0.12585604389030236
+long56,LH4,variability,all-zero context,historical_mean,baseline,7,0.14285714285714285,1.0,-1.0
+long56,LH4,variability,high CV,historical_mean,baseline,31,2.1411290322580645,0.7585714285714286,-0.3457142857142857
+long56,LH4,variability,low CV,historical_mean,baseline,31,5.55241935483871,0.24397590361445784,0.02728561304039688
+long56,LH4,variability,mid CV,historical_mean,baseline,31,3.129032258064516,0.5457102672292545,-0.03234880450070324
+long56,LH4,variability,all-zero context,last_value,baseline,7,0.14285714285714285,1.0,-1.0
+long56,LH4,variability,high CV,last_value,baseline,31,2.274193548387097,0.8057142857142857,-0.49714285714285716
+long56,LH4,variability,low CV,last_value,baseline,31,5.451612903225806,0.23954642097802978,-0.04606661941885188
+long56,LH4,variability,mid CV,last_value,baseline,31,3.524193548387097,0.6146272855133614,0.02390998593530239
+long56,LH4,variability,all-zero context,lightgbm_lags,ml,7,0.14285724320148424,1.0000007024103896,-0.9999991060231399
+long56,LH4,variability,high CV,lightgbm_lags,ml,31,2.2425902328293854,0.7945176824881252,-0.50398828299039
+long56,LH4,variability,low CV,lightgbm_lags,ml,31,5.681657171831845,0.24965467374456016,-0.07606602075625409
+long56,LH4,variability,mid CV,lightgbm_lags,ml,31,3.114364398052122,0.5431521594352505,-0.11912198770787298
+long56,LH4,variability,all-zero context,lstm_pooled,deep,7,0.14285714285714285,1.0,-1.0
+long56,LH4,variability,high CV,lstm_pooled,deep,31,2.269154301589818,0.8039289525632497,-0.544291885598332
+long56,LH4,variability,low CV,lstm_pooled,deep,31,6.12205222970055,0.2690058385835819,-0.09345916107898904
+long56,LH4,variability,mid CV,lstm_pooled,deep,31,3.082371071041111,0.537572451208295,-0.12352075970583659
+long56,LH4,variability,all-zero context,moving_average_4,baseline,7,0.14285714285714285,1.0,-1.0
+long56,LH4,variability,high CV,moving_average_4,baseline,31,2.1411290322580645,0.7585714285714286,-0.3457142857142857
+long56,LH4,variability,low CV,moving_average_4,baseline,31,5.55241935483871,0.24397590361445784,0.02728561304039688
+long56,LH4,variability,mid CV,moving_average_4,baseline,31,3.129032258064516,0.5457102672292545,-0.03234880450070324
+long56,LH4,variability,all-zero context,nbeats,deep,7,0.14285714285714285,1.0,-1.0
+long56,LH4,variability,high CV,nbeats,deep,31,2.2544791523114447,0.7987297568189118,-0.5750914303783732
+long56,LH4,variability,low CV,nbeats,deep,31,5.617818610081749,0.2468495774805588,-0.06329959442985557
+long56,LH4,variability,mid CV,nbeats,deep,31,3.0971733975795006,0.5401540102670297,-0.11409599221876067
+long56,LH4,variability,all-zero context,timesfm_2p5_200m,foundation,7,0.14285714285714285,1.0,-1.0
+long56,LH4,variability,high CV,timesfm_2p5_200m,foundation,31,2.1173026735383655,0.7501300900535924,-0.4302797409679208
+long56,LH4,variability,low CV,timesfm_2p5_200m,foundation,31,5.25858473777771,0.2310646730986662,-0.0074435811275966116
+long56,LH4,variability,mid CV,timesfm_2p5_200m,foundation,31,3.210715701983821,0.5599560436652515,-0.029060779325402068
+long56,LH4,intermittency,context has zero weeks,category_lifecycle,baseline,38,2.089633976405901,0.7881497876270397,-0.5579173431060154
+long56,LH4,intermittency,no zero weeks in context,category_lifecycle,baseline,62,4.177560650606409,0.2973694148537283,0.013618458374900446
+long56,LH4,intermittency,context has zero weeks,chronos_2,foundation,38,2.2109916150002227,0.8339223957320939,-0.5695479734728259
+long56,LH4,intermittency,no zero weeks in context,chronos_2,foundation,62,4.285082458969085,0.30502309122397625,-0.008755446130454746
+long56,LH4,intermittency,context has zero weeks,chronos_3_base,foundation,38,2.3223684210526314,0.8759305210918115,-0.6377171215880894
+long56,LH4,intermittency,no zero weeks in context,chronos_3_base,foundation,62,4.318548387096774,0.3074052812858783,0.03874856486796785
+long56,LH4,intermittency,context has zero weeks,chronos_3_small,foundation,38,2.263157894736842,0.8535980148883374,-0.6054590570719603
+long56,LH4,intermittency,no zero weeks in context,chronos_3_small,foundation,62,4.294354838709677,0.3056831228473019,0.02898966704936854
+long56,LH4,intermittency,context has zero weeks,chronos_bolt_base,foundation,38,2.1762200152068956,0.8208075491599208,-0.5881560785729175
+long56,LH4,intermittency,no zero weeks in context,chronos_bolt_base,foundation,62,4.302925181965674,0.3062931817243075,-0.009954006814244968
+long56,LH4,intermittency,context has zero weeks,chronos_bolt_small,foundation,38,2.2202693942927807,0.8374217070285426,-0.5979885539498809
+long56,LH4,intermittency,no zero weeks in context,chronos_bolt_small,foundation,62,4.24469261352093,0.302148039079561,0.0070793809012074695
+long56,LH4,intermittency,context has zero weeks,chronos_bolt_tiny,foundation,38,2.220261650944227,0.8374187864603535,-0.6405367698548153
+long56,LH4,intermittency,no zero weeks in context,chronos_bolt_tiny,foundation,62,4.225178802686353,0.30075899628766234,-0.042213373733032175
+long56,LH4,intermittency,context has zero weeks,chronos_t5_small,foundation,38,2.4171915902697947,0.9116950911191285,-0.8368131537365937
+long56,LH4,intermittency,no zero weeks in context,chronos_t5_small,foundation,62,4.143136828657119,0.2949190394681302,-0.0639295984833714
+long56,LH4,intermittency,context has zero weeks,croston_sba,statistical,38,2.0924187745388267,0.789200133324818,-0.3862466026019696
+long56,LH4,intermittency,no zero weeks in context,croston_sba,statistical,62,4.648675403225807,0.33090456371986227,-0.04198008036739378
+long56,LH4,intermittency,context has zero weeks,historical_mean,baseline,38,2.0822368421052633,0.7853598014888338,-0.5483870967741935
+long56,LH4,intermittency,no zero weeks in context,historical_mean,baseline,62,4.151209677419355,0.29549368541905857,0.04305396096440873
+long56,LH4,intermittency,context has zero weeks,last_value,baseline,38,2.2039473684210527,0.8312655086848635,-0.6327543424317618
+long56,LH4,intermittency,no zero weeks in context,last_value,baseline,62,4.290322580645161,0.30539609644087257,-0.010332950631458095
+long56,LH4,intermittency,context has zero weeks,lightgbm_lags,ml,38,2.2123158397569944,0.834421855193705,-0.6649529923263214
+long56,LH4,intermittency,no zero weeks in context,lightgbm_lags,ml,62,4.179499430254172,0.29750742213060694,-0.06078469672722971
+long56,LH4,intermittency,context has zero weeks,lstm_pooled,deep,38,2.230335926355731,0.8412185131664295,-0.6939415993237431
+long56,LH4,intermittency,no zero weeks in context,lstm_pooled,deep,62,4.385937749528356,0.31220222786539387,-0.0764663341411322
+long56,LH4,intermittency,context has zero weeks,moving_average_4,baseline,38,2.0822368421052633,0.7853598014888338,-0.5483870967741935
+long56,LH4,intermittency,no zero weeks in context,moving_average_4,baseline,62,4.151209677419355,0.29549368541905857,0.04305396096440873
+long56,LH4,intermittency,context has zero weeks,nbeats,deep,38,2.247046722598148,0.8475213445035199,-0.7072302434746777
+long56,LH4,intermittency,no zero weeks in context,nbeats,deep,62,4.1236424274261925,0.2935313783012904,-0.05167104433430733
+long56,LH4,intermittency,context has zero weeks,timesfm_2p5_200m,foundation,38,2.112897751803853,0.7969242140798651,-0.5625431651697856
+long56,LH4,intermittency,no zero weeks in context,timesfm_2p5_200m,foundation,62,4.014428741028232,0.2857572697402415,0.008736792819234451
+long56,LH2,category,FOODS,category_lifecycle,baseline,45,4.912410111699001,0.30928080451410284,-0.02047458781421703
+long56,LH2,category,HOBBIES,category_lifecycle,baseline,21,2.802839476115565,0.5945417070548168,-0.3404830290317968
+long56,LH2,category,HOUSEHOLD,category_lifecycle,baseline,34,2.300815494581849,0.49511219503660037,-0.10966136297842151
+long56,LH2,category,FOODS,chronos_2,foundation,45,4.826626739856311,0.3038799626352347,-0.08191453698361116
+long56,LH2,category,HOBBIES,chronos_2,foundation,21,2.695940204699613,0.5718661040271906,-0.3381536063205142
+long56,LH2,category,HOUSEHOLD,chronos_2,foundation,34,2.1469409395228753,0.4619999490112517,-0.28036612112301307
+long56,LH2,category,FOODS,chronos_3_base,foundation,45,4.866666666666666,0.30640083945435465,-0.030779993004547045
+long56,LH2,category,HOBBIES,chronos_3_base,foundation,21,2.6785714285714284,0.5681818181818182,-0.27525252525252525
+long56,LH2,category,HOUSEHOLD,chronos_3_base,foundation,34,2.161764705882353,0.4651898734177215,-0.18670886075949367
+long56,LH2,category,FOODS,chronos_3_small,foundation,45,4.855555555555555,0.30570129415879677,-0.01888772298006296
+long56,LH2,category,HOBBIES,chronos_3_small,foundation,21,2.6666666666666665,0.5656565656565656,-0.2828282828282828
+long56,LH2,category,HOUSEHOLD,chronos_3_small,foundation,34,2.198529411764706,0.47310126582278483,-0.17246835443037975
+long56,LH2,category,FOODS,chronos_bolt_base,foundation,45,4.857197082802106,0.3058046431984537,-0.07843607593474912
+long56,LH2,category,HOBBIES,chronos_bolt_base,foundation,21,2.679018639637042,0.5682766811351301,-0.3450759667519305
+long56,LH2,category,HOUSEHOLD,chronos_bolt_base,foundation,34,2.0965314605518253,0.4511523396124181,-0.27128573635835646
+long56,LH2,category,FOODS,chronos_bolt_small,foundation,45,4.7814060882540845,0.3010329121670987,-0.10077999633375372
+long56,LH2,category,HOBBIES,chronos_bolt_small,foundation,21,2.6886036802195097,0.5703098715617142,-0.37053317671004715
+long56,LH2,category,HOUSEHOLD,chronos_bolt_small,foundation,34,2.182724031459323,0.4697001080355505,-0.3106229869295598
+long56,LH2,category,FOODS,chronos_bolt_tiny,foundation,45,4.703070549170176,0.2961009789613962,-0.0790822770721473
+long56,LH2,category,HOBBIES,chronos_bolt_tiny,foundation,21,2.6764882043713616,0.5677399221393797,-0.36578524940543705
+long56,LH2,category,HOUSEHOLD,chronos_bolt_tiny,foundation,34,2.126095605247161,0.45751424416711056,-0.2664136222646206
+long56,LH2,category,FOODS,chronos_t5_small,foundation,45,4.901995557665618,0.30862511380895813,-0.1024010566901383
+long56,LH2,category,HOBBIES,chronos_t5_small,foundation,21,2.813822284174551,0.5968713936127835,-0.4688222086141733
+long56,LH2,category,HOUSEHOLD,chronos_t5_small,foundation,34,2.0949170630123906,0.45080493761026125,-0.26899371586763593
+long56,LH2,category,FOODS,croston_sba,statistical,45,5.099055555555555,0.32103182931094787,-0.015907660020986363
+long56,LH2,category,HOBBIES,croston_sba,statistical,21,3.1673809523809533,0.6718686868686871,-0.39833333333333343
+long56,LH2,category,HOUSEHOLD,croston_sba,statistical,34,2.6772794117647054,0.5761234177215189,-0.018734177215189905
+long56,LH2,category,FOODS,historical_mean,baseline,45,4.816666666666666,0.30325288562434416,0.005946135012242042
+long56,LH2,category,HOBBIES,historical_mean,baseline,21,2.7857142857142856,0.5909090909090909,-0.3181818181818182
+long56,LH2,category,HOUSEHOLD,historical_mean,baseline,34,2.3455882352941178,0.504746835443038,-0.07278481012658228
+long56,LH2,category,FOODS,last_value,baseline,45,4.872222222222222,0.3067506121021336,-0.026232948583420776
+long56,LH2,category,HOBBIES,last_value,baseline,21,2.738095238095238,0.5808080808080808,-0.24242424242424243
+long56,LH2,category,HOUSEHOLD,last_value,baseline,34,2.1470588235294117,0.4620253164556962,-0.189873417721519
+long56,LH2,category,FOODS,lightgbm_lags,ml,45,5.088679718833417,0.32037857621196747,-0.10162773156560982
+long56,LH2,category,HOBBIES,lightgbm_lags,ml,21,2.843465081975345,0.6031592598129519,-0.42686316740407265
+long56,LH2,category,HOUSEHOLD,lightgbm_lags,ml,34,2.108258322943639,0.4536758416460996,-0.1976155970562272
+long56,LH2,category,FOODS,lstm_pooled,deep,45,5.316254990003366,0.33470650514186984,-0.12382839771122796
+long56,LH2,category,HOBBIES,lstm_pooled,deep,21,2.8562095485571692,0.6058626315121268,-0.4579292250548584
+long56,LH2,category,HOUSEHOLD,lstm_pooled,deep,34,2.2024863737893807,0.47395276397999336,-0.1776954553756645
+long56,LH2,category,FOODS,moving_average_4,baseline,45,4.816666666666666,0.30325288562434416,0.005946135012242042
+long56,LH2,category,HOBBIES,moving_average_4,baseline,21,2.7857142857142856,0.5909090909090909,-0.3181818181818182
+long56,LH2,category,HOUSEHOLD,moving_average_4,baseline,34,2.3455882352941178,0.504746835443038,-0.07278481012658228
+long56,LH2,category,FOODS,nbeats,deep,45,4.999016249097056,0.3147334469525953,-0.10052545872152414
+long56,LH2,category,HOBBIES,nbeats,deep,21,2.7971638822484577,0.5933377932042183,-0.40406927718508107
+long56,LH2,category,HOUSEHOLD,nbeats,deep,34,2.127069759566118,0.4577238723116963,-0.18393302555608582
+long56,LH2,category,FOODS,timesfm_2p5_200m,foundation,45,4.763733268943098,0.29992024778235665,-0.00887114932254379
+long56,LH2,category,HOBBIES,timesfm_2p5_200m,foundation,21,2.7110733815601895,0.5750761718461008,-0.28329821096526253
+long56,LH2,category,HOUSEHOLD,timesfm_2p5_200m,foundation,34,2.1972602221238264,0.47282814906462084,-0.1266998912007371
+long56,LH2,variability,all-zero context,category_lifecycle,baseline,14,2.0714285714285716,1.0,-1.0
+long56,LH2,variability,high CV,category_lifecycle,baseline,27,1.8504016530285523,0.7162845108497622,-0.30573929687206597
+long56,LH2,variability,low CV,category_lifecycle,baseline,29,6.303937381150519,0.2749085474486692,-0.06818036319851564
+long56,LH2,variability,mid CV,category_lifecycle,baseline,30,3.2123594051842947,0.4633210680554271,0.14421505105235288
+long56,LH2,variability,all-zero context,chronos_2,foundation,14,2.0714296531527094,1.0000005222116528,-0.9999988067860366
+long56,LH2,variability,high CV,chronos_2,foundation,27,1.9370957756483997,0.749843526057445,-0.3217384037578405
+long56,LH2,variability,low CV,chronos_2,foundation,29,6.144497243494823,0.2679555188892479,-0.11625542994728662
+long56,LH2,variability,mid CV,chronos_2,foundation,30,2.910563946266969,0.4197928768654282,-0.036405718742081754
+long56,LH2,variability,all-zero context,chronos_3_base,foundation,14,2.0714285714285716,1.0,-1.0
+long56,LH2,variability,high CV,chronos_3_base,foundation,27,1.9166666666666667,0.7419354838709677,-0.21863799283154123
+long56,LH2,variability,low CV,chronos_3_base,foundation,29,6.103448275862069,0.2661654135338346,-0.081203007518797
+long56,LH2,variability,mid CV,chronos_3_base,foundation,30,3.033333333333333,0.4375,0.09375
+long56,LH2,variability,all-zero context,chronos_3_small,foundation,14,2.0714285714285716,1.0,-1.0
+long56,LH2,variability,high CV,chronos_3_small,foundation,27,1.8981481481481481,0.7347670250896058,-0.22580645161290322
+long56,LH2,variability,low CV,chronos_3_small,foundation,29,6.086206896551724,0.2654135338345865,-0.07142857142857142
+long56,LH2,variability,mid CV,chronos_3_small,foundation,30,3.0833333333333335,0.44471153846153844,0.11298076923076923
+long56,LH2,variability,all-zero context,chronos_bolt_base,foundation,14,2.0714286406337665,1.0000000334094046,-0.9999999115657903
+long56,LH2,variability,high CV,chronos_bolt_base,foundation,27,1.9224923054377239,0.7441905698468608,-0.33989344147371137
+long56,LH2,variability,low CV,chronos_bolt_base,foundation,29,6.172406311692862,0.2691726060738241,-0.11239227648068191
+long56,LH2,variability,mid CV,chronos_bolt_base,foundation,30,2.8736084520816805,0.4144627575117808,-0.027112612930627968
+long56,LH2,variability,all-zero context,chronos_bolt_small,foundation,14,2.0714286437986753,1.0000000349372915,-0.9999999083261739
+long56,LH2,variability,high CV,chronos_bolt_small,foundation,27,1.898404598236084,0.7348662960913873,-0.39455238550794597
+long56,LH2,variability,low CV,chronos_bolt_small,foundation,29,6.147449142973999,0.2680842483402195,-0.12689365789406282
+long56,LH2,variability,mid CV,chronos_bolt_small,foundation,30,2.9101206004619598,0.4197289327589365,-0.08119908691598819
+long56,LH2,variability,all-zero context,chronos_bolt_tiny,foundation,14,2.0714285714285716,1.0,-1.0
+long56,LH2,variability,high CV,chronos_bolt_tiny,foundation,27,1.8885741261420426,0.7310609520549842,-0.38931883428259134
+long56,LH2,variability,low CV,chronos_bolt_tiny,foundation,29,6.036933372246808,0.2632647636017405,-0.10982516486393779
+long56,LH2,variability,mid CV,chronos_bolt_tiny,foundation,30,2.835636946062247,0.40898609798974717,-0.02712224144488573
+long56,LH2,variability,all-zero context,chronos_t5_small,foundation,14,2.071428577415645,1.0000000028903115,-0.99999999325594
+long56,LH2,variability,high CV,chronos_t5_small,foundation,27,1.9909036649494536,0.7706723864320465,-0.67094198347313
+long56,LH2,variability,low CV,chronos_t5_small,foundation,29,6.339944997738147,0.276478804412641,-0.1201842893335156
+long56,LH2,variability,mid CV,chronos_t5_small,foundation,30,2.8098148077726366,0.40526175112105334,-0.030696180147620346
+long56,LH2,variability,all-zero context,croston_sba,statistical,14,2.0714285714285716,1.0,-1.0
+long56,LH2,variability,high CV,croston_sba,statistical,27,2.1186111111111114,0.8201075268817205,-0.3666666666666667
+long56,LH2,variability,low CV,croston_sba,statistical,29,6.5214655172413805,0.2843947368421053,-0.05799999999999999
+long56,LH2,variability,mid CV,croston_sba,statistical,30,3.7224999999999997,0.5368990384615384,0.18932692307692306
+long56,LH2,variability,all-zero context,historical_mean,baseline,14,2.0714285714285716,1.0,-1.0
+long56,LH2,variability,high CV,historical_mean,baseline,27,1.8425925925925926,0.7132616487455197,-0.2831541218637993
+long56,LH2,variability,low CV,historical_mean,baseline,29,6.129310344827586,0.26729323308270675,-0.042105263157894736
+long56,LH2,variability,mid CV,historical_mean,baseline,30,3.283333333333333,0.4735576923076923,0.18269230769230768
+long56,LH2,variability,all-zero context,last_value,baseline,14,2.0714285714285716,1.0,-1.0
+long56,LH2,variability,high CV,last_value,baseline,27,1.9351851851851851,0.7491039426523297,-0.1111111111111111
+long56,LH2,variability,low CV,last_value,baseline,29,6.155172413793103,0.26842105263157895,-0.08421052631578947
+long56,LH2,variability,mid CV,last_value,baseline,30,3.0,0.4326923076923077,0.09615384615384616
+long56,LH2,variability,all-zero context,lightgbm_lags,ml,14,2.071428627602194,1.0000000271183003,-0.9999999367239657
+long56,LH2,variability,high CV,lightgbm_lags,ml,27,1.8274462265183982,0.7073985392974445,-0.3675622578488053
+long56,LH2,variability,low CV,lightgbm_lags,ml,29,6.70832364273602,0.292543437051646,-0.1517776198658353
+long56,LH2,variability,mid CV,lightgbm_lags,ml,30,2.916723416909924,0.420681262054316,0.045425210655398625
+long56,LH2,variability,all-zero context,lstm_pooled,deep,14,2.071428573143443,1.000000000827869,-0.999999997520326
+long56,LH2,variability,high CV,lstm_pooled,deep,27,1.8001474850337857,0.6968312845292074,-0.3566924613277932
+long56,LH2,variability,low CV,lstm_pooled,deep,29,7.153380734396392,0.3119519418007449,-0.17997181651959743
+long56,LH2,variability,mid CV,lstm_pooled,deep,30,2.968146278709173,0.4280980209676692,0.0559775701795633
+long56,LH2,variability,all-zero context,moving_average_4,baseline,14,2.0714285714285716,1.0,-1.0
+long56,LH2,variability,high CV,moving_average_4,baseline,27,1.8425925925925926,0.7132616487455197,-0.2831541218637993
+long56,LH2,variability,low CV,moving_average_4,baseline,29,6.129310344827586,0.26729323308270675,-0.042105263157894736
+long56,LH2,variability,mid CV,moving_average_4,baseline,30,3.283333333333333,0.4735576923076923,0.18269230769230768
+long56,LH2,variability,all-zero context,nbeats,deep,14,2.0714285714285716,1.0,-1.0
+long56,LH2,variability,high CV,nbeats,deep,27,1.7432094735127905,0.674790763940435,-0.3438916180723451
+long56,LH2,variability,low CV,nbeats,deep,29,6.59372455189968,0.2875458827144221,-0.14454018173361183
+long56,LH2,variability,mid CV,nbeats,deep,30,2.9577292257299024,0.4265955614033513,0.039378909197134465
+long56,LH2,variability,all-zero context,timesfm_2p5_200m,foundation,14,2.0714285714285716,1.0,-1.0
+long56,LH2,variability,high CV,timesfm_2p5_200m,foundation,27,1.861572889128217,0.7206088603076969,-0.2039345636910435
+long56,LH2,variability,low CV,timesfm_2p5_200m,foundation,29,6.038753283434901,0.2633441281497927,-0.0614931943721341
+long56,LH2,variability,mid CV,timesfm_2p5_200m,foundation,30,3.0540357480446496,0.4404859251987476,0.1428444730834319
+long56,LH2,intermittency,context has zero weeks,category_lifecycle,baseline,31,1.8662611202613006,0.936908416649398,-0.7807973273588263
+long56,LH2,intermittency,no zero weeks in context,category_lifecycle,baseline,69,4.352053856703832,0.32999089682699384,-0.01918054055004679
+long56,LH2,intermittency,context has zero weeks,chronos_2,foundation,31,1.8221709556665597,0.914774083006694,-0.873462640278307
+long56,LH2,intermittency,no zero weeks in context,chronos_2,foundation,69,4.207559998700584,0.3190347691322421,-0.09053533124727207
+long56,LH2,intermittency,context has zero weeks,chronos_3_base,foundation,31,1.7983870967741935,0.902834008097166,-0.8461538461538461
+long56,LH2,intermittency,no zero weeks in context,chronos_3_base,foundation,69,4.246376811594203,0.321978021978022,-0.02912087912087912
+long56,LH2,intermittency,context has zero weeks,chronos_3_small,foundation,31,1.7983870967741935,0.902834008097166,-0.8461538461538461
+long56,LH2,intermittency,no zero weeks in context,chronos_3_small,foundation,69,4.253623188405797,0.32252747252747255,-0.018131868131868133
+long56,LH2,intermittency,context has zero weeks,chronos_bolt_base,foundation,31,1.8309729507949797,0.9191928983748077,-0.8792131820413117
+long56,LH2,intermittency,no zero weeks in context,chronos_bolt_base,foundation,69,4.193553164385367,0.31797271246438497,-0.08658949267733228
+long56,LH2,intermittency,context has zero weeks,chronos_bolt_small,foundation,31,1.8410890006218499,0.9242714011219003,-0.8920014651652618
+long56,LH2,intermittency,no zero weeks in context,chronos_bolt_small,foundation,69,4.184968250817147,0.31732176846855287,-0.11287102014808864
+long56,LH2,intermittency,context has zero weeks,chronos_bolt_tiny,foundation,31,1.8460655351800304,0.926769742357586,-0.8908151564327812
+long56,LH2,intermittency,no zero weeks in context,chronos_bolt_tiny,foundation,69,4.1000528404678125,0.3108831274640429,-0.08771682817202348
+long56,LH2,intermittency,context has zero weeks,chronos_t5_small,foundation,31,1.9919354845469277,1.0000000003393483,-0.9999999936654983
+long56,LH2,intermittency,no zero weeks in context,chronos_t5_small,foundation,69,4.190684756291086,0.31775521778470867,-0.11028083672562798
+long56,LH2,intermittency,context has zero weeks,croston_sba,statistical,31,1.9778225806451615,0.9929149797570851,-0.653846153846154
+long56,LH2,intermittency,no zero weeks in context,croston_sba,statistical,69,4.720108695652174,0.35789835164835165,-0.014714285714285737
+long56,LH2,intermittency,context has zero weeks,historical_mean,baseline,31,1.8629032258064515,0.9352226720647774,-0.7732793522267206
+long56,LH2,intermittency,no zero weeks in context,historical_mean,baseline,69,4.307971014492754,0.32664835164835165,0.00989010989010989
+long56,LH2,intermittency,context has zero weeks,last_value,baseline,31,1.75,0.8785425101214575,-0.8218623481781376
+long56,LH2,intermittency,no zero weeks in context,last_value,baseline,69,4.282608695652174,0.32472527472527474,-0.024175824175824177
+long56,LH2,intermittency,context has zero weeks,lightgbm_lags,ml,31,1.8356971122594838,0.9215645421869474,-0.8055825207708028
+long56,LH2,intermittency,no zero weeks in context,lightgbm_lags,ml,69,4.398225022739504,0.33349178743848984,-0.10590815207341721
+long56,LH2,intermittency,context has zero weeks,lstm_pooled,deep,31,1.78915534670515,0.8981994453094679,-0.7703593798253088
+long56,LH2,intermittency,no zero weeks in context,lstm_pooled,deep,69,4.617863710591759,0.35014570992399047,-0.12565662724139925
+long56,LH2,intermittency,context has zero weeks,moving_average_4,baseline,31,1.8629032258064515,0.9352226720647774,-0.7732793522267206
+long56,LH2,intermittency,no zero weeks in context,moving_average_4,baseline,69,4.307971014492754,0.32664835164835165,0.00989010989010989
+long56,LH2,intermittency,context has zero weeks,nbeats,deep,31,1.8022425073769783,0.9047695178734627,-0.7800491874517211
+long56,LH2,intermittency,no zero weeks in context,nbeats,deep,69,4.349956910625316,0.32983189761884263,-0.10191957228049472
+long56,LH2,intermittency,context has zero weeks,timesfm_2p5_200m,foundation,31,1.8090228590994113,0.9081734191430243,-0.7956500610238627
+long56,LH2,intermittency,no zero weeks in context,timesfm_2p5_200m,foundation,69,4.201850391816402,0.31860184289596893,-0.005796009236639673
+lifecycle12,B,category,FOODS,category_lifecycle,baseline,46,9.239141355196,0.5213130970119793,-0.29839994683155124
+lifecycle12,B,category,HOBBIES,category_lifecycle,baseline,20,2.3397545809110314,1.0635248095050143,0.12206396885181198
+lifecycle12,B,category,HOUSEHOLD,category_lifecycle,baseline,34,3.284936462855816,0.6502930989059549,-0.038553997862939934
+lifecycle12,B,category,FOODS,chronos_2,foundation,46,7.928118671715339,0.4473394160060173,-0.14677131325991227
+lifecycle12,B,category,HOBBIES,chronos_2,foundation,20,1.7567739471793176,0.7985336123542353,-0.2741059933535077
+lifecycle12,B,category,HOUSEHOLD,chronos_2,foundation,34,3.668096626725267,0.7261443103852057,-0.30611803025831474
+lifecycle12,B,category,FOODS,chronos_3_base,foundation,46,8.125,0.4584483287335173,-0.07574363692118982
+lifecycle12,B,category,HOBBIES,chronos_3_base,foundation,20,2.025,0.9204545454545454,-0.22727272727272727
+lifecycle12,B,category,HOUSEHOLD,chronos_3_base,foundation,34,3.5441176470588234,0.7016011644832606,-0.2765647743813683
+lifecycle12,B,category,FOODS,chronos_3_small,foundation,46,8.26086956521739,0.4661146887457835,-0.09935602575896964
+lifecycle12,B,category,HOBBIES,chronos_3_small,foundation,20,2.0875,0.9488636363636364,-0.17613636363636365
+lifecycle12,B,category,HOUSEHOLD,chronos_3_small,foundation,34,3.5220588235294117,0.6972343522561864,-0.2692867540029112
+lifecycle12,B,category,FOODS,chronos_bolt_base,foundation,46,8.461845749006317,0.47745465127787867,-0.1933307502446679
+lifecycle12,B,category,HOBBIES,chronos_bolt_base,foundation,20,1.7218845926225186,0.7826748148284175,-0.2908153962343931
+lifecycle12,B,category,HOUSEHOLD,chronos_bolt_base,foundation,34,3.545232809422647,0.7018219244271907,-0.3039465991256886
+lifecycle12,B,category,FOODS,chronos_bolt_small,foundation,46,8.188768247340807,0.462046414446706,-0.17538321143675023
+lifecycle12,B,category,HOBBIES,chronos_bolt_small,foundation,20,1.8090283811092376,0.8222856277769263,-0.21016021123663944
+lifecycle12,B,category,HOUSEHOLD,chronos_bolt_small,foundation,34,3.6335732250967445,0.7193099834252653,-0.2660590405460702
+lifecycle12,B,category,FOODS,chronos_bolt_tiny,foundation,46,8.485735868468232,0.4788026371659475,-0.24425843736395006
+lifecycle12,B,category,HOBBIES,chronos_bolt_tiny,foundation,20,1.7030888974666596,0.7741313170302998,-0.36162353679537773
+lifecycle12,B,category,HOUSEHOLD,chronos_bolt_tiny,foundation,34,3.5739157287513508,0.7075000569289428,-0.31912977344951604
+lifecycle12,B,category,FOODS,chronos_t5_small,foundation,46,8.26024119394234,0.4660792332675225,-0.3133939974882766
+lifecycle12,B,category,HOBBIES,chronos_t5_small,foundation,20,1.8273277172149391,0.8306035078249724,-0.49016719473002013
+lifecycle12,B,category,HOUSEHOLD,chronos_t5_small,foundation,34,3.4945351494979526,0.6917857064508319,-0.4217882117895705
+lifecycle12,B,category,FOODS,croston_sba,statistical,46,12.782228489169722,0.721229697027669,-0.6151918445957001
+lifecycle12,B,category,HOBBIES,croston_sba,statistical,20,2.573766812621629,1.1698940057371041,0.14767594933909578
+lifecycle12,B,category,HOUSEHOLD,croston_sba,statistical,34,3.666817379679144,0.725891067884081,-0.17875297075559085
+lifecycle12,B,category,FOODS,historical_mean,baseline,46,9.64945652173913,0.5444648880711438,-0.39558417663293466
+lifecycle12,B,category,HOBBIES,historical_mean,baseline,20,2.35,1.0681818181818181,0.13636363636363635
+lifecycle12,B,category,HOUSEHOLD,historical_mean,baseline,34,3.235294117647059,0.6404657933042213,-0.1586608442503639
+lifecycle12,B,category,FOODS,last_value,baseline,46,8.201086956521738,0.46274149034038636,-0.15363385464581417
+lifecycle12,B,category,HOBBIES,last_value,baseline,20,1.7,0.7727272727272727,-0.3181818181818182
+lifecycle12,B,category,HOUSEHOLD,last_value,baseline,34,3.6838235294117645,0.7292576419213974,-0.23726346433770015
+lifecycle12,B,category,FOODS,lightgbm_lags,ml,46,9.31528273895456,0.5256093296435569,-0.3564610022813977
+lifecycle12,B,category,HOBBIES,lightgbm_lags,ml,20,1.9881711751913318,0.9037141705415145,-0.12373716866632584
+lifecycle12,B,category,HOUSEHOLD,lightgbm_lags,ml,34,3.1965058118891476,0.6327871767349695,-0.21259354940227496
+lifecycle12,B,category,FOODS,lstm_pooled,deep,46,8.865248634907122,0.5002164209821865,-0.34191546438725523
+lifecycle12,B,category,HOBBIES,lstm_pooled,deep,20,1.981558061403176,0.9007082097287163,-0.14369719907841236
+lifecycle12,B,category,HOUSEHOLD,lstm_pooled,deep,34,3.233376509448223,0.6400861794540877,-0.22255175263863453
+lifecycle12,B,category,FOODS,moving_average_4,baseline,46,9.64945652173913,0.5444648880711438,-0.39558417663293466
+lifecycle12,B,category,HOBBIES,moving_average_4,baseline,20,2.35,1.0681818181818181,0.13636363636363635
+lifecycle12,B,category,HOUSEHOLD,moving_average_4,baseline,34,3.235294117647059,0.6404657933042213,-0.1586608442503639
+lifecycle12,B,category,FOODS,nbeats,deep,46,8.891234110190492,0.5016826360855721,-0.3355506967064319
+lifecycle12,B,category,HOBBIES,nbeats,deep,20,1.9610518332570792,0.891387196935036,-0.14341204181652178
+lifecycle12,B,category,HOUSEHOLD,nbeats,deep,34,3.2064929825856403,0.6347642585613495,-0.24637722201222415
+lifecycle12,B,category,FOODS,timesfm_2p5_200m,foundation,46,8.038778338257385,0.45358332236717536,-0.20839152326798813
+lifecycle12,B,category,HOBBIES,timesfm_2p5_200m,foundation,20,1.9833067236468196,0.9015030562030998,-0.10287564374845136
+lifecycle12,B,category,HOUSEHOLD,timesfm_2p5_200m,foundation,34,3.3409502631162895,0.6613817114757138,-0.2055560828036096
+lifecycle12,B,variability,all-zero context,category_lifecycle,baseline,1,0.0,,
+lifecycle12,B,variability,high CV,category_lifecycle,baseline,33,1.9858944243055479,0.7778577567012829,-0.1582675771339295
+lifecycle12,B,variability,low CV,category_lifecycle,baseline,33,5.086472958094398,0.47349395660681276,-0.033057316052658284
+lifecycle12,B,variability,mid CV,category_lifecycle,baseline,33,10.60894879015564,0.5911275813847803,-0.3705673773637846
+lifecycle12,B,variability,all-zero context,chronos_2,foundation,1,1.4061098418949314e-07,,
+lifecycle12,B,variability,high CV,chronos_2,foundation,33,1.4755343998020345,0.577954126925426,-0.3946623518311305
+lifecycle12,B,variability,low CV,chronos_2,foundation,33,5.751647903612166,0.5354143323531776,-0.04134844275052187
+lifecycle12,B,variability,mid CV,chronos_2,foundation,33,8.668097181753678,0.48298388686850385,-0.2302801563247642
+lifecycle12,B,variability,all-zero context,chronos_3_base,foundation,1,0.0,,
+lifecycle12,B,variability,high CV,chronos_3_base,foundation,33,1.5984848484848484,0.6261127596439169,-0.44807121661721067
+lifecycle12,B,variability,low CV,chronos_3_base,foundation,33,6.378787878787879,0.5937940761636107,0.014104372355430184
+lifecycle12,B,variability,mid CV,chronos_3_base,foundation,33,8.227272727272727,0.45842127479949346,-0.14605318699873365
+lifecycle12,B,variability,all-zero context,chronos_3_small,foundation,1,0.0,,
+lifecycle12,B,variability,high CV,chronos_3_small,foundation,33,1.5984848484848484,0.6261127596439169,-0.4421364985163205
+lifecycle12,B,variability,low CV,chronos_3_small,foundation,33,6.2272727272727275,0.5796897038081805,0.021156558533145273
+lifecycle12,B,variability,mid CV,chronos_3_small,foundation,33,8.583333333333334,0.4782608695652174,-0.17771211481637822
+lifecycle12,B,variability,all-zero context,chronos_bolt_base,foundation,1,6.290671734632269e-07,,
+lifecycle12,B,variability,high CV,chronos_bolt_base,foundation,33,1.495605744195707,0.5858158998036597,-0.3522975836557168
+lifecycle12,B,variability,low CV,chronos_bolt_base,foundation,33,5.571273985234174,0.518623530360304,-0.0633068101530519
+lifecycle12,B,variability,mid CV,chronos_bolt_base,foundation,33,9.424650912935084,0.5251388436080333,-0.28786536931689655
+lifecycle12,B,variability,all-zero context,chronos_bolt_small,foundation,1,2.2891726558782466e-07,,
+lifecycle12,B,variability,high CV,chronos_bolt_small,foundation,33,1.4654354030887287,0.573998436818137,-0.2995302074033358
+lifecycle12,B,variability,low CV,chronos_bolt_small,foundation,33,5.627484271923701,0.5238560817305561,-0.051231102311224457
+lifecycle12,B,variability,mid CV,chronos_bolt_small,foundation,33,9.161789307540113,0.5104922704074694,-0.26091516609179816
+lifecycle12,B,variability,all-zero context,chronos_bolt_tiny,foundation,1,0.0,,
+lifecycle12,B,variability,high CV,chronos_bolt_tiny,foundation,33,1.4422469913507954,0.5649157354845845,-0.4012143460685492
+lifecycle12,B,variability,low CV,chronos_bolt_tiny,foundation,33,5.451347196192453,0.5074596825792692,-0.11668768760515705
+lifecycle12,B,variability,mid CV,chronos_bolt_tiny,foundation,33,9.64939862083305,0.5376617213803134,-0.32872194403986127
+lifecycle12,B,variability,all-zero context,chronos_t5_small,foundation,1,1.3969838619232178e-08,,
+lifecycle12,B,variability,high CV,chronos_t5_small,foundation,33,2.1260802571249027,0.8327673410696947,-0.799714132041452
+lifecycle12,B,variability,low CV,chronos_t5_small,foundation,33,5.224413805838787,0.48633471253224253,-0.17658938952998818
+lifecycle12,B,variability,mid CV,chronos_t5_small,foundation,33,8.871683038085008,0.4943276323458088,-0.3706662460048862
+lifecycle12,B,variability,all-zero context,croston_sba,statistical,1,0.0,,
+lifecycle12,B,variability,high CV,croston_sba,statistical,33,2.793941304201313,1.0943627660373094,-0.12895366943603684
+lifecycle12,B,variability,low CV,croston_sba,statistical,33,5.946280303030302,0.5535324400564174,-0.32880423131170655
+lifecycle12,B,variability,mid CV,croston_sba,statistical,33,14.415221958323855,0.803212029758864,-0.67254163885692
+lifecycle12,B,variability,all-zero context,historical_mean,baseline,1,0.0,,
+lifecycle12,B,variability,high CV,historical_mean,baseline,33,2.0303030303030303,0.7952522255192879,-0.23738872403560832
+lifecycle12,B,variability,low CV,historical_mean,baseline,33,5.007575757575758,0.46614950634696756,-0.15514809590973203
+lifecycle12,B,variability,mid CV,historical_mean,baseline,33,11.170454545454545,0.6224145208948924,-0.45377796538623894
+lifecycle12,B,variability,all-zero context,last_value,baseline,1,0.0,,
+lifecycle12,B,variability,high CV,last_value,baseline,33,1.4772727272727273,0.5786350148367952,-0.2878338278931751
+lifecycle12,B,variability,low CV,last_value,baseline,33,5.378787878787879,0.5007052186177715,-0.03244005641748942
+lifecycle12,B,variability,mid CV,last_value,baseline,33,9.401515151515152,0.5238497256226256,-0.24356268467707895
+lifecycle12,B,variability,all-zero context,lightgbm_lags,ml,1,1.3835356064112963e-07,,
+lifecycle12,B,variability,high CV,lightgbm_lags,ml,33,1.5490424535203218,0.6067465990049925,-0.37684568604030166
+lifecycle12,B,variability,low CV,lightgbm_lags,ml,33,5.087939765197047,0.47363050000423845,-0.15829620690675214
+lifecycle12,B,variability,mid CV,lightgbm_lags,ml,33,10.846279204361839,0.6043515639408031,-0.41316497320740064
+lifecycle12,B,variability,all-zero context,lstm_pooled,deep,1,2.1815470013542308e-13,,
+lifecycle12,B,variability,high CV,lstm_pooled,deep,33,1.4921016984676663,0.5844433952454954,-0.380690869465394
+lifecycle12,B,variability,low CV,lstm_pooled,deep,33,5.177775846850691,0.481993238211771,-0.16252612688267348
+lifecycle12,B,variability,mid CV,lstm_pooled,deep,33,10.220043659379536,0.5694578991296323,-0.39443445316079095
+lifecycle12,B,variability,all-zero context,moving_average_4,baseline,1,0.0,,
+lifecycle12,B,variability,high CV,moving_average_4,baseline,33,2.0303030303030303,0.7952522255192879,-0.23738872403560832
+lifecycle12,B,variability,low CV,moving_average_4,baseline,33,5.007575757575758,0.46614950634696756,-0.15514809590973203
+lifecycle12,B,variability,mid CV,moving_average_4,baseline,33,11.170454545454545,0.6224145208948924,-0.45377796538623894
+lifecycle12,B,variability,all-zero context,nbeats,deep,1,0.0,,
+lifecycle12,B,variability,high CV,nbeats,deep,33,1.4985253521890352,0.5869594851304233,-0.4061724205310691
+lifecycle12,B,variability,low CV,nbeats,deep,33,5.1734072851073565,0.48158657378996544,-0.16563170339665226
+lifecycle12,B,variability,mid CV,nbeats,deep,33,10.214084548819246,0.5691258591997216,-0.3870775144391545
+lifecycle12,B,variability,all-zero context,timesfm_2p5_200m,foundation,1,0.0,,
+lifecycle12,B,variability,high CV,timesfm_2p5_200m,foundation,33,1.5921987867490812,0.6236505633557232,-0.4041989738845684
+lifecycle12,B,variability,low CV,timesfm_2p5_200m,foundation,33,5.8136472521406235,0.541185780876278,-0.05599390199389545
+lifecycle12,B,variability,mid CV,timesfm_2p5_200m,foundation,33,8.44391902107181,0.4704927441036213,-0.2630956067270043
+lifecycle12,B,intermittency,context has zero weeks,category_lifecycle,baseline,37,1.7242144509948698,1.0086313784475918,-0.1651473046934403
+lifecycle12,B,intermittency,no zero weeks in context,category_lifecycle,baseline,63,8.249007920754352,0.5370059405916033,-0.24187633597111058
+lifecycle12,B,intermittency,context has zero weeks,chronos_2,foundation,37,1.2913077950623566,0.75538954019458,-0.5152967965800198
+lifecycle12,B,intermittency,no zero weeks in context,chronos_2,foundation,63,7.567711662441965,0.4926539237756071,-0.1567545607397335
+lifecycle12,B,intermittency,context has zero weeks,chronos_3_base,foundation,37,1.3581081081081081,0.7944664031620553,-0.6284584980237155
+lifecycle12,B,intermittency,no zero weeks in context,chronos_3_base,foundation,63,7.690476190476191,0.5006458279514338,-0.08214931542237149
+lifecycle12,B,intermittency,context has zero weeks,chronos_3_small,foundation,37,1.3581081081081081,0.7944664031620553,-0.5810276679841897
+lifecycle12,B,intermittency,no zero weeks in context,chronos_3_small,foundation,63,7.7976190476190474,0.5076207698269181,-0.10152415396538363
+lifecycle12,B,intermittency,context has zero weeks,chronos_bolt_base,foundation,37,1.2973490495198414,0.7589235546598282,-0.5073276709388878
+lifecycle12,B,intermittency,no zero weeks in context,chronos_bolt_base,foundation,63,7.876485666585347,0.51275494393684,-0.19687225500824715
+lifecycle12,B,intermittency,context has zero weeks,chronos_bolt_small,foundation,37,1.2524890959514063,0.7326813683826409,-0.5086834941074364
+lifecycle12,B,intermittency,no zero weeks in context,chronos_bolt_small,foundation,63,7.778782541316653,0.5063945234853517,-0.17127318174085762
+lifecycle12,B,intermittency,context has zero weeks,chronos_bolt_tiny,foundation,37,1.2815505493734334,0.7496817442975026,-0.5575155664102833
+lifecycle12,B,intermittency,no zero weeks in context,chronos_bolt_tiny,foundation,63,7.912720513485727,0.5151138128128141,-0.24240847914695002
+lifecycle12,B,intermittency,context has zero weeks,chronos_t5_small,foundation,37,1.5370494665961865,0.8991435614870972,-0.8259703115828836
+lifecycle12,B,intermittency,no zero weeks in context,chronos_t5_small,foundation,63,7.594619271182824,0.494405594507381,-0.30716746699837744
+lifecycle12,B,intermittency,context has zero weeks,croston_sba,statistical,37,2.2606787206305556,1.3224523741238032,0.17931411441902062
+lifecycle12,B,intermittency,no zero weeks in context,croston_sba,statistical,63,10.801341666666664,0.7031614828209763,-0.5549778868509428
+lifecycle12,B,intermittency,context has zero weeks,historical_mean,baseline,37,1.7297297297297298,1.0118577075098814,-0.22924901185770752
+lifecycle12,B,intermittency,no zero weeks in context,historical_mean,baseline,63,8.521825396825397,0.554766210281581,-0.3402221648152932
+lifecycle12,B,intermittency,context has zero weeks,last_value,baseline,37,1.2635135135135136,0.7391304347826086,-0.4624505928853755
+lifecycle12,B,intermittency,no zero weeks in context,last_value,baseline,63,7.773809523809524,0.5060707827434772,-0.15577370188581763
+lifecycle12,B,intermittency,context has zero weeks,lightgbm_lags,ml,37,1.3539979609018704,0.7920620482746119,-0.5078342827419902
+lifecycle12,B,intermittency,no zero weeks in context,lightgbm_lags,ml,63,8.362693691215846,0.54440682257463,-0.3104538271843324
+lifecycle12,B,intermittency,context has zero weeks,lstm_pooled,deep,37,1.3113378624432754,0.7671067337612837,-0.49879773020292084
+lifecycle12,B,intermittency,no zero weeks in context,lstm_pooled,deep,63,8.07695077531158,0.5258051137635025,-0.30146583950556516
+lifecycle12,B,intermittency,context has zero weeks,moving_average_4,baseline,37,1.7297297297297298,1.0118577075098814,-0.22924901185770752
+lifecycle12,B,intermittency,no zero weeks in context,moving_average_4,baseline,63,8.521825396825397,0.554766210281581,-0.3402221648152932
+lifecycle12,B,intermittency,context has zero weeks,nbeats,deep,37,1.3143922130803805,0.7688934685213292,-0.5351329707934451
+lifecycle12,B,intermittency,no zero weeks in context,nbeats,deep,63,8.073111988219713,0.5255552108063466,-0.29794467869569585
+lifecycle12,B,intermittency,context has zero weeks,timesfm_2p5_200m,foundation,37,1.4211496778235242,0.8313444755647493,-0.4308817459071578
+lifecycle12,B,intermittency,no zero weeks in context,timesfm_2p5_200m,foundation,63,7.467614426972374,0.48613764804883447,-0.18854942336559172
+long56,LH26,category,FOODS,arima,statistical,45,4.5528740354478785,0.28664474514886956,0.052414234633057014
+long56,LH26,category,HOBBIES,arima,statistical,21,2.145088471699868,0.4550187667242144,-0.16202159151743448
+long56,LH26,category,HOUSEHOLD,arima,statistical,34,2.1864001152706436,0.47049116404558156,-0.06694550158533275
+long56,LH26,category,FOODS,category_lifecycle,baseline,45,4.8068309729153285,0.30263363942803745,-0.07509072468684116
+long56,LH26,category,HOBBIES,category_lifecycle,baseline,21,1.990934508255753,0.42231944114515974,-0.14870566061277896
+long56,LH26,category,HOUSEHOLD,category_lifecycle,baseline,34,2.3967669611167355,0.5157599789744873,-0.08587646393489326
+long56,LH26,category,FOODS,chronos_2,foundation,45,4.407159950399934,0.27747072090660657,-0.026424549492525113
+long56,LH26,category,HOBBIES,chronos_2,foundation,21,2.3892247157082673,0.506805242725996,-0.2861039280665643
+long56,LH26,category,HOUSEHOLD,chronos_2,foundation,34,2.0825467709013643,0.4481429760167493,-0.1712194464016187
+long56,LH26,category,FOODS,chronos_3_base,foundation,45,4.461111111111111,0.2808674361664918,-0.004547044421126268
+long56,LH26,category,HOBBIES,chronos_3_base,foundation,21,1.9523809523809523,0.41414141414141414,-0.1919191919191919
+long56,LH26,category,HOUSEHOLD,chronos_3_base,foundation,34,2.073529411764706,0.4462025316455696,-0.1962025316455696
+long56,LH26,category,FOODS,chronos_3_small,foundation,45,4.438888888888889,0.27946834557537603,-0.014340678558936691
+long56,LH26,category,HOBBIES,chronos_3_small,foundation,21,1.9285714285714286,0.4090909090909091,-0.21212121212121213
+long56,LH26,category,HOUSEHOLD,chronos_3_small,foundation,34,2.0294117647058822,0.43670886075949367,-0.20569620253164558
+long56,LH26,category,FOODS,chronos_bolt_base,foundation,45,4.465998354719745,0.2811751325112116,-0.04437449682880507
+long56,LH26,category,HOBBIES,chronos_bolt_base,foundation,21,2.3677194365078496,0.5022435168349983,-0.26429353725880084
+long56,LH26,category,HOUSEHOLD,chronos_bolt_base,foundation,34,2.12115201595075,0.4564504338121867,-0.16283506371929676
+long56,LH26,category,FOODS,chronos_bolt_small,foundation,45,4.4189833091285715,0.2782151086544746,-0.04171470884477759
+long56,LH26,category,HOBBIES,chronos_bolt_small,foundation,21,2.4325615859457423,0.515997912170309,-0.26697800112794146
+long56,LH26,category,HOUSEHOLD,chronos_bolt_small,foundation,34,2.167552843251649,0.4664354219655447,-0.15920603388472448
+long56,LH26,category,FOODS,chronos_bolt_tiny,foundation,45,4.433965931524492,0.27915840072557135,-0.04312930818100732
+long56,LH26,category,HOBBIES,chronos_bolt_tiny,foundation,21,2.4979580349865413,0.5298698862092663,-0.30608949561913806
+long56,LH26,category,HOUSEHOLD,chronos_bolt_tiny,foundation,34,2.1323818630155396,0.45886698318055913,-0.16260360742482957
+long56,LH26,category,FOODS,chronos_t5_small,foundation,45,4.569519627267001,0.2876927362392655,-0.06869538938829867
+long56,LH26,category,HOBBIES,chronos_t5_small,foundation,21,2.8020678931146166,0.5943780379334035,-0.334336695444561
+long56,LH26,category,HOUSEHOLD,chronos_t5_small,foundation,34,2.2713387014109396,0.48876908764539206,-0.24046280627270852
+long56,LH26,category,FOODS,croston_sba,statistical,45,4.644052476790486,0.2923852556216465,-0.04145087121214556
+long56,LH26,category,HOBBIES,croston_sba,statistical,21,1.9023336733197662,0.4035253246435868,-0.12160101819600339
+long56,LH26,category,HOUSEHOLD,croston_sba,statistical,34,2.451406520317411,0.5275178588024808,-0.10762053252655875
+long56,LH26,category,FOODS,ets,statistical,45,4.673117331851582,0.2942151520578121,0.021991916139049758
+long56,LH26,category,HOBBIES,ets,statistical,21,2.015350827981248,0.4274986604808708,-0.11441943275344872
+long56,LH26,category,HOUSEHOLD,ets,statistical,34,2.2898287957533334,0.49274796870641346,-0.01260178555048614
+long56,LH26,category,FOODS,historical_mean,baseline,45,4.8679487179487175,0.30648155621922674,0.013587322086797415
+long56,LH26,category,HOBBIES,historical_mean,baseline,21,1.9340659340659343,0.4102564102564103,-0.10334110334110333
+long56,LH26,category,HOUSEHOLD,historical_mean,baseline,34,2.4066742081447963,0.5178919182083739,-0.0691333982473223
+long56,LH26,category,FOODS,last_value,baseline,45,4.872222222222222,0.3067506121021336,-0.026232948583420776
+long56,LH26,category,HOBBIES,last_value,baseline,21,2.738095238095238,0.5808080808080808,-0.24242424242424243
+long56,LH26,category,HOUSEHOLD,last_value,baseline,34,2.1470588235294117,0.4620253164556962,-0.189873417721519
+long56,LH26,category,FOODS,lightgbm_lags,ml,45,4.452371616660088,0.2803172056659027,-0.05669075372042471
+long56,LH26,category,HOBBIES,lightgbm_lags,ml,21,2.5210831730861862,0.5347752185334335,-0.3207072887673285
+long56,LH26,category,HOUSEHOLD,lightgbm_lags,ml,34,1.9777124446562884,0.4255836906222393,-0.2109281812779133
+long56,LH26,category,FOODS,lstm_pooled,deep,45,4.802840820389589,0.3023824231095229,-0.09002935042513086
+long56,LH26,category,HOBBIES,lstm_pooled,deep,21,2.5383882968943032,0.538446002371519,-0.2854207329507874
+long56,LH26,category,HOUSEHOLD,lstm_pooled,deep,34,1.9820184101072542,0.4265102907825737,-0.203617793348736
+long56,LH26,category,FOODS,moving_average_4,baseline,45,4.783333333333333,0.3011542497376705,0.010842952081147255
+long56,LH26,category,HOBBIES,moving_average_4,baseline,21,2.3214285714285716,0.49242424242424243,-0.08080808080808081
+long56,LH26,category,HOUSEHOLD,moving_average_4,baseline,34,2.1323529411764706,0.4588607594936709,-0.11075949367088607
+long56,LH26,category,FOODS,nbeats,deep,45,4.53711652289347,0.2856526667089278,-0.03492324397392704
+long56,LH26,category,HOBBIES,nbeats,deep,21,2.5985016142065103,0.5511973121044113,-0.27266390694897624
+long56,LH26,category,HOUSEHOLD,nbeats,deep,34,2.01412216108503,0.4334186928917154,-0.21174935289153496
+long56,LH26,category,FOODS,timesfm_2p5_200m,foundation,45,4.496051215463215,0.28306723287281516,-0.030531451246795974
+long56,LH26,category,HOBBIES,timesfm_2p5_200m,foundation,21,1.980373920074531,0.42007931637944596,-0.15483282649456853
+long56,LH26,category,HOUSEHOLD,timesfm_2p5_200m,foundation,34,2.0127493855269516,0.4331232854931415,-0.16471022824886478
+long56,LH26,variability,all-zero context,arima,statistical,1,0.0,,
+long56,LH26,variability,high CV,arima,statistical,33,2.060877691582242,0.8861102778138632,-0.3163656345049875
+long56,LH26,variability,low CV,arima,statistical,33,5.1477442519589225,0.23342570981057292,0.042888438352887116
+long56,LH26,variability,mid CV,arima,statistical,33,2.6175536146422784,0.5164679777769517,0.02340537417167766
+long56,LH26,variability,all-zero context,category_lifecycle,baseline,1,0.0,,
+long56,LH26,variability,high CV,category_lifecycle,baseline,33,2.059585264700617,0.8855545763533598,-0.3921823894927163
+long56,LH26,variability,low CV,category_lifecycle,baseline,33,5.615304423801336,0.25462733903874146,-0.04747645740232478
+long56,LH26,variability,mid CV,category_lifecycle,baseline,33,2.6162344064231853,0.5162076855722877,-0.10350042992041929
+long56,LH26,variability,all-zero context,chronos_2,foundation,1,2.885101713090421e-09,,
+long56,LH26,variability,high CV,chronos_2,foundation,33,1.9433321860252004,0.8355695392681644,-0.5805210428439833
+long56,LH26,variability,low CV,chronos_2,foundation,33,5.129775619868076,0.23261091783668364,-0.013931696785966459
+long56,LH26,variability,mid CV,chronos_2,foundation,33,2.602725739731933,0.5135422984224443,-0.11701121547653358
+long56,LH26,variability,all-zero context,chronos_3_base,foundation,1,0.0,,
+long56,LH26,variability,high CV,chronos_3_base,foundation,33,1.9393939393939394,0.8338762214983714,-0.6579804560260586
+long56,LH26,variability,low CV,chronos_3_base,foundation,33,5.159090909090909,0.23394022672621093,0.00790106492614222
+long56,LH26,variability,mid CV,chronos_3_base,foundation,33,2.3636363636363638,0.4663677130044843,-0.05082212257100149
+long56,LH26,variability,all-zero context,chronos_3_small,foundation,1,0.0,,
+long56,LH26,variability,high CV,chronos_3_small,foundation,33,1.9621212121212122,0.8436482084690554,-0.6677524429967426
+long56,LH26,variability,low CV,chronos_3_small,foundation,33,5.075757575757576,0.2301614565441429,-0.0020611473720371005
+long56,LH26,variability,mid CV,chronos_3_small,foundation,33,2.3333333333333335,0.46038863976083705,-0.06576980568011959
+long56,LH26,variability,all-zero context,chronos_bolt_base,foundation,1,0.0,,
+long56,LH26,variability,high CV,chronos_bolt_base,foundation,33,2.018356836090485,0.8678276949965604,-0.5692867386709983
+long56,LH26,variability,low CV,chronos_bolt_base,foundation,33,5.252770353447307,0.23818814381829082,-0.03244632259343998
+long56,LH26,variability,mid CV,chronos_bolt_base,foundation,33,2.5110304671706576,0.49544995764802213,-0.09748342842620941
+long56,LH26,variability,all-zero context,chronos_bolt_small,foundation,1,1.3375380447655516e-07,,
+long56,LH26,variability,high CV,chronos_bolt_small,foundation,33,2.075897014276548,0.8925680973436623,-0.5351887621980537
+long56,LH26,variability,low CV,chronos_bolt_small,foundation,33,5.145365444096652,0.23331784219194712,-0.028697210421311573
+long56,LH26,variability,mid CV,chronos_bolt_small,foundation,33,2.5858538674585745,0.5102133191398085,-0.11623815463797393
+long56,LH26,variability,all-zero context,chronos_bolt_tiny,foundation,1,9.043467308345043e-08,,
+long56,LH26,variability,high CV,chronos_bolt_tiny,foundation,33,1.9913160478075345,0.8562010368423275,-0.5469213502803144
+long56,LH26,variability,low CV,chronos_bolt_tiny,foundation,33,5.159956034385797,0.2339794560422278,-0.02765414617349093
+long56,LH26,variability,mid CV,chronos_bolt_tiny,foundation,33,2.681654248273734,0.5291156364306919,-0.14779901130317039
+long56,LH26,variability,all-zero context,chronos_t5_small,foundation,1,1.3969838619232178e-08,,
+long56,LH26,variability,high CV,chronos_t5_small,foundation,33,1.9882306997286536,0.8548744376683461,-0.5390981342743842
+long56,LH26,variability,low CV,chronos_t5_small,foundation,33,5.328577507625926,0.24162563758386202,-0.053672968911289226
+long56,LH26,variability,mid CV,chronos_t5_small,foundation,33,3.0376561810219087,0.5993581702464752,-0.237705237002129
+long56,LH26,variability,all-zero context,croston_sba,statistical,1,0.0,,
+long56,LH26,variability,high CV,croston_sba,statistical,33,2.117703922282242,0.9105437059975763,-0.4077628782490445
+long56,LH26,variability,low CV,croston_sba,statistical,33,5.366687780133468,0.24335375712044582,-0.017480539949252423
+long56,LH26,variability,mid CV,croston_sba,statistical,33,2.58467466988971,0.5099806523549204,-0.08760712278504665
+long56,LH26,variability,all-zero context,ets,statistical,1,0.0,,
+long56,LH26,variability,high CV,ets,statistical,33,2.136757061637132,0.9187359352967472,-0.3965225361916107
+long56,LH26,variability,low CV,ets,statistical,33,5.22844623035295,0.23708516056564388,0.025795409468511724
+long56,LH26,variability,mid CV,ets,statistical,33,2.6489429618444866,0.5226613915746969,0.08406942608558615
+long56,LH26,variability,all-zero context,historical_mean,baseline,1,0.0,,
+long56,LH26,variability,high CV,historical_mean,baseline,33,2.053613053613054,0.8829867201202707,-0.35905788023051866
+long56,LH26,variability,low CV,historical_mean,baseline,33,5.687062937062937,0.25788124620141106,0.032053484131807725
+long56,LH26,variability,mid CV,historical_mean,baseline,33,2.6078088578088576,0.5145452454869495,-0.04311831666091756
+long56,LH26,variability,all-zero context,last_value,baseline,1,0.0,,
+long56,LH26,variability,high CV,last_value,baseline,33,2.007575757575758,0.8631921824104235,-0.4006514657980456
+long56,LH26,variability,low CV,last_value,baseline,33,5.295454545454546,0.24012366884232222,-0.0518722088629337
+long56,LH26,variability,mid CV,last_value,baseline,33,3.2954545454545454,0.6502242152466368,-0.025411061285500747
+long56,LH26,variability,all-zero context,lightgbm_lags,ml,1,1.254834562234561e-07,,
+long56,LH26,variability,high CV,lightgbm_lags,ml,33,1.8597980077252805,0.7996525635822053,-0.5612950734059617
+long56,LH26,variability,low CV,lightgbm_lags,ml,33,5.119344703624576,0.23213792541341258,-0.038357657858815265
+long56,LH26,variability,mid CV,lightgbm_lags,ml,33,2.7342419061454217,0.5394916765488725,-0.2068891371382509
+long56,LH26,variability,all-zero context,lstm_pooled,deep,1,2.3454178141584966e-18,,
+long56,LH26,variability,high CV,lstm_pooled,deep,33,1.7869160536565036,0.7683156973376498,-0.5032994310400812
+long56,LH26,variability,low CV,lstm_pooled,deep,33,5.695837575221534,0.25827913429379684,-0.06953046192982495
+long56,LH26,variability,mid CV,lstm_pooled,deep,33,2.7239923437267644,0.5374693413631284,-0.21254240433981575
+long56,LH26,variability,all-zero context,moving_average_4,baseline,1,0.0,,
+long56,LH26,variability,high CV,moving_average_4,baseline,33,2.037878787878788,0.8762214983713354,-0.504885993485342
+long56,LH26,variability,low CV,moving_average_4,baseline,33,5.59469696969697,0.25369288904156645,0.0415664720027482
+long56,LH26,variability,mid CV,moving_average_4,baseline,33,2.5643939393939394,0.5059790732436472,-0.05530642750373692
+long56,LH26,variability,all-zero context,nbeats,deep,1,0.0,,
+long56,LH26,variability,high CV,nbeats,deep,33,1.9562286958228583,0.8411146183994048,-0.6018959743656764
+long56,LH26,variability,low CV,nbeats,deep,33,5.248482153149613,0.23799369433725487,-0.008917966934779219
+long56,LH26,variability,mid CV,nbeats,deep,33,2.7110143299800713,0.5349086570364266,-0.1956708323218193
+long56,LH26,variability,all-zero context,timesfm_2p5_200m,foundation,1,0.0,,
+long56,LH26,variability,high CV,timesfm_2p5_200m,foundation,33,1.9378089850599116,0.8331947427619164,-0.5772097367028849
+long56,LH26,variability,low CV,timesfm_2p5_200m,foundation,33,5.150640149911244,0.2335570250045635,-0.011478290325257837
+long56,LH26,variability,mid CV,timesfm_2p5_200m,foundation,33,2.376509535493273,0.4689077110390314,-0.06290491831855033
+long56,LH26,intermittency,context has zero weeks,arima,statistical,63,2.2625415354470286,0.6204140010148543,0.0007828031332156039
+long56,LH26,intermittency,no zero weeks in context,arima,statistical,37,4.91145072126732,0.24491061548098497,0.014374256567941534
+long56,LH26,intermittency,context has zero weeks,category_lifecycle,baseline,63,2.2392259141114357,0.6140205988640716,-0.13628091574924509
+long56,LH26,intermittency,no zero weeks in context,category_lifecycle,baseline,37,5.365834122797545,0.26756854790230344,-0.06826266412251873
+long56,LH26,intermittency,context has zero weeks,chronos_2,foundation,63,2.2247428065476,0.6100491700217575,-0.19456723600310677
+long56,LH26,intermittency,no zero weeks in context,chronos_2,foundation,37,4.841721897189681,0.24143357169274693,-0.03984108583303796
+long56,LH26,intermittency,context has zero weeks,chronos_3_base,foundation,63,2.0714285714285716,0.5680087051142546,-0.18280739934711643
+long56,LH26,intermittency,no zero weeks in context,chronos_3_base,foundation,37,4.912162162162162,0.24494609164420486,-0.015161725067385445
+long56,LH26,intermittency,context has zero weeks,chronos_3_small,foundation,63,2.0714285714285716,0.5680087051142546,-0.19586507072905332
+long56,LH26,intermittency,no zero weeks in context,chronos_3_small,foundation,37,4.831081081081081,0.24090296495956873,-0.02526954177897574
+long56,LH26,intermittency,context has zero weeks,chronos_bolt_base,foundation,63,2.218625490095407,0.6083717339543445,-0.1827283080857778
+long56,LH26,intermittency,no zero weeks in context,chronos_bolt_base,foundation,37,4.946967480955897,0.24668166684011886,-0.05610221439616057
+long56,LH26,intermittency,context has zero weeks,chronos_bolt_small,foundation,63,2.2845683439563347,0.6264539963841093,-0.1826206675631654
+long56,LH26,intermittency,no zero weeks in context,chronos_bolt_small,foundation,37,4.85694684370144,0.24219276713875104,-0.05315884803183316
+long56,LH26,intermittency,context has zero weeks,chronos_bolt_tiny,foundation,63,2.2711132453947243,0.6227644590200985,-0.19969139731689375
+long56,LH26,intermittency,no zero weeks in context,chronos_bolt_tiny,foundation,37,4.902876609080547,0.24448306541237227,-0.05517763413508947
+long56,LH26,intermittency,context has zero weeks,chronos_t5_small,foundation,63,2.4059777546512535,0.6597458043222154,-0.2808667637795681
+long56,LH26,intermittency,no zero weeks in context,chronos_t5_small,foundation,37,5.138398007766621,0.25622739391828164,-0.07501798763750699
+long56,LH26,intermittency,context has zero weeks,croston_sba,statistical,63,2.2998810205140403,0.6306529022519457,-0.14339904305549345
+long56,LH26,intermittency,no zero weeks in context,croston_sba,statistical,37,5.0645050268566045,0.252542703495545,-0.03466795821763077
+long56,LH26,intermittency,context has zero weeks,ets,statistical,63,2.3305815239615466,0.6390713210427745,-0.0036221421765780725
+long56,LH26,intermittency,no zero weeks in context,ets,statistical,37,4.9632483882963045,0.24749351801477532,0.0043562038623805675
+long56,LH26,intermittency,context has zero weeks,historical_mean,baseline,63,2.266788766788767,0.6215786389888676,-0.07842973131330042
+long56,LH26,intermittency,no zero weeks in context,historical_mean,baseline,37,5.37006237006237,0.2677793904208998,0.008863777731702254
+long56,LH26,intermittency,context has zero weeks,last_value,baseline,63,2.630952380952381,0.721436343852013,-0.12078346028291621
+long56,LH26,intermittency,no zero weeks in context,last_value,baseline,37,4.972972972972973,0.24797843665768193,-0.06064690026954178
+long56,LH26,intermittency,context has zero weeks,lightgbm_lags,ml,63,2.249260616310979,0.6167722255825536,-0.26551096092780524
+long56,LH26,intermittency,no zero weeks in context,lightgbm_lags,ml,37,4.833466856087457,0.24102193217686785,-0.060101411291625495
+long56,LH26,intermittency,context has zero weeks,lstm_pooled,deep,63,2.1955563215075866,0.602045911882385,-0.24352513852976201
+long56,LH26,intermittency,no zero weeks in context,lstm_pooled,deep,37,5.364934292999473,0.2675236776832622,-0.09275854656385134
+long56,LH26,intermittency,context has zero weeks,moving_average_4,baseline,63,2.2876984126984126,0.6273122959738846,-0.13492927094668117
+long56,LH26,intermittency,no zero weeks in context,moving_average_4,baseline,37,5.199324324324325,0.2592654986522911,0.017857142857142856
+long56,LH26,intermittency,context has zero weeks,nbeats,deep,63,2.2527180318004203,0.6177202872836843,-0.2728356165886316
+long56,LH26,intermittency,no zero weeks in context,nbeats,deep,37,5.008045808162362,0.24972735161995605,-0.030630094695333458
+long56,LH26,intermittency,context has zero weeks,timesfm_2p5_200m,foundation,63,2.1009312797160375,0.5760986751778471,-0.12992057512322758
+long56,LH26,intermittency,no zero weeks in context,timesfm_2p5_200m,foundation,37,4.86445852711394,0.24256733895312102,-0.04491343467704691
+lifecycle12,A,category,FOODS,category_lifecycle,baseline,46,9.316742745313123,0.582692272310542,-0.40044266366885156
+lifecycle12,A,category,HOBBIES,category_lifecycle,baseline,20,2.3627519493894367,1.0926020575211268,0.2168841915125766
+lifecycle12,A,category,HOUSEHOLD,category_lifecycle,baseline,34,3.2099073660777346,0.7699248708757882,0.41936362587596865
+lifecycle12,A,category,FOODS,chronos_2,foundation,46,9.511371684744995,0.5948648504395238,-0.48153474586845246
+lifecycle12,A,category,HOBBIES,chronos_2,foundation,20,2.2354708932340146,1.0337437656573478,0.15379999448798296
+lifecycle12,A,category,HOUSEHOLD,chronos_2,foundation,34,2.7556133322856007,0.6609584006893151,-0.014527432292016515
+lifecycle12,A,category,FOODS,chronos_3_base,foundation,46,8.61413043478261,0.5387491502379333,-0.3436437797416723
+lifecycle12,A,category,HOBBIES,chronos_3_base,foundation,20,2.35,1.0867052023121386,0.2774566473988439
+lifecycle12,A,category,HOUSEHOLD,chronos_3_base,foundation,34,2.963235294117647,0.7107583774250441,0.10758377425044091
+lifecycle12,A,category,FOODS,chronos_3_small,foundation,46,8.641304347826088,0.540448674371176,-0.3609789259007478
+lifecycle12,A,category,HOBBIES,chronos_3_small,foundation,20,2.35,1.0867052023121386,0.2774566473988439
+lifecycle12,A,category,HOUSEHOLD,chronos_3_small,foundation,34,2.9338235294117645,0.7037037037037037,0.10052910052910052
+lifecycle12,A,category,FOODS,chronos_bolt_base,foundation,46,9.617453160588296,0.6014994498804372,-0.49215547734800147
+lifecycle12,A,category,HOBBIES,chronos_bolt_base,foundation,20,2.2210800155997275,1.0270890245547872,0.1443654905164862
+lifecycle12,A,category,HOUSEHOLD,chronos_bolt_base,foundation,34,2.7517487555742264,0.6600314475451408,-0.01731937671674833
+lifecycle12,A,category,FOODS,chronos_bolt_small,foundation,46,10.045517052238301,0.6282716307314233,-0.5272026247846989
+lifecycle12,A,category,HOBBIES,chronos_bolt_small,foundation,20,2.195029926300049,1.0150427404855717,0.08787552400820517
+lifecycle12,A,category,HOUSEHOLD,chronos_bolt_small,foundation,34,2.698652273591827,0.6472957834364876,-0.05446926836824501
+lifecycle12,A,category,FOODS,chronos_bolt_tiny,foundation,46,9.970217697970245,0.623562221762925,-0.523367286518591
+lifecycle12,A,category,HOBBIES,chronos_bolt_tiny,foundation,20,2.2241048887372017,1.0284878098206713,0.11015284474874508
+lifecycle12,A,category,HOUSEHOLD,chronos_bolt_tiny,foundation,34,2.709410235285759,0.6498761763648381,-0.03358008075222978
+lifecycle12,A,category,FOODS,chronos_t5_small,foundation,46,12.851597305432813,0.8037708715838333,-0.7359202361091425
+lifecycle12,A,category,HOBBIES,chronos_t5_small,foundation,20,2.2112628530943765,1.0225492962286136,-0.05141287152736173
+lifecycle12,A,category,HOUSEHOLD,chronos_t5_small,foundation,34,2.6978825358536973,0.6471111549843083,-0.17467687881799707
+lifecycle12,A,category,FOODS,croston_sba,statistical,46,12.29788043478261,0.7691400407885792,-0.6685656016315432
+lifecycle12,A,category,HOBBIES,croston_sba,statistical,20,2.5045,1.1581502890173412,0.10924855491329474
+lifecycle12,A,category,HOUSEHOLD,croston_sba,statistical,34,2.973970588235294,0.7133333333333333,-0.009453262786596176
+lifecycle12,A,category,FOODS,historical_mean,baseline,46,10.081521739130435,0.6305234534330387,-0.5180149558123726
+lifecycle12,A,category,HOBBIES,historical_mean,baseline,20,2.375,1.0982658959537572,0.23699421965317918
+lifecycle12,A,category,HOUSEHOLD,historical_mean,baseline,34,2.801470588235294,0.671957671957672,0.06878306878306878
+lifecycle12,A,category,FOODS,last_value,baseline,46,8.445652173913043,0.5282121006118287,-0.35010197144799454
+lifecycle12,A,category,HOBBIES,last_value,baseline,20,2.4375,1.1271676300578035,0.34104046242774566
+lifecycle12,A,category,HOUSEHOLD,last_value,baseline,34,2.948529411764706,0.7072310405643739,0.10758377425044091
+lifecycle12,A,category,FOODS,lightgbm_lags,ml,46,8.976396203669637,0.5614061527787944,-0.4555522667374988
+lifecycle12,A,category,HOBBIES,lightgbm_lags,ml,20,2.2437778810136706,1.0375851472895588,-0.009909933380510669
+lifecycle12,A,category,HOUSEHOLD,lightgbm_lags,ml,34,2.757200049282228,0.6613389888930917,0.0027883791247950334
+lifecycle12,A,category,FOODS,lstm_pooled,deep,46,9.428758529142383,0.5896980181380688,-0.48635836900573876
+lifecycle12,A,category,HOBBIES,lstm_pooled,deep,20,2.1903631924666116,1.012884713279358,-0.050400113262979024
+lifecycle12,A,category,HOUSEHOLD,lstm_pooled,deep,34,2.7737070376948822,0.6652983370837813,-0.0012066557708178274
+lifecycle12,A,category,FOODS,moving_average_4,baseline,46,10.081521739130435,0.6305234534330387,-0.5180149558123726
+lifecycle12,A,category,HOBBIES,moving_average_4,baseline,20,2.375,1.0982658959537572,0.23699421965317918
+lifecycle12,A,category,HOUSEHOLD,moving_average_4,baseline,34,2.801470588235294,0.671957671957672,0.06878306878306878
+lifecycle12,A,category,FOODS,nbeats,deep,46,9.509275926924918,0.5947337765309942,-0.4982956693305765
+lifecycle12,A,category,HOBBIES,nbeats,deep,20,2.2509376199916007,1.0408960092446709,0.08611977763603189
+lifecycle12,A,category,HOUSEHOLD,nbeats,deep,34,2.742013614076902,0.6576963871507208,-0.0368619739641378
+lifecycle12,A,category,FOODS,timesfm_2p5_200m,foundation,46,9.13631414014684,0.5714078184184292,-0.44069710361216036
+lifecycle12,A,category,HOBBIES,timesfm_2p5_200m,foundation,20,2.3921014364808797,1.1061740746732391,0.2849037087377096
+lifecycle12,A,category,HOUSEHOLD,timesfm_2p5_200m,foundation,34,2.8703413510366396,0.6884769378147848,0.08664940702326504
+lifecycle12,A,variability,all-zero context,category_lifecycle,baseline,1,0.0,,
+lifecycle12,A,variability,high CV,category_lifecycle,baseline,33,9.371727215294785,0.648358486592721,-0.49839081270834895
+lifecycle12,A,variability,low CV,category_lifecycle,baseline,33,3.8936516834687143,0.7040575646820141,0.1597880465976011
+lifecycle12,A,variability,mid CV,category_lifecycle,baseline,33,4.46074400180727,0.564002115171034,-0.0656300563976346
+lifecycle12,A,variability,all-zero context,chronos_2,foundation,1,2.4716574955618853e-06,,
+lifecycle12,A,variability,high CV,chronos_2,foundation,33,9.482149942354722,0.6559977947541002,-0.5629958915260603
+lifecycle12,A,variability,low CV,chronos_2,foundation,33,3.5724815554691083,0.6459829661944141,-0.13993290205524392
+lifecycle12,A,variability,mid CV,chronos_2,foundation,33,4.397591720024745,0.5560173439111746,-0.21260316835509407
+lifecycle12,A,variability,all-zero context,chronos_3_base,foundation,1,0.0,,
+lifecycle12,A,variability,high CV,chronos_3_base,foundation,33,8.43939393939394,0.5838574423480084,-0.42452830188679247
+lifecycle12,A,variability,low CV,chronos_3_base,foundation,33,3.5757575757575757,0.6465753424657534,-0.11232876712328767
+lifecycle12,A,variability,mid CV,chronos_3_base,foundation,33,4.46969696969697,0.5651340996168582,-0.009578544061302681
+lifecycle12,A,variability,all-zero context,chronos_3_small,foundation,1,0.0,,
+lifecycle12,A,variability,high CV,chronos_3_small,foundation,33,8.515151515151516,0.589098532494759,-0.44234800838574423
+lifecycle12,A,variability,low CV,chronos_3_small,foundation,33,3.5984848484848486,0.6506849315068494,-0.10547945205479452
+lifecycle12,A,variability,mid CV,chronos_3_small,foundation,33,4.378787878787879,0.553639846743295,-0.034482758620689655
+lifecycle12,A,variability,all-zero context,chronos_bolt_base,foundation,1,1.8318514882764703e-07,,
+lifecycle12,A,variability,high CV,chronos_bolt_base,foundation,33,9.575338798941988,0.6624448225683136,-0.5759647026251947
+lifecycle12,A,variability,low CV,chronos_bolt_base,foundation,33,3.580571806792057,0.6474458609541801,-0.13623707555744746
+lifecycle12,A,variability,mid CV,chronos_bolt_base,foundation,33,4.431480400490038,0.5603021196021888,-0.22449478358601244
+lifecycle12,A,variability,all-zero context,chronos_bolt_small,foundation,1,1.8989578265404816e-07,,
+lifecycle12,A,variability,high CV,chronos_bolt_small,foundation,33,10.057161795370506,0.6957784889878966,-0.6147186484976634
+lifecycle12,A,variability,low CV,chronos_bolt_small,foundation,33,3.5773091569091333,0.6468559023452132,-0.14905386526290684
+lifecycle12,A,variability,mid CV,chronos_bolt_small,foundation,33,4.479121776241245,0.5663257418236056,-0.27300692472421345
+lifecycle12,A,variability,all-zero context,chronos_bolt_tiny,foundation,1,0.0,,
+lifecycle12,A,variability,high CV,chronos_bolt_tiny,foundation,33,9.961014092871636,0.689126761142063,-0.6123550381175626
+lifecycle12,A,variability,low CV,chronos_bolt_tiny,foundation,33,3.603699149507465,0.6516277914177881,-0.13344049747676065
+lifecycle12,A,variability,mid CV,chronos_bolt_tiny,foundation,33,4.47262190553275,0.5655039190903477,-0.2623994680999339
+lifecycle12,A,variability,all-zero context,chronos_t5_small,foundation,1,1.3969838619232178e-08,,
+lifecycle12,A,variability,high CV,chronos_t5_small,foundation,33,13.142698005554408,0.9092432582459024,-0.9008563603147615
+lifecycle12,A,variability,low CV,chronos_t5_small,foundation,33,3.6130643179922393,0.6533212191438021,-0.12289599653792709
+lifecycle12,A,variability,mid CV,chronos_t5_small,foundation,33,5.278381292115558,0.6673815426812775,-0.44489036283502176
+lifecycle12,A,variability,all-zero context,croston_sba,statistical,1,0.0,,
+lifecycle12,A,variability,high CV,croston_sba,statistical,33,12.435075757575758,0.8602882599580713,-0.7532389937106917
+lifecycle12,A,variability,low CV,croston_sba,statistical,33,3.8745454545454545,0.7006027397260274,-0.0864383561643836
+lifecycle12,A,variability,mid CV,croston_sba,statistical,33,5.414848484848485,0.6846360153256705,-0.43400383141762455
+lifecycle12,A,variability,all-zero context,historical_mean,baseline,1,0.0,,
+lifecycle12,A,variability,high CV,historical_mean,baseline,33,10.022727272727273,0.6933962264150944,-0.5964360587002097
+lifecycle12,A,variability,low CV,historical_mean,baseline,33,3.75,0.678082191780822,-0.07123287671232877
+lifecycle12,A,variability,mid CV,historical_mean,baseline,33,4.606060606060606,0.5823754789272031,-0.24329501915708812
+lifecycle12,A,variability,all-zero context,last_value,baseline,1,0.0,,
+lifecycle12,A,variability,high CV,last_value,baseline,33,8.318181818181818,0.5754716981132075,-0.4109014675052411
+lifecycle12,A,variability,low CV,last_value,baseline,33,3.5757575757575757,0.6465753424657534,-0.11232876712328767
+lifecycle12,A,variability,mid CV,last_value,baseline,33,4.393939393939394,0.5555555555555556,-0.0421455938697318
+lifecycle12,A,variability,all-zero context,lightgbm_lags,ml,1,1.3835356064112963e-07,,
+lifecycle12,A,variability,high CV,lightgbm_lags,ml,33,8.588668059339403,0.5941845827215939,-0.5038140131510854
+lifecycle12,A,variability,low CV,lightgbm_lags,ml,33,3.635910152080357,0.657452246677544,-0.16640048804108323
+lifecycle12,A,variability,mid CV,lightgbm_lags,ml,33,4.488591016650512,0.5675230021052371,-0.24676119103826044
+lifecycle12,A,variability,all-zero context,lstm_pooled,deep,1,1.3184479855099518e-08,,
+lifecycle12,A,variability,high CV,lstm_pooled,deep,33,9.154920968160502,0.6333593122626763,-0.5491317179460317
+lifecycle12,A,variability,low CV,lstm_pooled,deep,33,3.6172318744162717,0.6540748046889697,-0.16032892455385156
+lifecycle12,A,variability,mid CV,lstm_pooled,deep,33,4.556216716766357,0.5760733779819532,-0.26387574934753877
+lifecycle12,A,variability,all-zero context,moving_average_4,baseline,1,0.0,,
+lifecycle12,A,variability,high CV,moving_average_4,baseline,33,10.022727272727273,0.6933962264150944,-0.5964360587002097
+lifecycle12,A,variability,low CV,moving_average_4,baseline,33,3.75,0.678082191780822,-0.07123287671232877
+lifecycle12,A,variability,mid CV,moving_average_4,baseline,33,4.606060606060606,0.5823754789272031,-0.24329501915708812
+lifecycle12,A,variability,all-zero context,nbeats,deep,1,0.0,,
+lifecycle12,A,variability,high CV,nbeats,deep,33,9.183504229355039,0.6353367705843109,-0.5528163775348688
+lifecycle12,A,variability,low CV,nbeats,deep,33,3.71245059912855,0.6712924371026967,-0.16590531468391417
+lifecycle12,A,variability,mid CV,nbeats,deep,33,4.548709047788924,0.5751241324790592,-0.2836238973385073
+lifecycle12,A,variability,all-zero context,timesfm_2p5_200m,foundation,1,0.0,,
+lifecycle12,A,variability,high CV,timesfm_2p5_200m,foundation,33,9.03860258604541,0.6253121285943365,-0.5110040938235679
+lifecycle12,A,variability,low CV,timesfm_2p5_200m,foundation,33,3.6726942495866255,0.664103617733472,-0.0901560509041564
+lifecycle12,A,variability,mid CV,timesfm_2p5_200m,foundation,33,4.43125119805336,0.5602731399837582,-0.15067298396337078
+lifecycle12,A,intermittency,context has zero weeks,category_lifecycle,baseline,15,1.416917365684356,1.2145005991580193,-0.24588607323763675
+lifecycle12,A,intermittency,no zero weeks in context,category_lifecycle,baseline,85,6.631862296865529,0.6242616779995238,-0.24517999733770127
+lifecycle12,A,intermittency,context has zero weeks,chronos_2,foundation,15,1.166666831443833,1.0000001412375712,-0.9999998587624288
+lifecycle12,A,intermittency,no zero weeks in context,chronos_2,foundation,85,6.569686661047094,0.6184090433986744,-0.3677477539575773
+lifecycle12,A,intermittency,context has zero weeks,chronos_3_base,foundation,15,1.1666666666666667,1.0,-1.0
+lifecycle12,A,intermittency,no zero weeks in context,chronos_3_base,foundation,85,6.194117647058824,0.5830564784053156,-0.23034330011074197
+lifecycle12,A,intermittency,context has zero weeks,chronos_3_small,foundation,15,1.1666666666666667,1.0,-1.0
+lifecycle12,A,intermittency,no zero weeks in context,chronos_3_small,foundation,85,6.197058823529412,0.5833333333333334,-0.2455703211517165
+lifecycle12,A,intermittency,context has zero weeks,chronos_bolt_base,foundation,15,1.16666667887901,1.000000010467723,-0.9999999895322771
+lifecycle12,A,intermittency,no zero weeks in context,chronos_bolt_base,foundation,85,6.622163567122291,0.6233487300170485,-0.3772885580923602
+lifecycle12,A,intermittency,context has zero weeks,chronos_bolt_small,foundation,15,1.1666666793263856,1.0000000108511875,-0.9999999891488124
+lifecycle12,A,intermittency,no zero weeks in context,chronos_bolt_small,foundation,85,6.826453647543402,0.6425786932903534,-0.41437201893342823
+lifecycle12,A,intermittency,context has zero weeks,chronos_bolt_tiny,foundation,15,1.1666666686534881,1.0000000017029897,-0.9849768417222159
+lifecycle12,A,intermittency,no zero weeks in context,chronos_bolt_tiny,foundation,85,6.796847762956339,0.6397918713746277,-0.40719314553214864
+lifecycle12,A,intermittency,context has zero weeks,chronos_t5_small,foundation,15,1.1666666701591264,1.0000000029935368,-0.9999999904206821
+lifecycle12,A,intermittency,no zero weeks in context,chronos_t5_small,foundation,85,8.34854987386395,0.785854639289519,-0.6099151584628149
+lifecycle12,A,intermittency,context has zero weeks,croston_sba,statistical,15,1.5716666666666665,1.3471428571428572,0.19428571428571428
+lifecycle12,A,intermittency,no zero weeks in context,croston_sba,statistical,85,8.15685294117647,0.7678100775193798,-0.5445681063122925
+lifecycle12,A,intermittency,context has zero weeks,historical_mean,baseline,15,1.35,1.1571428571428573,-0.37142857142857144
+lifecycle12,A,intermittency,no zero weeks in context,historical_mean,baseline,85,6.897058823529412,0.6492248062015504,-0.39258028792912514
+lifecycle12,A,intermittency,context has zero weeks,last_value,baseline,15,1.1666666666666667,1.0,-1.0
+lifecycle12,A,intermittency,no zero weeks in context,last_value,baseline,85,6.117647058823529,0.5758582502768549,-0.23255813953488372
+lifecycle12,A,intermittency,context has zero weeks,lightgbm_lags,ml,15,1.2224460503003296,1.0478109002574254,-0.8308639317024266
+lifecycle12,A,intermittency,no zero weeks in context,lightgbm_lags,ml,85,6.272916398943147,0.5904738581507946,-0.3549855207734279
+lifecycle12,A,intermittency,context has zero weeks,lstm_pooled,deep,15,1.2124145705747946,1.0392124890641097,-0.8316231260050966
+lifecycle12,A,intermittency,no zero weeks in context,lstm_pooled,deep,85,6.513529140151599,0.6131228980209146,-0.38262904103296674
+lifecycle12,A,intermittency,context has zero weeks,moving_average_4,baseline,15,1.35,1.1571428571428573,-0.37142857142857144
+lifecycle12,A,intermittency,no zero weeks in context,moving_average_4,baseline,85,6.897058823529412,0.6492248062015504,-0.39258028792912514
+lifecycle12,A,intermittency,context has zero weeks,nbeats,deep,15,1.22461182102561,1.0496672751648086,-0.7514541304537228
+lifecycle12,A,intermittency,no zero weeks in context,nbeats,deep,85,6.556526242371867,0.61717024429857,-0.39296403315211187
+lifecycle12,A,intermittency,context has zero weeks,timesfm_2p5_200m,foundation,15,1.2651837050914765,1.084443175792694,-0.6608629878078188
+lifecycle12,A,intermittency,no zero weeks in context,timesfm_2p5_200m,foundation,85,6.43207446512054,0.6054555144354883,-0.31889587881689185
+lifecycle12,F4,category,FOODS,category_lifecycle,baseline,46,5.37055778292503,0.30631823684383314,-0.014777997260407962
+lifecycle12,F4,category,HOBBIES,category_lifecycle,baseline,20,1.9001136533015353,0.6972894140556092,-0.12593380656683276
+lifecycle12,F4,category,HOUSEHOLD,category_lifecycle,baseline,34,2.185651591075931,0.47943325223601063,0.11832548614636026
+lifecycle12,F4,category,FOODS,chronos_2,foundation,46,6.996389424264746,0.3990501097534759,-0.10557945227635067
+lifecycle12,F4,category,HOBBIES,chronos_2,foundation,20,2.077137918381226,0.7622524471123765,-0.15365943958658504
+lifecycle12,F4,category,HOUSEHOLD,chronos_2,foundation,34,2.5675340404038582,0.5632010153143947,0.1565392527660731
+lifecycle12,F4,category,FOODS,chronos_3_base,foundation,46,6.983695652173913,0.398326100433974,-0.045567265964042154
+lifecycle12,F4,category,HOBBIES,chronos_3_base,foundation,20,2.125,0.7798165137614679,-0.1743119266055046
+lifecycle12,F4,category,HOUSEHOLD,chronos_3_base,foundation,34,2.8970588235294117,0.635483870967742,0.1967741935483871
+lifecycle12,F4,category,FOODS,chronos_3_small,foundation,46,6.510869565217392,0.37135771853688776,-0.037197768133911964
+lifecycle12,F4,category,HOBBIES,chronos_3_small,foundation,20,2.1125,0.7752293577981652,-0.16972477064220184
+lifecycle12,F4,category,HOUSEHOLD,chronos_3_small,foundation,34,2.75,0.603225806451613,0.22903225806451613
+lifecycle12,F4,category,FOODS,chronos_bolt_base,foundation,46,6.975566237472948,0.3978624264398706,-0.08303081911141023
+lifecycle12,F4,category,HOBBIES,chronos_bolt_base,foundation,20,2.113783676267565,0.7757004316578219,-0.18285581635445444
+lifecycle12,F4,category,HOUSEHOLD,chronos_bolt_base,foundation,34,2.5704156732264383,0.5638331154174122,0.15086131290676938
+lifecycle12,F4,category,FOODS,chronos_bolt_small,foundation,46,7.034545821485801,0.4012264200723457,-0.11038257315275862
+lifecycle12,F4,category,HOBBIES,chronos_bolt_small,foundation,20,2.045628772708132,0.7506894578745438,-0.13146625999880623
+lifecycle12,F4,category,HOUSEHOLD,chronos_bolt_small,foundation,34,2.6501692621819397,0.5813274510592642,0.1985825309144531
+lifecycle12,F4,category,FOODS,chronos_bolt_tiny,foundation,46,7.202723943344925,0.4108187246049182,-0.14966791918095934
+lifecycle12,F4,category,HOBBIES,chronos_bolt_tiny,foundation,20,2.097580477409065,0.769754303636354,-0.23990936693521814
+lifecycle12,F4,category,HOUSEHOLD,chronos_bolt_tiny,foundation,34,2.476028314736836,0.5431287916196931,0.10286780035784168
+lifecycle12,F4,category,FOODS,chronos_t5_small,foundation,46,5.6645893559616525,0.32308879153656045,-0.1644995539022323
+lifecycle12,F4,category,HOBBIES,chronos_t5_small,foundation,20,2.1303198248031547,0.7817687430470294,-0.4409571749141115
+lifecycle12,F4,category,HOUSEHOLD,chronos_t5_small,foundation,34,2.5204403080758366,0.5528707772553447,-0.12901303664811195
+lifecycle12,F4,category,FOODS,croston_sba,statistical,46,5.900171283976294,0.3365255785032977,-0.04537665519098996
+lifecycle12,F4,category,HOBBIES,croston_sba,statistical,20,2.3608806988462603,0.8663782381087194,-0.06220787021804619
+lifecycle12,F4,category,HOUSEHOLD,croston_sba,statistical,34,2.203200706646295,0.48328273565144536,-0.010147679095098372
+lifecycle12,F4,category,FOODS,historical_mean,baseline,46,5.4375,0.310136391816491,0.010849349039057656
+lifecycle12,F4,category,HOBBIES,historical_mean,baseline,20,1.93125,0.7087155963302753,-0.1926605504587156
+lifecycle12,F4,category,HOUSEHOLD,historical_mean,baseline,34,2.150735294117647,0.4717741935483871,0.10806451612903226
+lifecycle12,F4,category,FOODS,last_value,baseline,46,6.815217391304348,0.38871667699938006,-0.1060136391816491
+lifecycle12,F4,category,HOBBIES,last_value,baseline,20,2.1,0.7706422018348624,-0.1743119266055046
+lifecycle12,F4,category,HOUSEHOLD,last_value,baseline,34,2.9705882352941178,0.6516129032258065,0.27741935483870966
+lifecycle12,F4,category,FOODS,lightgbm_lags,ml,46,5.32912662412125,0.30395514533115625,-0.1162663355077275
+lifecycle12,F4,category,HOBBIES,lightgbm_lags,ml,20,2.037129717451701,0.7475705385143856,-0.30212840744735087
+lifecycle12,F4,category,HOUSEHOLD,lightgbm_lags,ml,34,2.2548381164777824,0.4946096513564168,0.08694783053665113
+lifecycle12,F4,category,FOODS,lstm_pooled,deep,46,5.390813382532287,0.3074735469268261,-0.12778521416306196
+lifecycle12,F4,category,HOBBIES,lstm_pooled,deep,20,2.001004160091022,0.7343134532444118,-0.3552158493522974
+lifecycle12,F4,category,HOUSEHOLD,lstm_pooled,deep,34,2.306241726826115,0.5058852820134704,0.10783627591029402
+lifecycle12,F4,category,FOODS,moving_average_4,baseline,46,5.4375,0.310136391816491,0.010849349039057656
+lifecycle12,F4,category,HOBBIES,moving_average_4,baseline,20,1.93125,0.7087155963302753,-0.1926605504587156
+lifecycle12,F4,category,HOUSEHOLD,moving_average_4,baseline,34,2.150735294117647,0.4717741935483871,0.10806451612903226
+lifecycle12,F4,category,FOODS,nbeats,deep,46,5.149804270955349,0.2937272119825742,-0.10895538875548502
+lifecycle12,F4,category,HOBBIES,nbeats,deep,20,2.072176691610366,0.7604318134349968,-0.2810173947534977
+lifecycle12,F4,category,HOUSEHOLD,nbeats,deep,34,2.27396468286786,0.49880515624198224,0.08942732699215412
+lifecycle12,F4,category,FOODS,timesfm_2p5_200m,foundation,46,5.515976733325616,0.31461243612272577,-0.019718887186242567
+lifecycle12,F4,category,HOBBIES,timesfm_2p5_200m,foundation,20,1.9544616056606174,0.7172336167561899,-0.1809146404949897
+lifecycle12,F4,category,HOUSEHOLD,timesfm_2p5_200m,foundation,34,2.512740898603464,0.5511818745323728,0.11945194769049844
+lifecycle12,F4,variability,all-zero context,category_lifecycle,baseline,15,0.43333333333333335,1.0,-1.0
+lifecycle12,F4,variability,high CV,category_lifecycle,baseline,29,2.2737362497207547,1.0223000192542928,0.21778849367100142
+lifecycle12,F4,variability,low CV,category_lifecycle,baseline,28,6.063439242394961,0.22614225612661856,-0.008305958811458488
+lifecycle12,F4,variability,mid CV,category_lifecycle,baseline,28,4.18376554100725,0.6030653032082522,-0.009024742135406449
+lifecycle12,F4,variability,all-zero context,chronos_2,foundation,15,0.433333442001614,1.0000002507729553,-0.9999996755131134
+lifecycle12,F4,variability,high CV,chronos_2,foundation,29,1.7300382167871655,0.7778466401058574,-0.25807703713807023
+lifecycle12,F4,variability,low CV,chronos_2,foundation,28,8.604614535080534,0.32091802461838825,-0.09664437044790257
+lifecycle12,F4,variability,mid CV,chronos_2,foundation,28,5.466875441372395,0.7880180816392641,0.1361186324859678
+lifecycle12,F4,variability,all-zero context,chronos_3_base,foundation,15,0.43333333333333335,1.0,-1.0
+lifecycle12,F4,variability,high CV,chronos_3_base,foundation,29,1.9310344827586208,0.8682170542635659,-0.27906976744186046
+lifecycle12,F4,variability,low CV,chronos_3_base,foundation,28,7.991071428571429,0.29803529803529805,-0.060939060939060936
+lifecycle12,F4,variability,mid CV,chronos_3_base,foundation,28,6.285714285714286,0.9060489060489061,0.2805662805662806
+lifecycle12,F4,variability,all-zero context,chronos_3_small,foundation,15,0.43333333333333335,1.0,-1.0
+lifecycle12,F4,variability,high CV,chronos_3_small,foundation,29,1.9224137931034482,0.8643410852713178,-0.2054263565891473
+lifecycle12,F4,variability,low CV,chronos_3_small,foundation,28,7.446428571428571,0.2777222777222777,-0.04329004329004329
+lifecycle12,F4,variability,mid CV,chronos_3_small,foundation,28,5.875,0.8468468468468469,0.24967824967824967
+lifecycle12,F4,variability,all-zero context,chronos_bolt_base,foundation,15,0.4333338148672027,1.0000011112320062,-0.9999985483065228
+lifecycle12,F4,variability,high CV,chronos_bolt_base,foundation,29,1.7839044028058135,0.802065545447575,-0.26368606177180315
+lifecycle12,F4,variability,low CV,chronos_bolt_base,foundation,28,8.385486254734653,0.3127454081019917,-0.0795516318731851
+lifecycle12,F4,variability,mid CV,chronos_bolt_base,foundation,28,5.625678689352104,0.8109086399066096,0.15281665417218301
+lifecycle12,F4,variability,all-zero context,chronos_bolt_small,foundation,15,0.4333335080703956,1.0000004032393746,-0.9999994717293871
+lifecycle12,F4,variability,high CV,chronos_bolt_small,foundation,29,1.7808758712791164,0.8007038801099903,-0.15290069562751193
+lifecycle12,F4,variability,low CV,chronos_bolt_small,foundation,28,8.846992818904775,0.3299577741316466,-0.10406711879190984
+lifecycle12,F4,variability,mid CV,chronos_bolt_small,foundation,28,5.312365583543267,0.7657463904206511,0.14971591630037226
+lifecycle12,F4,variability,all-zero context,chronos_bolt_tiny,foundation,15,0.43333333333333335,1.0,-1.0
+lifecycle12,F4,variability,high CV,chronos_bolt_tiny,foundation,29,1.7644077865728016,0.793299624970717,-0.30168572276137595
+lifecycle12,F4,variability,low CV,chronos_bolt_tiny,foundation,28,9.208061939903669,0.34342422153486873,-0.14048569312780013
+lifecycle12,F4,variability,mid CV,chronos_bolt_tiny,foundation,28,5.070296911256654,0.730853608829788,0.069964658799779
+lifecycle12,F4,variability,all-zero context,chronos_t5_small,foundation,15,0.43333334404354296,1.0000000247158682,-0.9999999677619109
+lifecycle12,F4,variability,high CV,chronos_t5_small,foundation,29,1.9650574431971422,0.8835141992669322,-0.7910947792084035
+lifecycle12,F4,variability,low CV,chronos_t5_small,foundation,28,7.233910094414439,0.2697961806774616,-0.1166793798312639
+lifecycle12,F4,variability,mid CV,chronos_t5_small,foundation,28,4.387011738853679,0.6323620524473771,-0.16255042202167808
+lifecycle12,F4,variability,all-zero context,croston_sba,statistical,15,0.43333333333333335,1.0,-1.0
+lifecycle12,F4,variability,high CV,croston_sba,statistical,29,3.0373337389463853,1.3656229213867468,0.6167893480201139
+lifecycle12,F4,variability,low CV,croston_sba,statistical,28,6.172568749999999,0.2302123543123543,-0.07128151848151845
+lifecycle12,F4,variability,mid CV,croston_sba,statistical,28,4.504275487012987,0.649264935064935,-0.10979564759564753
+lifecycle12,F4,variability,all-zero context,historical_mean,baseline,15,0.43333333333333335,1.0,-1.0
+lifecycle12,F4,variability,high CV,historical_mean,baseline,29,2.2844827586206895,1.0271317829457365,0.2054263565891473
+lifecycle12,F4,variability,low CV,historical_mean,baseline,28,6.120535714285714,0.22827172827172826,0.010323010323010324
+lifecycle12,F4,variability,mid CV,historical_mean,baseline,28,4.205357142857143,0.6061776061776062,0.002574002574002574
+lifecycle12,F4,variability,all-zero context,last_value,baseline,15,0.43333333333333335,1.0,-1.0
+lifecycle12,F4,variability,high CV,last_value,baseline,29,1.9482758620689655,0.875968992248062,-0.1937984496124031
+lifecycle12,F4,variability,low CV,last_value,baseline,28,8.455357142857142,0.31535131535131533,-0.08891108891108891
+lifecycle12,F4,variability,mid CV,last_value,baseline,28,5.598214285714286,0.806949806949807,0.17374517374517376
+lifecycle12,F4,variability,all-zero context,lightgbm_lags,ml,15,0.4333334394043964,1.0000002447793763,-0.9999996807225526
+lifecycle12,F4,variability,high CV,lightgbm_lags,ml,29,1.8461711985785114,0.8300614691283229,-0.10557267302295958
+lifecycle12,F4,variability,low CV,lightgbm_lags,ml,28,6.545349410351394,0.2441155957240613,-0.10104621759824037
+lifecycle12,F4,variability,mid CV,lightgbm_lags,ml,28,4.258505899256226,0.6138386881810777,-0.0390630675064375
+lifecycle12,F4,variability,all-zero context,lstm_pooled,deep,15,0.43333333333350077,1.0000000000003864,-0.9999999999994865
+lifecycle12,F4,variability,high CV,lstm_pooled,deep,29,1.7035695806059619,0.7659460129856263,-0.19648229485474974
+lifecycle12,F4,variability,low CV,lstm_pooled,deep,28,6.798982948064804,0.25357512160614654,-0.10644359862332022
+lifecycle12,F4,variability,mid CV,lstm_pooled,deep,28,4.290524183107274,0.6184539363037512,-0.034068347807096236
+lifecycle12,F4,variability,all-zero context,moving_average_4,baseline,15,0.43333333333333335,1.0,-1.0
+lifecycle12,F4,variability,high CV,moving_average_4,baseline,29,2.2844827586206895,1.0271317829457365,0.2054263565891473
+lifecycle12,F4,variability,low CV,moving_average_4,baseline,28,6.120535714285714,0.22827172827172826,0.010323010323010324
+lifecycle12,F4,variability,mid CV,moving_average_4,baseline,28,4.205357142857143,0.6061776061776062,0.002574002574002574
+lifecycle12,F4,variability,all-zero context,nbeats,deep,15,0.43333333333333335,1.0,-1.0
+lifecycle12,F4,variability,high CV,nbeats,deep,29,1.7605308496096204,0.7915565060260309,-0.1423333812190956
+lifecycle12,F4,variability,low CV,nbeats,deep,28,6.35781739086711,0.23712139453117426,-0.0889335152207118
+lifecycle12,F4,variability,mid CV,nbeats,deep,28,4.288394568953663,0.6181469648942217,-0.035415154290858994
+lifecycle12,F4,variability,all-zero context,timesfm_2p5_200m,foundation,15,0.43333333333333335,1.0,-1.0
+lifecycle12,F4,variability,high CV,timesfm_2p5_200m,foundation,29,2.0585950623940805,0.9255698730143928,-0.12084067685081977
+lifecycle12,F4,variability,low CV,timesfm_2p5_200m,foundation,28,6.101860506193979,0.22757521701422764,-0.024737356029031595
+lifecycle12,F4,variability,mid CV,timesfm_2p5_200m,foundation,28,5.0430714791374545,0.7269292222180115,0.13188012954964753
+lifecycle12,F4,intermittency,context has zero weeks,category_lifecycle,baseline,42,1.4642018711787426,1.060284113612193,-0.025544062794330503
+lifecycle12,F4,intermittency,no zero weeks in context,category_lifecycle,baseline,58,5.135579423925114,0.31092234508106115,0.0010857606955590854
+lifecycle12,F4,intermittency,context has zero weeks,chronos_2,foundation,42,1.1053085356025019,0.8003958361259496,-0.5048513302531604
+lifecycle12,F4,intermittency,no zero weeks in context,chronos_2,foundation,58,6.969825357969465,0.42197272522153334,-0.04173205259386333
+lifecycle12,F4,intermittency,context has zero weeks,chronos_3_base,foundation,42,1.1964285714285714,0.8663793103448276,-0.5905172413793104
+lifecycle12,F4,intermittency,no zero weeks in context,chronos_3_base,foundation,58,7.103448275862069,0.430062630480167,0.019311064718162838
+lifecycle12,F4,intermittency,context has zero weeks,chronos_3_small,foundation,42,1.1369047619047619,0.8232758620689655,-0.5474137931034483
+lifecycle12,F4,intermittency,no zero weeks in context,chronos_3_small,foundation,58,6.681034482758621,0.4044885177453027,0.029227557411273485
+lifecycle12,F4,intermittency,context has zero weeks,chronos_bolt_base,foundation,42,1.123826355266381,0.8138052917446207,-0.5503261229370815
+lifecycle12,F4,intermittency,no zero weeks in context,chronos_bolt_base,foundation,58,6.9542266623727205,0.42102833655283695,-0.022575760932954218
+lifecycle12,F4,intermittency,context has zero weeks,chronos_bolt_small,foundation,42,1.1150397919636703,0.8074426079736923,-0.4455146105675696
+lifecycle12,F4,intermittency,no zero weeks in context,chronos_bolt_small,foundation,58,7.030616670590023,0.4256532013509617,-0.041303044585569416
+lifecycle12,F4,intermittency,context has zero weeks,chronos_bolt_tiny,foundation,42,1.1287193612328597,0.817348502961726,-0.5785918952576046
+lifecycle12,F4,intermittency,no zero weeks in context,chronos_bolt_tiny,foundation,58,7.069925180540003,0.4280330485086849,-0.08797431976723023
+lifecycle12,F4,intermittency,context has zero weeks,chronos_t5_small,foundation,42,1.2718501330417071,0.9209949239267534,-0.8712742560179824
+lifecycle12,F4,intermittency,no zero weeks in context,chronos_t5_small,foundation,58,5.783702961329756,0.35016155715775144,-0.131695375873052
+lifecycle12,F4,intermittency,context has zero weeks,croston_sba,statistical,42,1.8642135015668766,1.3499477080311864,0.38283721382487584
+lifecycle12,F4,intermittency,no zero weeks in context,croston_sba,statistical,58,5.435126724137931,0.32905777661795405,-0.06655955114822543
+lifecycle12,F4,intermittency,context has zero weeks,historical_mean,baseline,42,1.4702380952380953,1.0646551724137931,-0.04310344827586207
+lifecycle12,F4,intermittency,no zero weeks in context,historical_mean,baseline,58,5.174568965517241,0.3132828810020877,0.01826722338204593
+lifecycle12,F4,intermittency,context has zero weeks,last_value,baseline,42,1.1428571428571428,0.8275862068965517,-0.5172413793103449
+lifecycle12,F4,intermittency,no zero weeks in context,last_value,baseline,58,7.043103448275862,0.4264091858037578,-0.022964509394572025
+lifecycle12,F4,intermittency,context has zero weeks,lightgbm_lags,ml,42,1.1860799782970912,0.8588855015254799,-0.3832360800107324
+lifecycle12,F4,intermittency,no zero weeks in context,lightgbm_lags,ml,58,5.391923378109972,0.3264421251882864,-0.07779769459192008
+lifecycle12,F4,intermittency,context has zero weeks,lstm_pooled,deep,42,1.0954847548009463,0.7932820638213749,-0.4710272823096511
+lifecycle12,F4,intermittency,no zero weeks in context,lstm_pooled,deep,58,5.524126858771618,0.33444609374608963,-0.08182028587907553
+lifecycle12,F4,intermittency,context has zero weeks,moving_average_4,baseline,42,1.4702380952380953,1.0646551724137931,-0.04310344827586207
+lifecycle12,F4,intermittency,no zero weeks in context,moving_average_4,baseline,58,5.174568965517241,0.3132828810020877,0.01826722338204593
+lifecycle12,F4,intermittency,context has zero weeks,nbeats,deep,42,1.1125243860601803,0.8056211071470271,-0.4220607895343886
+lifecycle12,F4,intermittency,no zero weeks in context,nbeats,deep,58,5.326263884467812,0.3224669157610992,-0.0676901957918433
+lifecycle12,F4,intermittency,context has zero weeks,timesfm_2p5_200m,foundation,42,1.2314498542054069,0.8917395495970187,-0.42409596524747284
+lifecycle12,F4,intermittency,no zero weeks in context,timesfm_2p5_200m,foundation,58,5.629938940035886,0.34085225315457346,0.018110112164612852
+lifecycle12,Z0,category,FOODS,category_lifecycle,baseline,46,10.176744460160302,0.950036012516233,0.05141668765702395
+lifecycle12,Z0,category,HOBBIES,category_lifecycle,baseline,20,2.3033649289099527,0.9213459715639811,0.2880568720379148
+lifecycle12,Z0,category,HOUSEHOLD,category_lifecycle,baseline,34,5.491921439628483,1.292216809324349,0.5603392672858618
+lifecycle12,Z0,variability,n/a,category_lifecycle,baseline,100,7.009228726929414,1.019895049389511,0.1756383274902893
+lifecycle12,Z0,intermittency,no zero weeks in context,category_lifecycle,baseline,100,7.009228726929414,1.019895049389511,0.1756383274902893
+long56,LH52,category,FOODS,arima,statistical,45,4.651187397977026,0.2928344636711664,0.007939603699909389
+long56,LH52,category,HOBBIES,arima,statistical,21,1.9681263391400583,0.417481344666073,-0.12593462721599105
+long56,LH52,category,HOUSEHOLD,arima,statistical,34,1.9764734405758961,0.4253170694910156,-0.11293999900995201
+long56,LH52,category,FOODS,category_lifecycle,baseline,45,5.061115760142673,0.3186431748253519,-0.08483330016466618
+long56,LH52,category,HOBBIES,category_lifecycle,baseline,21,2.4465264370461,0.5189601533128091,-0.3104468310035214
+long56,LH52,category,HOUSEHOLD,category_lifecycle,baseline,34,2.5519778082384486,0.5491597815196662,-0.1434072900217301
+long56,LH52,category,FOODS,chronos_2,foundation,45,4.472093020296759,0.28155884702812756,-0.02342618672465811
+long56,LH52,category,HOBBIES,chronos_2,foundation,21,2.4354797867791995,0.516616924468315,-0.3098816154430611
+long56,LH52,category,HOUSEHOLD,chronos_2,foundation,34,1.917153079281835,0.4125519284530531,-0.21141420663157595
+long56,LH52,category,FOODS,chronos_3_base,foundation,45,4.344444444444444,0.27352221056313397,-0.02168590416229451
+long56,LH52,category,HOBBIES,chronos_3_base,foundation,21,1.9642857142857142,0.4166666666666667,-0.17929292929292928
+long56,LH52,category,HOUSEHOLD,chronos_3_base,foundation,34,1.9264705882352942,0.41455696202531644,-0.20569620253164558
+long56,LH52,category,FOODS,chronos_3_small,foundation,45,4.266666666666667,0.26862539349422876,-0.016789087093389297
+long56,LH52,category,HOBBIES,chronos_3_small,foundation,21,2.0357142857142856,0.4318181818181818,-0.23484848484848486
+long56,LH52,category,HOUSEHOLD,chronos_3_small,foundation,34,1.9264705882352942,0.41455696202531644,-0.22151898734177214
+long56,LH52,category,FOODS,chronos_bolt_base,foundation,45,4.395255775832467,0.27672124506815116,0.017498586640861662
+long56,LH52,category,HOBBIES,chronos_bolt_base,foundation,21,2.592291262178194,0.5498799647044654,-0.34991145179127203
+long56,LH52,category,HOUSEHOLD,chronos_bolt_base,foundation,34,2.02483895508682,0.43572483843640436,-0.2120509395682359
+long56,LH52,category,FOODS,chronos_bolt_small,foundation,45,4.42022599975268,0.2782933473086682,-0.025734736040448257
+long56,LH52,category,HOBBIES,chronos_bolt_small,foundation,21,2.5645542694699195,0.5439963601905891,-0.346259191858046
+long56,LH52,category,HOUSEHOLD,chronos_bolt_small,foundation,34,1.9597295108525192,0.4217139453733269,-0.19198317123176176
+long56,LH52,category,FOODS,chronos_bolt_tiny,foundation,45,4.4881370363136135,0.28256896346150767,0.008884900675949077
+long56,LH52,category,HOBBIES,chronos_bolt_tiny,foundation,21,2.757678720390513,0.5849621528101088,-0.40178764412047885
+long56,LH52,category,HOUSEHOLD,chronos_bolt_tiny,foundation,34,1.9476941486491877,0.41912405730425556,-0.18752448515424244
+long56,LH52,category,FOODS,chronos_t5_small,foundation,45,4.541857738315395,0.28595116925385483,-0.07545645405994131
+long56,LH52,category,HOBBIES,chronos_t5_small,foundation,21,2.606188162345518,0.5528277920126856,-0.3556394202229636
+long56,LH52,category,HOUSEHOLD,chronos_t5_small,foundation,34,2.187820456653272,0.47079680712791927,-0.29143279483514073
+long56,LH52,category,FOODS,croston_sba,statistical,45,4.772240768512884,0.3004558720994471,-0.03377443562582803
+long56,LH52,category,HOBBIES,croston_sba,statistical,21,1.937240539914986,0.4109298114971182,-0.14213184722302655
+long56,LH52,category,HOUSEHOLD,croston_sba,statistical,34,2.3564311626405448,0.5070801236061933,-0.09216187266419214
+long56,LH52,category,FOODS,ets,statistical,45,4.640706260890562,0.29217458095848237,0.024042986176989713
+long56,LH52,category,HOBBIES,ets,statistical,21,1.990691273569405,0.4222678459086617,-0.09071967552639844
+long56,LH52,category,HOUSEHOLD,ets,statistical,34,2.0701333745804873,0.4454717388337757,-0.09608257206380236
+long56,LH52,category,FOODS,historical_mean,baseline,45,5.11068376068376,0.3217639303683375,0.029407808001721925
+long56,LH52,category,HOBBIES,historical_mean,baseline,21,2.3566849816849818,0.4999028749028749,-0.26806526806526804
+long56,LH52,category,HOUSEHOLD,historical_mean,baseline,34,2.547794117647059,0.5482594936708861,-0.11781888997078871
+long56,LH52,category,FOODS,last_value,baseline,45,4.872222222222222,0.3067506121021336,-0.026232948583420776
+long56,LH52,category,HOBBIES,last_value,baseline,21,2.738095238095238,0.5808080808080808,-0.24242424242424243
+long56,LH52,category,HOUSEHOLD,last_value,baseline,34,2.1470588235294117,0.4620253164556962,-0.189873417721519
+long56,LH52,category,FOODS,lightgbm_lags,ml,45,4.644060514514364,0.29238576166931984,-0.07704216805079951
+long56,LH52,category,HOBBIES,lightgbm_lags,ml,21,2.5314777516863165,0.5369801291455824,-0.28613860888852727
+long56,LH52,category,HOUSEHOLD,lightgbm_lags,ml,34,1.9851607421090587,0.4271864888082785,-0.19505942288351943
+long56,LH52,category,FOODS,lstm_pooled,deep,45,5.120469859927782,0.3223800541402591,-0.12933762147819283
+long56,LH52,category,HOBBIES,lstm_pooled,deep,21,2.538245724212215,0.5384157596813789,-0.34107598483818635
+long56,LH52,category,HOUSEHOLD,lstm_pooled,deep,34,1.926850205568538,0.41463865183120435,-0.20841082729566066
+long56,LH52,category,FOODS,moving_average_4,baseline,45,4.783333333333333,0.3011542497376705,0.010842952081147255
+long56,LH52,category,HOBBIES,moving_average_4,baseline,21,2.3214285714285716,0.49242424242424243,-0.08080808080808081
+long56,LH52,category,HOUSEHOLD,moving_average_4,baseline,34,2.1323529411764706,0.4588607594936709,-0.11075949367088607
+long56,LH52,category,FOODS,nbeats,deep,45,5.2528612559692265,0.3307152941848411,-0.04664833100100244
+long56,LH52,category,HOBBIES,nbeats,deep,21,2.740745977921546,0.5813703589530552,-0.29367709720953916
+long56,LH52,category,HOUSEHOLD,nbeats,deep,34,2.4489629988514507,0.5269920377275273,-0.17286942998167687
+long56,LH52,category,FOODS,seasonal_naive,baseline,45,10.205555555555556,0.6425323539699196,-0.3074501573976915
+long56,LH52,category,HOBBIES,seasonal_naive,baseline,21,3.7261904761904763,0.7904040404040404,-0.4671717171717172
+long56,LH52,category,HOUSEHOLD,seasonal_naive,baseline,34,3.463235294117647,0.745253164556962,-0.21044303797468356
+long56,LH52,category,FOODS,timesfm_2p5_200m,foundation,45,4.353517071488831,0.27409341478418664,-0.045131227980755806
+long56,LH52,category,HOBBIES,timesfm_2p5_200m,foundation,21,2.0940633359409513,0.44419525307838365,-0.23930407488586927
+long56,LH52,category,HOUSEHOLD,timesfm_2p5_200m,foundation,34,1.931249531752923,0.41558534227594546,-0.17341232677049276
+long56,LH52,variability,high CV,arima,statistical,34,2.0238272234526384,0.7205248753653372,-0.1590972011963402
+long56,LH52,variability,low CV,arima,statistical,33,5.283036816001968,0.24434508048782758,0.009543878496867988
+long56,LH52,variability,mid CV,arima,statistical,33,2.263146741970702,0.4588868969894511,-0.09986476673861838
+long56,LH52,variability,high CV,category_lifecycle,baseline,34,2.46844496107778,0.8788181013261206,-0.21818013616327003
+long56,LH52,variability,low CV,category_lifecycle,baseline,33,5.831493312920224,0.2697116738982024,-0.07506644336811087
+long56,LH52,variability,mid CV,category_lifecycle,baseline,33,2.712972783681324,0.5500958639722501,-0.24350893418579256
+long56,LH52,variability,high CV,chronos_2,foundation,34,2.0858182984897318,0.7425949963209517,-0.4792861096287897
+long56,LH52,variability,low CV,chronos_2,foundation,33,5.038260186260397,0.2330239469468719,0.009478368162691134
+long56,LH52,variability,mid CV,chronos_2,foundation,33,2.436122964728962,0.4939604168114025,-0.2569375345783849
+long56,LH52,variability,high CV,chronos_3_base,foundation,34,1.8602941176470589,0.662303664921466,-0.35340314136125656
+long56,LH52,variability,low CV,chronos_3_base,foundation,33,5.0606060606060606,0.23405746320953047,-0.00350385423966363
+long56,LH52,variability,mid CV,chronos_3_base,foundation,33,2.1818181818181817,0.4423963133640553,-0.18125960061443933
+long56,LH52,variability,high CV,chronos_3_small,foundation,34,1.8602941176470589,0.662303664921466,-0.35340314136125656
+long56,LH52,variability,low CV,chronos_3_small,foundation,33,4.962121212121212,0.22950245269796776,-0.003854239663629993
+long56,LH52,variability,mid CV,chronos_3_small,foundation,33,2.2196969696969697,0.4500768049155146,-0.2073732718894009
+long56,LH52,variability,high CV,chronos_bolt_base,foundation,34,2.0510692485772513,0.7302236068233146,-0.4473893983747947
+long56,LH52,variability,low CV,chronos_bolt_base,foundation,33,4.99162419275804,0.230866991395957,0.050453001331765085
+long56,LH52,variability,mid CV,chronos_bolt_base,foundation,33,2.624521153894338,0.5321609712965477,-0.30052655166195286
+long56,LH52,variability,high CV,chronos_bolt_small,foundation,34,2.0779117963769855,0.739780115987618,-0.44212543074997307
+long56,LH52,variability,low CV,chronos_bolt_small,foundation,33,5.00513576648452,0.23149191351645296,0.003671065818703751
+long56,LH52,variability,mid CV,chronos_bolt_small,foundation,33,2.5326706559369057,0.51353690719458,-0.26668651587402764
+long56,LH52,variability,high CV,chronos_bolt_tiny,foundation,34,2.2210803840528515,0.7907511314952561,-0.4874671444062787
+long56,LH52,variability,low CV,chronos_bolt_tiny,foundation,33,5.1284128264947375,0.2371935855281378,0.03753313887929616
+long56,LH52,variability,mid CV,chronos_bolt_tiny,foundation,33,2.4649898328564386,0.499813606662135,-0.2659425189784412
+long56,LH52,variability,high CV,chronos_t5_small,foundation,34,1.9932029384704062,0.7096219885653803,-0.41827743313100113
+long56,LH52,variability,low CV,chronos_t5_small,foundation,33,5.340921952868953,0.24702231877319614,-0.059249373107167
+long56,LH52,variability,mid CV,chronos_t5_small,foundation,33,2.711518812333049,0.5498010495053187,-0.3254516875538827
+long56,LH52,variability,high CV,croston_sba,statistical,34,2.4297879232565367,0.8650553862902852,-0.1258745422900002
+long56,LH52,variability,low CV,croston_sba,statistical,33,5.28146390496907,0.24427233197474324,-0.02227610713241261
+long56,LH52,variability,mid CV,croston_sba,statistical,33,2.3833468847385286,0.48325927616818093,-0.15273662299177365
+long56,LH52,variability,high CV,ets,statistical,34,1.9657936761454413,0.6998637171617278,-0.18947228928316542
+long56,LH52,variability,low CV,ets,statistical,33,5.443334111901995,0.25175897083779375,0.03457307837497519
+long56,LH52,variability,mid CV,ets,statistical,33,2.259206743607833,0.4580880033121873,-0.08326179838521237
+long56,LH52,variability,high CV,historical_mean,baseline,34,2.5005656108597285,0.8902537253322594,-0.15424889246878776
+long56,LH52,variability,low CV,historical_mean,baseline,33,5.870920745920746,0.2715352272114711,0.028381219341275365
+long56,LH52,variability,mid CV,historical_mean,baseline,33,2.6465617715617715,0.5366300366300366,-0.18220489188231126
+long56,LH52,variability,high CV,last_value,baseline,34,2.176470588235294,0.774869109947644,-0.18324607329842932
+long56,LH52,variability,low CV,last_value,baseline,33,5.621212121212121,0.25998598458304134,-0.039943938332165384
+long56,LH52,variability,mid CV,last_value,baseline,33,2.734848484848485,0.554531490015361,-0.16436251920122888
+long56,LH52,variability,high CV,lightgbm_lags,ml,34,1.892829347135763,0.6738868879855072,-0.32106684913705746
+long56,LH52,variability,low CV,lightgbm_lags,ml,33,5.391373527996351,0.2493557483165797,-0.06131697221459179
+long56,LH52,variability,mid CV,lightgbm_lags,ml,33,2.647505967993074,0.5368214865976739,-0.24455580302407987
+long56,LH52,variability,high CV,lstm_pooled,deep,34,1.8586882233848492,0.6617319329328258,-0.3674515405457981
+long56,LH52,variability,low CV,lstm_pooled,deep,33,6.041372592989703,0.2794187744480171,-0.11159781890714811
+long56,LH52,variability,mid CV,lstm_pooled,deep,33,2.6265610827512704,0.5325745974242208,-0.27295135023569445
+long56,LH52,variability,high CV,moving_average_4,baseline,34,1.9595588235294117,0.6976439790575916,-0.17015706806282724
+long56,LH52,variability,low CV,moving_average_4,baseline,33,5.621212121212121,0.25998598458304134,0.03188507358093903
+long56,LH52,variability,mid CV,moving_average_4,baseline,33,2.5568181818181817,0.5184331797235023,-0.1490015360983103
+long56,LH52,variability,high CV,nbeats,deep,34,2.3856551711604244,0.8493432022979521,-0.3601432757399616
+long56,LH52,variability,low CV,nbeats,deep,33,6.138882374043357,0.2839286872367635,-0.02210746891352358
+long56,LH52,variability,mid CV,nbeats,deep,33,2.833447571303992,0.5745239315086436,-0.24308408750138497
+long56,LH52,variability,high CV,seasonal_naive,baseline,34,3.485294117647059,1.2408376963350785,-0.10471204188481675
+long56,LH52,variability,low CV,seasonal_naive,baseline,33,12.598484848484848,0.5826909600560617,-0.3409250175192712
+long56,LH52,variability,mid CV,seasonal_naive,baseline,33,3.6666666666666665,0.7434715821812596,-0.282642089093702
+long56,LH52,variability,high CV,timesfm_2p5_200m,foundation,34,1.8561832621036207,0.6608401142567865,-0.3811873159717515
+long56,LH52,variability,low CV,timesfm_2p5_200m,foundation,33,5.04291820435813,0.23323938436414615,-0.01616908443834536
+long56,LH52,variability,mid CV,timesfm_2p5_200m,foundation,33,2.3036227483641016,0.4670940134931819,-0.21755923699307186
+long56,LH52,intermittency,context has zero weeks,arima,statistical,84,2.303346626127176,0.4455523698208008,-0.07074371131098064
+long56,LH52,intermittency,no zero weeks in context,arima,statistical,16,7.772066650987816,0.23135454216893964,0.011317656638787026
+long56,LH52,intermittency,context has zero weeks,category_lifecycle,baseline,84,2.6733320017195026,0.51712121622208,-0.21344849818219394
+long56,LH52,intermittency,no zero weeks in context,category_lifecycle,baseline,16,8.833413857503588,0.26294813343266493,-0.03969707730206404
+long56,LH52,intermittency,context has zero weeks,chronos_2,foundation,84,2.3569099235658846,0.455913491259722,-0.19440774164909458
+long56,LH52,intermittency,no zero weeks in context,chronos_2,foundation,16,7.47450203448534,0.22249680474747058,0.006690177252126295
+long56,LH52,intermittency,context has zero weeks,chronos_3_base,foundation,84,2.169642857142857,0.41968911917098445,-0.14335060449050085
+long56,LH52,intermittency,no zero weeks in context,chronos_3_base,foundation,16,7.5,0.22325581395348837,-0.0065116279069767444
+long56,LH52,intermittency,context has zero weeks,chronos_3_small,foundation,84,2.1875,0.4231433506044905,-0.15947035118019573
+long56,LH52,intermittency,no zero weeks in context,chronos_3_small,foundation,16,7.28125,0.21674418604651163,-0.0018604651162790699
+long56,LH52,intermittency,context has zero weeks,chronos_bolt_base,foundation,84,2.446558168557073,0.4732547752649261,-0.19725737353989498
+long56,LH52,intermittency,no zero weeks in context,chronos_bolt_base,foundation,16,7.2223915457725525,0.21499212043229923,0.05585273875746616
+long56,LH52,intermittency,context has zero weeks,chronos_bolt_small,foundation,84,2.3980541585811546,0.4638723070139712,-0.19354481987384933
+long56,LH52,intermittency,no zero weeks in context,chronos_bolt_small,foundation,16,7.3725039809942245,0.2194605836202932,0.0019347616683605105
+long56,LH52,intermittency,context has zero weeks,chronos_bolt_tiny,foundation,84,2.4476615386527207,0.473468207822288,-0.20443027231908764
+long56,LH52,intermittency,no zero weeks in context,chronos_bolt_tiny,foundation,16,7.530965723097324,0.22417758431545523,0.04784834063330362
+long56,LH52,intermittency,context has zero weeks,chronos_t5_small,foundation,84,2.518730055238355,0.48721548564196154,-0.2582419697648724
+long56,LH52,intermittency,no zero weeks in context,chronos_t5_small,foundation,16,7.620382532477379,0.2268392939900243,-0.04287555228832156
+long56,LH52,intermittency,context has zero weeks,croston_sba,statistical,84,2.50012940419229,0.4836174322444499,-0.09645505287305611
+long56,LH52,intermittency,no zero weeks in context,croston_sba,statistical,16,7.846292218682538,0.2335640474398523,-0.0202554416920148
+long56,LH52,intermittency,context has zero weeks,ets,statistical,84,2.336713510708383,0.4520067585480811,-0.06030891308015933
+long56,LH52,intermittency,no zero weeks in context,ets,statistical,16,7.796056145079071,0.23206864803956304,0.03574246625463884
+long56,LH52,intermittency,context has zero weeks,historical_mean,baseline,84,2.625572344322344,0.5078827332713343,-0.1488419467694079
+long56,LH52,intermittency,no zero weeks in context,historical_mean,baseline,16,9.096754807692307,0.27078711985688725,0.0753488372093023
+long56,LH52,intermittency,context has zero weeks,last_value,baseline,84,2.6458333333333335,0.5118019573978123,-0.08808290155440414
+long56,LH52,intermittency,no zero weeks in context,last_value,baseline,16,7.96875,0.2372093023255814,-0.0641860465116279
+long56,LH52,intermittency,context has zero weeks,lightgbm_lags,ml,84,2.408958102501505,0.46598153278094745,-0.17437301512495565
+long56,LH52,intermittency,no zero weeks in context,lightgbm_lags,ml,16,7.955421285008786,0.2368125405770057,-0.07161212817089718
+long56,LH52,intermittency,context has zero weeks,lstm_pooled,deep,84,2.4028297028663337,0.4647960737841613,-0.20447520394185734
+long56,LH52,intermittency,no zero weeks in context,lstm_pooled,deep,16,9.212469740860309,0.2742316574023534,-0.1308765411190356
+long56,LH52,intermittency,context has zero weeks,moving_average_4,baseline,84,2.4895833333333335,0.4815774323546344,-0.05641911341393207
+long56,LH52,intermittency,no zero weeks in context,moving_average_4,baseline,16,7.9609375,0.2369767441860465,0.012558139534883722
+long56,LH52,intermittency,context has zero weeks,nbeats,deep,84,2.7118674713685187,0.5245754003338068,-0.1320503851997133
+long56,LH52,intermittency,no zero weeks in context,nbeats,deep,16,9.337643526310085,0.2779577607831839,-0.06025379975970291
+long56,LH52,intermittency,context has zero weeks,seasonal_naive,baseline,84,3.9791666666666665,0.7697179044329303,-0.2158894645941278
+long56,LH52,intermittency,no zero weeks in context,seasonal_naive,baseline,16,20.0625,0.5972093023255814,-0.38232558139534883
+long56,LH52,intermittency,context has zero weeks,timesfm_2p5_200m,foundation,84,2.238371796240764,0.43298383623310116,-0.15205022868543228
+long56,LH52,intermittency,no zero weeks in context,timesfm_2p5_200m,foundation,16,7.3451782166957855,0.21864716552024663,-0.032223226857739824
+lifecycle12,F2,category,FOODS,category_lifecycle,baseline,46,5.239696002244287,0.29885432870829165,-0.026082046724469354
+lifecycle12,F2,category,HOBBIES,category_lifecycle,baseline,20,1.8563331870703528,0.6812231879157258,-0.0643248487385824
+lifecycle12,F2,category,HOUSEHOLD,category_lifecycle,baseline,34,2.582106197109112,0.5663974883981279,0.2905679091570185
+lifecycle12,F2,category,FOODS,chronos_2,foundation,46,6.98471418358406,0.39838419397999597,-0.17504509087883593
+lifecycle12,F2,category,HOBBIES,chronos_2,foundation,20,2.1354257530394563,0.783642478179617,-0.29868362625790656
+lifecycle12,F2,category,HOUSEHOLD,chronos_2,foundation,34,2.7421007346182753,0.6014930643678797,0.13445296780828964
+lifecycle12,F2,category,FOODS,chronos_3_base,foundation,46,6.711956521739131,0.38282703037817734,-0.09826410415375078
+lifecycle12,F2,category,HOBBIES,chronos_3_base,foundation,20,2.05,0.7522935779816514,-0.2018348623853211
+lifecycle12,F2,category,HOUSEHOLD,chronos_3_base,foundation,34,3.0073529411764706,0.6596774193548387,0.27580645161290324
+lifecycle12,F2,category,FOODS,chronos_3_small,foundation,46,6.505434782608695,0.3710477371357718,-0.08524488530688158
+lifecycle12,F2,category,HOBBIES,chronos_3_small,foundation,20,2.05,0.7522935779816514,-0.2018348623853211
+lifecycle12,F2,category,HOUSEHOLD,chronos_3_small,foundation,34,2.9558823529411766,0.6483870967741936,0.2838709677419355
+lifecycle12,F2,category,FOODS,chronos_bolt_base,foundation,46,6.808341696685662,0.3883245109082956,-0.16787285225971119
+lifecycle12,F2,category,HOBBIES,chronos_bolt_base,foundation,20,2.1116490458591652,0.774917081049235,-0.3006977873183749
+lifecycle12,F2,category,HOUSEHOLD,chronos_bolt_base,foundation,34,2.696074043954738,0.5913968870610393,0.13686078871580037
+lifecycle12,F2,category,FOODS,chronos_bolt_small,foundation,46,7.046879273950551,0.4019298779934598,-0.19809724246934876
+lifecycle12,F2,category,HOBBIES,chronos_bolt_small,foundation,20,2.123465585875404,0.7792534260093227,-0.3298060191402848
+lifecycle12,F2,category,HOUSEHOLD,chronos_bolt_small,foundation,34,2.7004641066457786,0.5923598685545579,0.08524698804155216
+lifecycle12,F2,category,FOODS,chronos_bolt_tiny,foundation,46,6.571938642341157,0.3748408897057573,-0.1639183679502053
+lifecycle12,F2,category,HOBBIES,chronos_bolt_tiny,foundation,20,2.058887277543545,0.7555549642361632,-0.30488250507127257
+lifecycle12,F2,category,HOUSEHOLD,chronos_bolt_tiny,foundation,34,2.6783017893047893,0.5874984570087926,0.12482535685262372
+lifecycle12,F2,category,FOODS,chronos_t5_small,foundation,46,5.599250491647779,0.3193620863184102,-0.1362262460116184
+lifecycle12,F2,category,HOBBIES,chronos_t5_small,foundation,20,1.9057734354399145,0.6993663983265741,-0.37821167476748657
+lifecycle12,F2,category,HOUSEHOLD,chronos_t5_small,foundation,34,2.6814569990109542,0.5881905675249836,0.02710245977185907
+lifecycle12,F2,category,FOODS,croston_sba,statistical,46,4.994999999999999,0.2848977061376317,-0.0013515189088654724
+lifecycle12,F2,category,HOBBIES,croston_sba,statistical,20,2.0611249999999997,0.7563761467889908,-0.07266055045871563
+lifecycle12,F2,category,HOUSEHOLD,croston_sba,statistical,34,2.6010294117647055,0.5705483870967741,0.22335483870967732
+lifecycle12,F2,category,FOODS,historical_mean,baseline,46,5.141304347826087,0.29324240545567265,-0.019838809671419714
+lifecycle12,F2,category,HOBBIES,historical_mean,baseline,20,1.85,0.6788990825688074,-0.11926605504587157
+lifecycle12,F2,category,HOUSEHOLD,historical_mean,baseline,34,2.5294117647058822,0.5548387096774193,0.27419354838709675
+lifecycle12,F2,category,FOODS,last_value,baseline,46,6.815217391304348,0.38871667699938006,-0.1060136391816491
+lifecycle12,F2,category,HOBBIES,last_value,baseline,20,2.1,0.7706422018348624,-0.1743119266055046
+lifecycle12,F2,category,HOUSEHOLD,last_value,baseline,34,2.9705882352941178,0.6516129032258065,0.27741935483870966
+lifecycle12,F2,category,FOODS,lightgbm_lags,ml,46,5.983582554830721,0.3412830719432277,-0.15841422181840709
+lifecycle12,F2,category,HOBBIES,lightgbm_lags,ml,20,1.8985785054494404,0.6967260570456661,-0.2784334525617211
+lifecycle12,F2,category,HOUSEHOLD,lightgbm_lags,ml,34,2.4301483028926976,0.533064789021624,0.15990864765607912
+lifecycle12,F2,category,FOODS,lstm_pooled,deep,46,5.903628561325668,0.3367227697718298,-0.16082819551080288
+lifecycle12,F2,category,HOBBIES,lstm_pooled,deep,20,1.900115606959723,0.6972901309943937,-0.2846178409799301
+lifecycle12,F2,category,HOUSEHOLD,lstm_pooled,deep,34,2.4081538924456085,0.5282402086654884,0.16974475534312292
+lifecycle12,F2,category,FOODS,moving_average_4,baseline,46,5.141304347826087,0.29324240545567265,-0.019838809671419714
+lifecycle12,F2,category,HOBBIES,moving_average_4,baseline,20,1.85,0.6788990825688074,-0.11926605504587157
+lifecycle12,F2,category,HOUSEHOLD,moving_average_4,baseline,34,2.5294117647058822,0.5548387096774193,0.27419354838709675
+lifecycle12,F2,category,FOODS,nbeats,deep,46,5.904690691573626,0.33678335004635684,-0.1504361928098241
+lifecycle12,F2,category,HOBBIES,nbeats,deep,20,1.9023331334814428,0.6981039021950249,-0.21829053383628164
+lifecycle12,F2,category,HOUSEHOLD,nbeats,deep,34,2.384135117425638,0.5229715741449786,0.14141477423329507
+lifecycle12,F2,category,FOODS,timesfm_2p5_200m,foundation,46,5.749978685103681,0.32795910665191486,-0.059519194491480125
+lifecycle12,F2,category,HOBBIES,timesfm_2p5_200m,foundation,20,1.877158631198108,0.6888655527332507,-0.14461268764843635
+lifecycle12,F2,category,HOUSEHOLD,timesfm_2p5_200m,foundation,34,2.7273224737933455,0.5982513813482176,0.2756789185587437
+lifecycle12,F2,variability,all-zero context,category_lifecycle,baseline,24,0.6458333333333334,1.0,-1.0
+lifecycle12,F2,variability,high CV,category_lifecycle,baseline,26,2.7361372336302616,0.7508133833708369,0.21194120795727078
+lifecycle12,F2,variability,low CV,category_lifecycle,baseline,29,4.404134073408768,0.42117028237050047,0.2173967088096937
+lifecycle12,F2,variability,mid CV,category_lifecycle,baseline,21,7.21832544491014,0.2515930860466605,-0.0830038679181584
+lifecycle12,F2,variability,all-zero context,chronos_2,foundation,24,0.6458348728196152,1.0000023837206944,-0.9999961729174263
+lifecycle12,F2,variability,high CV,chronos_2,foundation,26,2.8464733883738518,0.7810903229310834,-0.1496891640421583
+lifecycle12,F2,variability,low CV,chronos_2,foundation,29,4.221966810267547,0.4037495053512246,0.14411470728871847
+lifecycle12,F2,variability,mid CV,chronos_2,foundation,21,11.680543330453691,0.4071226720988009,-0.25001113597782815
+lifecycle12,F2,variability,all-zero context,chronos_3_base,foundation,24,0.6458333333333334,1.0,-1.0
+lifecycle12,F2,variability,high CV,chronos_3_base,foundation,26,3.1826923076923075,0.8733509234828496,0.10290237467018469
+lifecycle12,F2,variability,low CV,chronos_3_base,foundation,29,4.353448275862069,0.416323165704864,0.18054410552349548
+lifecycle12,F2,variability,mid CV,chronos_3_base,foundation,21,10.833333333333334,0.3775933609958506,-0.16016597510373445
+lifecycle12,F2,variability,all-zero context,chronos_3_small,foundation,24,0.6458333333333334,1.0,-1.0
+lifecycle12,F2,variability,high CV,chronos_3_small,foundation,26,3.1153846153846154,0.8548812664907651,0.09498680738786279
+lifecycle12,F2,variability,low CV,chronos_3_small,foundation,29,4.379310344827586,0.41879637262984337,0.18961253091508656
+lifecycle12,F2,variability,mid CV,chronos_3_small,foundation,21,10.345238095238095,0.36058091286307054,-0.14398340248962654
+lifecycle12,F2,variability,all-zero context,chronos_bolt_base,foundation,24,0.6458334482225254,1.0000001778929426,-0.9999997163584793
+lifecycle12,F2,variability,high CV,chronos_bolt_base,foundation,26,2.7774112184460344,0.7621392261698882,-0.1516600682112661
+lifecycle12,F2,variability,low CV,chronos_bolt_base,foundation,29,4.208378236869286,0.40245002100316335,0.1475548467062174
+lifecycle12,F2,variability,mid CV,chronos_bolt_base,foundation,21,11.301312054906573,0.3939046525361627,-0.24139466008704727
+lifecycle12,F2,variability,all-zero context,chronos_bolt_small,foundation,24,0.6458334524895948,1.0000001845000177,-0.9999997059678204
+lifecycle12,F2,variability,high CV,chronos_bolt_small,foundation,26,2.700425549195363,0.741013871019308,-0.2431457253433469
+lifecycle12,F2,variability,low CV,chronos_bolt_small,foundation,29,4.2190274257084415,0.4034684100430167,0.1330504267056521
+lifecycle12,F2,variability,mid CV,chronos_bolt_small,foundation,21,11.92279406956264,0.4155662663250049,-0.27607644801317904
+lifecycle12,F2,variability,all-zero context,chronos_bolt_tiny,foundation,24,0.6458333333333334,1.0,-1.0
+lifecycle12,F2,variability,high CV,chronos_bolt_tiny,foundation,26,2.65351090580225,0.7281401957874247,-0.1773928565840608
+lifecycle12,F2,variability,low CV,chronos_bolt_tiny,foundation,29,4.259194501001259,0.4073096142754708,0.1493285370089255
+lifecycle12,F2,variability,mid CV,chronos_bolt_tiny,foundation,21,10.787679040715808,0.3760020910456962,-0.23642196788827413
+lifecycle12,F2,variability,all-zero context,chronos_t5_small,foundation,24,0.6458333420644825,1.0000000135191986,-0.9999999783692821
+lifecycle12,F2,variability,high CV,chronos_t5_small,foundation,26,2.6102456109186347,0.7162679248958786,-0.449014988622203
+lifecycle12,F2,variability,low CV,chronos_t5_small,foundation,29,4.327731666893794,0.41386386921655416,0.1635163406252566
+lifecycle12,F2,variability,mid CV,chronos_t5_small,foundation,21,8.475234517029353,0.2954023649089069,-0.19555233672446728
+lifecycle12,F2,variability,all-zero context,croston_sba,statistical,24,0.6458333333333334,1.0,-1.0
+lifecycle12,F2,variability,high CV,croston_sba,statistical,26,3.263076923076923,0.8954089709762534,0.2522955145118733
+lifecycle12,F2,variability,low CV,croston_sba,statistical,29,4.257499999999999,0.4071475680131904,0.18041220115416318
+lifecycle12,F2,variability,mid CV,croston_sba,statistical,21,6.458095238095237,0.22509543568464727,-0.05567634854771786
+lifecycle12,F2,variability,all-zero context,historical_mean,baseline,24,0.6458333333333334,1.0,-1.0
+lifecycle12,F2,variability,high CV,historical_mean,baseline,26,2.701923076923077,0.741424802110818,0.19788918205804748
+lifecycle12,F2,variability,low CV,historical_mean,baseline,29,4.379310344827586,0.41879637262984337,0.213520197856554
+lifecycle12,F2,variability,mid CV,historical_mean,baseline,21,6.988095238095238,0.24356846473029045,-0.07966804979253111
+lifecycle12,F2,variability,all-zero context,last_value,baseline,24,0.6458333333333334,1.0,-1.0
+lifecycle12,F2,variability,high CV,last_value,baseline,26,3.2403846153846154,0.8891820580474934,0.13984168865435356
+lifecycle12,F2,variability,low CV,last_value,baseline,29,4.318965517241379,0.41302555647155814,0.17724649629018963
+lifecycle12,F2,variability,mid CV,last_value,baseline,21,11.023809523809524,0.38423236514522824,-0.17178423236514523
+lifecycle12,F2,variability,all-zero context,lightgbm_lags,ml,24,0.6458334198043089,1.0000001338905427,-0.9999997857751318
+lifecycle12,F2,variability,high CV,lightgbm_lags,ml,26,2.4289518100514904,0.6665197579033113,0.008259173917995133
+lifecycle12,F2,variability,low CV,lightgbm_lags,ml,29,3.942599601282214,0.3770334326040699,0.09277936493959692
+lifecycle12,F2,variability,mid CV,lightgbm_lags,ml,21,9.659679635987017,0.3366859292211242,-0.21836971807736946
+lifecycle12,F2,variability,all-zero context,lstm_pooled,deep,24,0.6458333583862722,1.0000000387916472,-0.9999999446041623
+lifecycle12,F2,variability,high CV,lstm_pooled,deep,26,2.474642812752371,0.6790576583805978,0.03735632244294809
+lifecycle12,F2,variability,low CV,lstm_pooled,deep,29,3.9018584731323966,0.373137331313568,0.06825405315043802
+lifecycle12,F2,variability,mid CV,lstm_pooled,deep,21,9.450088040459724,0.3293806619911273,-0.2118617908093939
+lifecycle12,F2,variability,all-zero context,moving_average_4,baseline,24,0.6458333333333334,1.0,-1.0
+lifecycle12,F2,variability,high CV,moving_average_4,baseline,26,2.701923076923077,0.741424802110818,0.19788918205804748
+lifecycle12,F2,variability,low CV,moving_average_4,baseline,29,4.379310344827586,0.41879637262984337,0.213520197856554
+lifecycle12,F2,variability,mid CV,moving_average_4,baseline,21,6.988095238095238,0.24356846473029045,-0.07966804979253111
+lifecycle12,F2,variability,all-zero context,nbeats,deep,24,0.6458333333333334,1.0,-1.0
+lifecycle12,F2,variability,high CV,nbeats,deep,26,2.5399156362176516,0.6969689344766115,0.044064761161568294
+lifecycle12,F2,variability,low CV,nbeats,deep,29,3.850603533716037,0.3682357872308824,0.07751331738175583
+lifecycle12,F2,variability,mid CV,nbeats,deep,21,9.40560568833635,0.32783023975944126,-0.2049549928715615
+lifecycle12,F2,variability,all-zero context,timesfm_2p5_200m,foundation,24,0.6458333333333334,1.0,-1.0
+lifecycle12,F2,variability,high CV,timesfm_2p5_200m,foundation,26,2.833782961592078,0.777607989460623,0.1711604091532941
+lifecycle12,F2,variability,low CV,timesfm_2p5_200m,foundation,29,4.365859487961078,0.4175100582056761,0.19681747158204635
+lifecycle12,F2,variability,mid CV,timesfm_2p5_200m,foundation,21,8.522994004544758,0.2970670109467882,-0.12208420992886872
+lifecycle12,F2,intermittency,context has zero weeks,category_lifecycle,baseline,35,1.008887975319128,1.1770359712056495,-0.4232419379696707
+lifecycle12,F2,intermittency,no zero weeks in context,category_lifecycle,baseline,65,5.086664790925916,0.33532780061884837,0.03366572932950376
+lifecycle12,F2,intermittency,context has zero weeks,chronos_2,foundation,35,0.8553043691244349,0.9978550973118406,-0.7158653855904731
+lifecycle12,F2,intermittency,no zero weeks in context,chronos_2,foundation,65,6.57386368558957,0.4333682957031664,-0.11677074223817241
+lifecycle12,F2,intermittency,context has zero weeks,chronos_3_base,foundation,35,0.8571428571428571,1.0,-0.6833333333333333
+lifecycle12,F2,intermittency,no zero weeks in context,chronos_3_base,foundation,65,6.492307692307692,0.4279918864097363,-0.02738336713995943
+lifecycle12,F2,intermittency,context has zero weeks,chronos_3_small,foundation,35,0.8642857142857143,1.0083333333333333,-0.675
+lifecycle12,F2,intermittency,no zero weeks in context,chronos_3_small,foundation,65,6.315384615384615,0.41632860040567954,-0.015720081135902637
+lifecycle12,F2,intermittency,context has zero weeks,chronos_bolt_base,foundation,35,0.8469866948647141,0.9881511440088332,-0.7287786533234846
+lifecycle12,F2,intermittency,no zero weeks in context,chronos_bolt_base,foundation,65,6.422133571367997,0.42336580338632845,-0.1102441205939705
+lifecycle12,F2,intermittency,context has zero weeks,chronos_bolt_small,foundation,35,0.859212303125259,1.0024143536461354,-0.7574941476938297
+lifecycle12,F2,intermittency,no zero weeks in context,chronos_bolt_small,foundation,65,6.590293959012398,0.43445142731826153,-0.14381515873977668
+lifecycle12,F2,intermittency,context has zero weeks,chronos_bolt_tiny,foundation,35,0.8561393316302981,0.9988292202353477,-0.7534543002645174
+lifecycle12,F2,intermittency,no zero weeks in context,chronos_bolt_tiny,foundation,65,6.224373958890254,0.4103289120972277,-0.10838204965327865
+lifecycle12,F2,intermittency,context has zero weeks,chronos_t5_small,foundation,35,0.8571428650258375,1.0000000091968104,-0.9999999809078872
+lifecycle12,F2,intermittency,no zero weeks in context,chronos_t5_small,foundation,65,5.490008138693296,0.3619173722262315,-0.09764515516361406
+lifecycle12,F2,intermittency,context has zero weeks,croston_sba,statistical,35,1.1725,1.3679166666666667,-0.11333333333333336
+lifecycle12,F2,intermittency,no zero weeks in context,croston_sba,statistical,65,4.898307692307692,0.3229107505070994,0.033438133874239336
+lifecycle12,F2,intermittency,context has zero weeks,historical_mean,baseline,35,1.0071428571428571,1.175,-0.43333333333333335
+lifecycle12,F2,intermittency,no zero weeks in context,historical_mean,baseline,65,4.9884615384615385,0.3288539553752535,0.033468559837728194
+lifecycle12,F2,intermittency,context has zero weeks,last_value,baseline,35,0.8857142857142857,1.0333333333333334,-0.6
+lifecycle12,F2,intermittency,no zero weeks in context,last_value,baseline,65,6.546153846153846,0.4315415821501014,-0.034482758620689655
+lifecycle12,F2,intermittency,context has zero weeks,lightgbm_lags,ml,35,0.8903367356874528,1.0387261916353616,-0.6192851772675202
+lifecycle12,F2,intermittency,no zero weeks in context,lightgbm_lags,ml,65,5.610455756622967,0.36985763101469865,-0.10098508859679638
+lifecycle12,F2,intermittency,context has zero weeks,lstm_pooled,deep,35,0.8970542550340578,1.046563297539734,-0.6622913681189039
+lifecycle12,F2,intermittency,no zero weeks in context,lstm_pooled,deep,65,5.539223990417444,0.3651618249260992,-0.10044668751634642
+lifecycle12,F2,intermittency,context has zero weeks,moving_average_4,baseline,35,1.0071428571428571,1.175,-0.43333333333333335
+lifecycle12,F2,intermittency,no zero weeks in context,moving_average_4,baseline,65,4.9884615384615385,0.3288539553752535,0.033468559837728194
+lifecycle12,F2,intermittency,context has zero weeks,nbeats,deep,35,0.9335711588018707,1.0891663519355157,-0.5995026118742923
+lifecycle12,F2,intermittency,no zero weeks in context,nbeats,deep,65,5.508431352560336,0.36313188429657395,-0.09464427508398679
+lifecycle12,F2,intermittency,context has zero weeks,timesfm_2p5_200m,foundation,35,0.924412512672799,1.0784812647849322,-0.5100772978117069
+lifecycle12,F2,intermittency,no zero weeks in context,timesfm_2p5_200m,foundation,65,5.575641820063958,0.36756259462896274,0.0021794416599776635

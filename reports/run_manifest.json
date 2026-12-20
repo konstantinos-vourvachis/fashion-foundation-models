@@ -1,0 +1,413 @@
+{
+ "generated_utc": "2026-12-20T15:20:48+00:00",
+ "git_commit_at_evaluation": "90ca9e554a1b9ea411ae4536219161c60c46485c",
+ "config": {
+  "name": "primary",
+  "seed": 42,
+  "threads": 4,
+  "horizon": 4,
+  "batch_size": 32,
+  "data": {
+   "raw_dir": "data/raw",
+   "processed_dir": "data/processed",
+   "cutoff_week": 130,
+   "n_dev": 5000,
+   "n_dev_val": 1000,
+   "n_eval": 100
+  },
+  "artifacts_dir": "artifacts/primary",
+  "reports_dir": "reports",
+  "tracking": {
+   "mlflow_uri": "sqlite:///artifacts/mlflow.db"
+  },
+  "stats": {
+   "bootstrap": 5000,
+   "alpha": 0.05
+  },
+  "groups": {
+   "lifecycle12": {
+    "lifecycle_weeks": 12,
+    "experiments": [
+     {
+      "name": "Z0",
+      "context": 0,
+      "origin": 0,
+      "kind": "zero_history"
+     },
+     {
+      "name": "A",
+      "context": 2,
+      "origin": 2,
+      "kind": "launch_aligned"
+     },
+     {
+      "name": "B",
+      "context": 4,
+      "origin": 4,
+      "kind": "launch_aligned"
+     },
+     {
+      "name": "C",
+      "context": 8,
+      "origin": 8,
+      "kind": "launch_aligned"
+     },
+     {
+      "name": "F2",
+      "context": 2,
+      "origin": 8,
+      "kind": "fixed_origin"
+     },
+     {
+      "name": "F4",
+      "context": 4,
+      "origin": 8,
+      "kind": "fixed_origin"
+     }
+    ]
+   },
+   "long56": {
+    "lifecycle_weeks": 56,
+    "experiments": [
+     {
+      "name": "LH2",
+      "context": 2,
+      "origin": 52,
+      "kind": "fixed_origin"
+     },
+     {
+      "name": "LH4",
+      "context": 4,
+      "origin": 52,
+      "kind": "fixed_origin"
+     },
+     {
+      "name": "LH8",
+      "context": 8,
+      "origin": 52,
+      "kind": "fixed_origin"
+     },
+     {
+      "name": "LH13",
+      "context": 13,
+      "origin": 52,
+      "kind": "fixed_origin"
+     },
+     {
+      "name": "LH26",
+      "context": 26,
+      "origin": 52,
+      "kind": "fixed_origin"
+     },
+     {
+      "name": "LH52",
+      "context": 52,
+      "origin": 52,
+      "kind": "fixed_origin"
+     }
+    ]
+   }
+  },
+  "models": [
+   {
+    "kind": "last_value"
+   },
+   {
+    "kind": "historical_mean"
+   },
+   {
+    "kind": "moving_average",
+    "window": 4
+   },
+   {
+    "kind": "seasonal_naive",
+    "season": 52
+   },
+   {
+    "kind": "category_lifecycle"
+   },
+   {
+    "kind": "ets"
+   },
+   {
+    "kind": "arima"
+   },
+   {
+    "kind": "croston_sba"
+   },
+   {
+    "kind": "lightgbm"
+   },
+   {
+    "kind": "lstm",
+    "params": {
+     "epochs": 40
+    }
+   },
+   {
+    "kind": "nbeats",
+    "params": {
+     "epochs": 40
+    }
+   },
+   {
+    "kind": "chronos",
+    "name": "chronos_bolt_tiny",
+    "repo": "amazon/chronos-bolt-tiny",
+    "revision": "b2a474ce261ca45f27a2113e01fc731cf34f9095"
+   },
+   {
+    "kind": "chronos",
+    "name": "chronos_bolt_small",
+    "repo": "amazon/chronos-bolt-small",
+    "revision": "a910a04544e1ca518777f0ebc30f0ca2a0ea08bb"
+   },
+   {
+    "kind": "chronos",
+    "name": "chronos_bolt_base",
+    "repo": "amazon/chronos-bolt-base",
+    "revision": "64e60f42d25e2774fb7b95e1f6ea8d9999d6dcd3"
+   },
+   {
+    "kind": "chronos",
+    "name": "chronos_t5_small",
+    "repo": "amazon/chronos-t5-small",
+    "revision": "9f3b5a35068afff053d560264a07c79f8f777a53"
+   },
+   {
+    "kind": "chronos",
+    "name": "chronos_2",
+    "repo": "amazon/chronos-2",
+    "revision": "915ec4364a8c2ad819c5cbfaf17fb092943969b0"
+   },
+   {
+    "kind": "chronos",
+    "name": "chronos_3_small",
+    "repo": "amazon/chronos-3-small",
+    "revision": "970fce788f2d59b637d65c748afc6e6ee580a14c"
+   },
+   {
+    "kind": "chronos",
+    "name": "chronos_3_base",
+    "repo": "amazon/chronos-3-base",
+    "revision": "b65dbfd2bd25406babf520e5da5a13a5e94beca2"
+   },
+   {
+    "kind": "timesfm",
+    "name": "timesfm_2p5_200m",
+    "repo": "google/timesfm-2.5-200m-pytorch",
+    "revision": "1d952420fba87f3c6dee4f240de0f1a0fbc790e3",
+    "max_context": 64,
+    "max_horizon": 8
+   }
+  ],
+  "unavailable_models": [
+   {
+    "name": "timegpt",
+    "reason": "TimeGPT is a paid hosted API; no authorised API key exists for this project and no charges may be incurred."
+   },
+   {
+    "name": "timesfm_2p0_500m",
+    "reason": "Checkpoint google/timesfm-2.0-500m-pytorch downloaded, but the pinned official `timesfm` 3.x package only exposes the 2.5 architecture; the legacy 2.0 loader is not part of the pinned dependency set. Not run rather than approximated."
+   }
+  ],
+  "business": {
+   "p95_latency_ms": 100,
+   "amortised_ms_per_series": 36,
+   "peak_memory_mb": 2048,
+   "equivalence_margin": 0.1
+  }
+ },
+ "data_version": "m5-zenodo-12636070@0349ba38a2ef/launch-v1",
+ "hardware": {
+  "cpu_model": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "logical_cores": 4,
+  "ram_gb": 15.71,
+  "gpu": "none (CPU-only; CUDA not used)",
+  "os": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "container": false,
+  "threads_configured": 4,
+  "execution_environment": "cloud container (shared vCPU, no GPU); wall-clock timings are indicative, not dedicated-hardware",
+  "packages": {
+   "torch": "2.16.0",
+   "numpy": "2.5.5",
+   "pandas": "2.3.3",
+   "scipy": "1.18.1",
+   "lightgbm": "4.7.0",
+   "statsforecast": "2.1.1",
+   "statsmodels": "0.15.0",
+   "chronos-forecasting": "3.0.0",
+   "timesfm": "3.0.2",
+   "transformers": "5.27.1",
+   "huggingface_hub": "2.8.0",
+   "mlflow": "3.18.2",
+   "scikit-learn": "1.10.0"
+  }
+ },
+ "cohorts": {
+  "lifecycle12": {
+   "dev": {
+    "n": 5000,
+    "launch_idx_min": 1,
+    "launch_idx_max": 118,
+    "categories": {
+     "FOODS": 2121,
+     "HOUSEHOLD": 1824,
+     "HOBBIES": 1055
+    },
+    "stores": 10,
+    "items": 1783
+   },
+   "eval": {
+    "n": 100,
+    "launch_idx_min": 130,
+    "launch_idx_max": 247,
+    "categories": {
+     "FOODS": 46,
+     "HOUSEHOLD": 34,
+     "HOBBIES": 20
+    },
+    "stores": 10,
+    "items": 92
+   }
+  },
+  "long56": {
+   "dev": {
+    "n": 5000,
+    "launch_idx_min": 1,
+    "launch_idx_max": 74,
+    "categories": {
+     "FOODS": 2038,
+     "HOUSEHOLD": 1862,
+     "HOBBIES": 1100
+    },
+    "stores": 10,
+    "items": 1548
+   },
+   "eval": {
+    "n": 100,
+    "launch_idx_min": 130,
+    "launch_idx_max": 218,
+    "categories": {
+     "FOODS": 45,
+     "HOUSEHOLD": 34,
+     "HOBBIES": 21
+    },
+    "stores": 10,
+    "items": 92
+   }
+  }
+ },
+ "unit_status_counts": {
+  "ok": 188,
+  "not_applicable": 40
+ },
+ "models_executed": [
+  "arima",
+  "category_lifecycle",
+  "chronos_2",
+  "chronos_3_base",
+  "chronos_3_small",
+  "chronos_bolt_base",
+  "chronos_bolt_small",
+  "chronos_bolt_tiny",
+  "chronos_t5_small",
+  "croston_sba",
+  "ets",
+  "historical_mean",
+  "last_value",
+  "lightgbm_lags",
+  "lstm_pooled",
+  "moving_average_4",
+  "nbeats",
+  "seasonal_naive",
+  "timesfm_2p5_200m"
+ ],
+ "models_with_no_ok_units": [],
+ "foundation_checkpoints": [
+  {
+   "name": "chronos_bolt_tiny",
+   "repo": "amazon/chronos-bolt-tiny",
+   "revision": "b2a474ce261ca45f27a2113e01fc731cf34f9095"
+  },
+  {
+   "name": "chronos_bolt_small",
+   "repo": "amazon/chronos-bolt-small",
+   "revision": "a910a04544e1ca518777f0ebc30f0ca2a0ea08bb"
+  },
+  {
+   "name": "chronos_bolt_base",
+   "repo": "amazon/chronos-bolt-base",
+   "revision": "64e60f42d25e2774fb7b95e1f6ea8d9999d6dcd3"
+  },
+  {
+   "name": "chronos_t5_small",
+   "repo": "amazon/chronos-t5-small",
+   "revision": "9f3b5a35068afff053d560264a07c79f8f777a53"
+  },
+  {
+   "name": "chronos_2",
+   "repo": "amazon/chronos-2",
+   "revision": "915ec4364a8c2ad819c5cbfaf17fb092943969b0"
+  },
+  {
+   "name": "chronos_3_small",
+   "repo": "amazon/chronos-3-small",
+   "revision": "970fce788f2d59b637d65c748afc6e6ee580a14c"
+  },
+  {
+   "name": "chronos_3_base",
+   "repo": "amazon/chronos-3-base",
+   "revision": "b65dbfd2bd25406babf520e5da5a13a5e94beca2"
+  },
+  {
+   "name": "timesfm_2p5_200m",
+   "repo": "google/timesfm-2.5-200m-pytorch",
+   "revision": "1d952420fba87f3c6dee4f240de0f1a0fbc790e3"
+  }
+ ],
+ "model_download_log": {
+  "_note": "One-off download measured on 2026-12-20 in the benchmark sandbox (HF Hub, HF_HUB_DISABLE_XET=1, no HF token). 'bytes' = size of the downloaded snapshot. timesfm-2.0-500m was downloaded but is not executed (see model_failures.csv).",
+  "amazon/chronos-bolt-tiny": {
+   "sha": "b2a474ce261ca45f27a2113e01fc731cf34f9095",
+   "download_s": 0.6,
+   "bytes": 34633596
+  },
+  "amazon/chronos-bolt-small": {
+   "sha": "a910a04544e1ca518777f0ebc30f0ca2a0ea08bb",
+   "download_s": 1.4,
+   "bytes": 190900073
+  },
+  "amazon/chronos-bolt-base": {
+   "sha": "64e60f42d25e2774fb7b95e1f6ea8d9999d6dcd3",
+   "download_s": 5.2,
+   "bytes": 821214823
+  },
+  "amazon/chronos-t5-small": {
+   "sha": "9f3b5a35068afff053d560264a07c79f8f777a53",
+   "download_s": 1.7,
+   "bytes": 184873671
+  },
+  "amazon/chronos-2": {
+   "sha": "915ec4364a8c2ad819c5cbfaf17fb092943969b0",
+   "download_s": 3.0,
+   "bytes": 477939616
+  },
+  "google/timesfm-2.5-200m-pytorch": {
+   "sha": "1d952420fba87f3c6dee4f240de0f1a0fbc790e3",
+   "download_s": 6.0,
+   "bytes": 925185594
+  },
+  "google/timesfm-2.0-500m-pytorch": {
+   "sha": "dc2443792ce5516872b89b37cf1bc058c3bf0c10",
+   "download_s": 12.7,
+   "bytes": 1995407668
+  }
+ },
+ "reproduce": [
+  "make setup",
+  "make benchmark",
+  "make evaluate"
+ ]
+}

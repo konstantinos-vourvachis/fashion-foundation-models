@@ -1,0 +1,70 @@
+# Primary, CPU-friendly benchmark: 100 eligible evaluation products per group.
+name: primary
+seed: 42
+threads: 4            # torch / lightgbm threads (statsforecast runs single-threaded)
+horizon: 4
+batch_size: 32        # inference batch size used in the accuracy runs (latency is probed separately)
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  cutoff_week: 130    # dev lifecycles end <= week 130; evaluation launches start >= week 130
+  n_dev: 5000         # development products used to fit pooled models / lifecycle curves
+  n_dev_val: 1000     # dev products held out to choose the "dev-selected baseline"
+  n_eval: 100         # evaluation products (deterministic SHA-256 ranked sample, nested across sizes)
+artifacts_dir: artifacts/primary
+reports_dir: reports
+tracking:
+  mlflow_uri: sqlite:///artifacts/mlflow.db
+stats:
+  bootstrap: 5000
+  alpha: 0.05
+groups:
+  lifecycle12:            # 12-week lifecycles
+    lifecycle_weeks: 12
+    experiments:
+      - {name: Z0,  context: 0, origin: 0, kind: zero_history}
+      - {name: A,   context: 2, origin: 2, kind: launch_aligned}
+      - {name: B,   context: 4, origin: 4, kind: launch_aligned}
+      - {name: C,   context: 8, origin: 8, kind: launch_aligned}   # identical windows to F8
+      - {name: F2,  context: 2, origin: 8, kind: fixed_origin}
+      - {name: F4,  context: 4, origin: 8, kind: fixed_origin}
+  long56:                 # 52 weeks of history + 4 weeks target; same target weeks for every context
+    lifecycle_weeks: 56
+    experiments:
+      - {name: LH2,  context: 2,  origin: 52, kind: fixed_origin}
+      - {name: LH4,  context: 4,  origin: 52, kind: fixed_origin}
+      - {name: LH8,  context: 8,  origin: 52, kind: fixed_origin}
+      - {name: LH13, context: 13, origin: 52, kind: fixed_origin}
+      - {name: LH26, context: 26, origin: 52, kind: fixed_origin}
+      - {name: LH52, context: 52, origin: 52, kind: fixed_origin}
+models:
+  - {kind: last_value}
+  - {kind: historical_mean}
+  - {kind: moving_average, window: 4}
+  - {kind: seasonal_naive, season: 52}
+  - {kind: category_lifecycle}
+  - {kind: ets}
+  - {kind: arima}
+  - {kind: croston_sba}
+  - {kind: lightgbm}
+  - {kind: lstm,   params: {epochs: 40}}
+  - {kind: nbeats, params: {epochs: 40}}
+  # Real pretrained checkpoints, pinned to commit SHAs (verified 2026-12-20). Zero-shot, frozen.
+  - {kind: chronos, name: chronos_bolt_tiny,  repo: amazon/chronos-bolt-tiny,  revision: b2a474ce261ca45f27a2113e01fc731cf34f9095}
+  - {kind: chronos, name: chronos_bolt_small, repo: amazon/chronos-bolt-small, revision: a910a04544e1ca518777f0ebc30f0ca2a0ea08bb}
+  - {kind: chronos, name: chronos_bolt_base,  repo: amazon/chronos-bolt-base,  revision: 64e60f42d25e2774fb7b95e1f6ea8d9999d6dcd3}
+  - {kind: chronos, name: chronos_t5_small,   repo: amazon/chronos-t5-small,   revision: 9f3b5a35068afff053d560264a07c79f8f777a53}
+  - {kind: chronos, name: chronos_2,          repo: amazon/chronos-2,          revision: 915ec4364a8c2ad819c5cbfaf17fb092943969b0}
+  - {kind: chronos, name: chronos_3_small, repo: amazon/chronos-3-small, revision: 970fce788f2d59b637d65c748afc6e6ee580a14c}
+  - {kind: chronos, name: chronos_3_base,  repo: amazon/chronos-3-base,  revision: b65dbfd2bd25406babf520e5da5a13a5e94beca2}
+  - {kind: timesfm, name: timesfm_2p5_200m,   repo: google/timesfm-2.5-200m-pytorch, revision: 1d952420fba87f3c6dee4f240de0f1a0fbc790e3, max_context: 64, max_horizon: 8}
+# Models that were considered but are NOT executed - recorded verbatim in reports/model_failures.csv
+unavailable_models:
+  - {name: timegpt, reason: "TimeGPT is a paid hosted API; no authorised API key exists for this project and no charges may be incurred."}
+  - {name: timesfm_2p0_500m, reason: "Checkpoint google/timesfm-2.0-500m-pytorch downloaded, but the pinned official `timesfm` 3.x package only exposes the 2.5 architecture; the legacy 2.0 loader is not part of the pinned dependency set. Not run rather than approximated."}
+# Operational budget used by the model-selection framework (see reports/business_recommendations.md)
+business:
+  p95_latency_ms: 100        # interactive buy-planning tool: p95 single-series latency, batch size 1, 4 vCPU
+  amortised_ms_per_series: 36  # nightly refresh of 100k new SKU-store launches in <= 1 h on one 4-vCPU node
+  peak_memory_mb: 2048       # fits a small shared worker; no GPU
+  equivalence_margin: 0.10   # a cheaper model is 'equivalent' if its paired MAE excess is demonstrably <= 10% of the best in-budget model

@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ffm"
+version = "1.0.0"
+description = "Benchmarking time-series foundation models for early-lifecycle retail demand forecasting"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+# Lightweight core: enough for data handling, baselines, metrics, statistics and the CLI.
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.2,<3",
+  "scipy>=1.11",
+  "pyyaml>=6",
+]
+
+[project.optional-dependencies]
+ml = ["scikit-learn>=1.4", "lightgbm>=4.3", "statsforecast>=2.0", "statsmodels>=0.14"]
+dl = ["torch>=2.2"]
+fm = ["chronos-forecasting>=3.0", "timesfm>=3.0", "huggingface_hub>=0.30", "torch>=2.2"]
+track = ["mlflow>=3.0"]
+viz = ["matplotlib>=3.8", "plotly>=5.20", "kaleido>=1.0"]
+dev = ["pytest>=8", "psutil>=5.9"]
+all = ["ffm[ml,dl,fm,track,viz,dev]"]
+
+[project.scripts]
+ffm = "ffm.cli:main"
+ffm-forecast = "ffm.inference.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "slow: loads real pretrained checkpoints from the local HF cache (not run in CI)",
+]
+addopts = "-q -m 'not slow'"
